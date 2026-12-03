@@ -1,0 +1,8270 @@
+{
+  "target_spacing": [
+    1.0364583333333333,
+    1.0364583341796298,
+    2.416666681346459
+  ],
+  "target_shape": [
+    192,
+    192,
+    48
+  ],
+  "median_spacing": [
+    1.0,
+    1.0,
+    2.0
+  ],
+  "fov_pct": [
+    199.0,
+    199.00000016248893,
+    116.00000070463003
+  ],
+  "cases": [
+    {
+      "case_id": "001000",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "001001",
+      "native_shape": [
+        320,
+        320,
+        25
+      ],
+      "native_spacing": [
+        0.625,
+        0.625,
+        3.6000022888183594
+      ],
+      "label_voxels_cropped": 761
+    },
+    {
+      "case_id": "001002",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "001003",
+      "native_shape": [
+        180,
+        180,
+        40
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "001004",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "001005",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "001006",
+      "native_shape": [
+        288,
+        288,
+        28
+      ],
+      "native_spacing": [
+        0.625,
+        0.625,
+        3.329998016357422
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002000",
+      "native_shape": [
+        190,
+        190,
+        36
+      ],
+      "native_spacing": [
+        0.999999972568136,
+        0.9999999987268433,
+        1.99999994773423
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002002",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002003",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999986585004,
+        0.9999999895821176,
+        1.9999999834067346
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002004",
+      "native_shape": [
+        199,
+        199,
+        47
+      ],
+      "native_spacing": [
+        1.0000000015755401,
+        1.0000000076562827,
+        1.9999999643387398
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002005",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999986585004,
+        0.9999999895821176,
+        1.9999999834067346
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002006",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0000000159013778,
+        1.0000000076720377,
+        1.9999999619673667
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002007",
+      "native_shape": [
+        512,
+        512,
+        23
+      ],
+      "native_spacing": [
+        0.39062499016291674,
+        0.39062500897103236,
+        3.300000878640058
+      ],
+      "label_voxels_cropped": 673
+    },
+    {
+      "case_id": "002008",
+      "native_shape": [
+        512,
+        512,
+        23
+      ],
+      "native_spacing": [
+        0.39062499021863506,
+        0.3906250106462673,
+        3.3000025154162103
+      ],
+      "label_voxels_cropped": 770
+    },
+    {
+      "case_id": "002009",
+      "native_shape": [
+        256,
+        256,
+        27
+      ],
+      "native_spacing": [
+        0.7812500190828506,
+        0.7812500156983949,
+        3.299999523692894
+      ],
+      "label_voxels_cropped": 757
+    },
+    {
+      "case_id": "002010",
+      "native_shape": [
+        512,
+        512,
+        33
+      ],
+      "native_spacing": [
+        0.39062499016291674,
+        0.39062500897103236,
+        3.300000878640058
+      ],
+      "label_voxels_cropped": 750
+    },
+    {
+      "case_id": "002011",
+      "native_shape": [
+        512,
+        512,
+        25
+      ],
+      "native_spacing": [
+        0.39062499016291674,
+        0.39062500897103236,
+        3.2999970637228397
+      ],
+      "label_voxels_cropped": 533
+    },
+    {
+      "case_id": "002012",
+      "native_shape": [
+        512,
+        512,
+        27
+      ],
+      "native_spacing": [
+        0.39062499016291674,
+        0.39062500897103236,
+        3.2999970637228397
+      ],
+      "label_voxels_cropped": 716
+    },
+    {
+      "case_id": "002013",
+      "native_shape": [
+        512,
+        512,
+        23
+      ],
+      "native_spacing": [
+        0.39062499016291674,
+        0.39062500897103236,
+        3.300000878640058
+      ],
+      "label_voxels_cropped": 692
+    },
+    {
+      "case_id": "002014",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0000000000000733,
+        0.9999999738112958,
+        1.9999999476227381
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002015",
+      "native_shape": [
+        199,
+        199,
+        40
+      ],
+      "native_spacing": [
+        1.0000000079443196,
+        0.9999999928947056,
+        2.0000000109546017
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002016",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999979860079,
+        1.000000013130712,
+        1.9999999759059204
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002017",
+      "native_shape": [
+        199,
+        199,
+        40
+      ],
+      "native_spacing": [
+        0.9999999844683106,
+        1.0000000268071036,
+        1.9999999409333784
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002018",
+      "native_shape": [
+        199,
+        199,
+        45
+      ],
+      "native_spacing": [
+        1.000000003398045,
+        1.000000012912907,
+        1.9999999466264131
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002019",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002020",
+      "native_shape": [
+        199,
+        199,
+        46
+      ],
+      "native_spacing": [
+        0.9999999899013627,
+        0.9999999838498747,
+        1.9999999723991146
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002021",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000231106776,
+        2.000000046221355
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002022",
+      "native_shape": [
+        199,
+        199,
+        40
+      ],
+      "native_spacing": [
+        1.0000000135903377,
+        1.0000000131840376,
+        1.9999999735114795
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002023",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999986585004,
+        0.9999999895821176,
+        1.9999999834067346
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002024",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.999999983283327,
+        1.0000000040824952,
+        2.000000035783437
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002025",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999911405187,
+        1.0000000164061227,
+        2.000000042885384
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002026",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002027",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999994726031,
+        0.9999999835714459,
+        1.9999999951963778
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002028",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999942578068,
+        0.9999999942578068,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002029",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.999999983283327,
+        1.0000000040824952,
+        2.000000035783437
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002030",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0000000186961093,
+        0.9999999867679957,
+        2.0000000348873055
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002031",
+      "native_shape": [
+        199,
+        199,
+        40
+      ],
+      "native_spacing": [
+        0.9999999909940313,
+        1.0,
+        1.9999999819880625
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002032",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0000000193340728,
+        0.9999999867598536,
+        1.9999999833677249
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002033",
+      "native_shape": [
+        199,
+        199,
+        40
+      ],
+      "native_spacing": [
+        1.0000000207643116,
+        0.9999999705378246,
+        1.9999999822536354
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002034",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002035",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999893468057,
+        0.9999999986850302,
+        1.9999999819945642
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002036",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999986585004,
+        0.9999999895821176,
+        1.9999999834067346
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002037",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002038",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999909940313,
+        1.0,
+        1.9999999819880625
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002039",
+      "native_shape": [
+        199,
+        199,
+        40
+      ],
+      "native_spacing": [
+        0.9999999909940313,
+        1.0,
+        1.9999999819880625
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002040",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.000000005549726,
+        1.0000000152366346,
+        1.9999999968375568
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002041",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999986585002,
+        0.9999999895821176,
+        1.9999999833872297
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002042",
+      "native_shape": [
+        512,
+        512,
+        30
+      ],
+      "native_spacing": [
+        0.39062498956416297,
+        0.3906249889715977,
+        3.300000629561129
+      ],
+      "label_voxels_cropped": 713
+    },
+    {
+      "case_id": "002043",
+      "native_shape": [
+        512,
+        512,
+        25
+      ],
+      "native_spacing": [
+        0.39062500199538347,
+        0.3906249884845595,
+        3.5999996455319643
+      ],
+      "label_voxels_cropped": 590
+    },
+    {
+      "case_id": "002044",
+      "native_shape": [
+        512,
+        512,
+        25
+      ],
+      "native_spacing": [
+        0.39062499016291674,
+        0.39062500897103236,
+        3.300000878640058
+      ],
+      "label_voxels_cropped": 585
+    },
+    {
+      "case_id": "002045",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.051898956298828
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002046",
+      "native_shape": [
+        256,
+        256,
+        32
+      ],
+      "native_spacing": [
+        0.7812500246284859,
+        0.78125,
+        3.2999995470826837
+      ],
+      "label_voxels_cropped": 795
+    },
+    {
+      "case_id": "002047",
+      "native_shape": [
+        256,
+        256,
+        23
+      ],
+      "native_spacing": [
+        0.7812499742107888,
+        0.7812499981665996,
+        3.2999978531860723
+      ],
+      "label_voxels_cropped": 825
+    },
+    {
+      "case_id": "002048",
+      "native_shape": [
+        512,
+        512,
+        28
+      ],
+      "native_spacing": [
+        0.39062499449825405,
+        0.39062500175498355,
+        3.30000285049385
+      ],
+      "label_voxels_cropped": 664
+    },
+    {
+      "case_id": "002050",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002051",
+      "native_shape": [
+        512,
+        512,
+        27
+      ],
+      "native_spacing": [
+        0.39062499016291674,
+        0.39062500897103236,
+        3.300000878640058
+      ],
+      "label_voxels_cropped": 467
+    },
+    {
+      "case_id": "002052",
+      "native_shape": [
+        256,
+        256,
+        23
+      ],
+      "native_spacing": [
+        0.781250003167038,
+        0.781250001265072,
+        3.2999991255010874
+      ],
+      "label_voxels_cropped": 169
+    },
+    {
+      "case_id": "002054",
+      "native_shape": [
+        512,
+        512,
+        23
+      ],
+      "native_spacing": [
+        0.39062499087750324,
+        0.3906250093778683,
+        3.299999839034945
+      ],
+      "label_voxels_cropped": 540
+    },
+    {
+      "case_id": "002055",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002057",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002058",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002059",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002060",
+      "native_shape": [
+        512,
+        512,
+        23
+      ],
+      "native_spacing": [
+        0.39062499016291674,
+        0.39062500897103236,
+        3.300000878640058
+      ],
+      "label_voxels_cropped": 394
+    },
+    {
+      "case_id": "002061",
+      "native_shape": [
+        512,
+        512,
+        23
+      ],
+      "native_spacing": [
+        0.39062499016291674,
+        0.39062500897103236,
+        3.300000878640058
+      ],
+      "label_voxels_cropped": 303
+    },
+    {
+      "case_id": "002062",
+      "native_shape": [
+        512,
+        512,
+        29
+      ],
+      "native_spacing": [
+        0.39062499016291674,
+        0.39062500897103236,
+        3.2999970637228397
+      ],
+      "label_voxels_cropped": 313
+    },
+    {
+      "case_id": "002063",
+      "native_shape": [
+        180,
+        180,
+        38
+      ],
+      "native_spacing": [
+        1.0000000054007332,
+        0.9999999940811759,
+        1.9999999466231977
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002064",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002065",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999909940313,
+        1.0,
+        1.9999999819880625
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002066",
+      "native_shape": [
+        199,
+        199,
+        40
+      ],
+      "native_spacing": [
+        0.9999999877059399,
+        1.0000000000000353,
+        1.9999999754119504
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002067",
+      "native_shape": [
+        199,
+        199,
+        43
+      ],
+      "native_spacing": [
+        0.9999999938451836,
+        1.0000000101494368,
+        1.9999999819945642
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002068",
+      "native_shape": [
+        199,
+        199,
+        43
+      ],
+      "native_spacing": [
+        0.9999999988918853,
+        1.000000007295296,
+        2.0000000210175286
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002069",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0000000126686335,
+        1.0,
+        2.000000025337267
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002070",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999983177935,
+        1.0000000100041873,
+        2.000000023555973
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002071",
+      "native_shape": [
+        199,
+        199,
+        40
+      ],
+      "native_spacing": [
+        0.9999999986585004,
+        0.9999999895821176,
+        1.9999999834067346
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002072",
+      "native_shape": [
+        180,
+        180,
+        41
+      ],
+      "native_spacing": [
+        1.0000000135708826,
+        0.9999999986174104,
+        2.0000000398384885
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002073",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.99999997671705,
+        1.0000000115706444,
+        2.0000000279147407
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002074",
+      "native_shape": [
+        199,
+        199,
+        46
+      ],
+      "native_spacing": [
+        1.0000000196272303,
+        0.9999999702425405,
+        1.9999999794950074
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002075",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999986609385,
+        0.9999999895845558,
+        1.9999999833872297
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002076",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002077",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999986585004,
+        0.9999999895821176,
+        1.9999999834067346
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002078",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999986585004,
+        0.9999999895821176,
+        1.9999999834067346
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002079",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999849900826,
+        0.9999999777299329,
+        2.000000021453352
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002080",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        0.9999999909940313,
+        1.0,
+        1.9999999819880625
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002081",
+      "native_shape": [
+        199,
+        199,
+        43
+      ],
+      "native_spacing": [
+        0.9999999986585004,
+        0.9999999895821176,
+        1.9999999834067346
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002082",
+      "native_shape": [
+        199,
+        199,
+        38
+      ],
+      "native_spacing": [
+        0.9999999986585004,
+        0.9999999895821176,
+        1.9999999834067346
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002083",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000145999814,
+        1.0000000145999814,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002084",
+      "native_shape": [
+        199,
+        199,
+        43
+      ],
+      "native_spacing": [
+        0.9999999909940313,
+        1.0,
+        1.9999999819880625
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002085",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002086",
+      "native_shape": [
+        199,
+        199,
+        40
+      ],
+      "native_spacing": [
+        0.9999999909940313,
+        1.0,
+        1.9999999819880625
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002087",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        0.9999999889504564,
+        1.0000000282205619,
+        1.999999957633848
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002088",
+      "native_shape": [
+        180,
+        180,
+        46
+      ],
+      "native_spacing": [
+        0.9999999749058153,
+        0.9999999749058153,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "002089",
+      "native_shape": [
+        199,
+        199,
+        43
+      ],
+      "native_spacing": [
+        0.9999999909940313,
+        1.0,
+        1.9999999819880625
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003000",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999999999999,
+        1.9999999999999998
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003001",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003002",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.000000016872126,
+        1.0000000274424692,
+        1.9999999899771845
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003003",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        0.999999995805178,
+        0.9999999769590573,
+        1.9999999871553515
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003004",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.0000000193640655,
+        1.0000000193640655,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003005",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        0.9999999748178326,
+        1.0000000109048248,
+        2.0000000543728618
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003006",
+      "native_shape": [
+        180,
+        180,
+        46
+      ],
+      "native_spacing": [
+        0.9999999951313526,
+        1.00000001262832,
+        1.9999999931696613
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003007",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003008",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.000000007111137,
+        1.000000007111137,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003009",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003010",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.0000000278899375,
+        0.9999999950684745,
+        2.000000029075078
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003011",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999713854586,
+        1.9999999427709172
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003012",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003013",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        0.9999999743526341,
+        1.0000000286153286,
+        2.0000000582908535
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003014",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003015",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003016",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999915667437,
+        0.9999999915667437,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003017",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        0.9999999724654048,
+        1.0000000100504571,
+        1.9999999436171219
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003018",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        0.9999999736505037,
+        1.0000000201583144,
+        2.0000000293507827
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003038",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        0.9999999732593767,
+        1.0000000246710539,
+        2.000000055677838
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003039",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003040",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        0.9999999986609385,
+        0.9999999895748036,
+        1.999999983367725
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003041",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003042",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        0.9999999742006741,
+        1.0,
+        1.9999999484013482
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003043",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.0000000207649478,
+        1.0,
+        2.0000000415298955
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003044",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003045",
+      "native_shape": [
+        180,
+        180,
+        40
+      ],
+      "native_spacing": [
+        0.9999999986609385,
+        0.9999999895748036,
+        1.999999983367725
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003046",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003047",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003048",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0000000019280215,
+        0.9999999835753481,
+        2.0000000362843346
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003049",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0000000027702038,
+        1.0000000027702038,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003050",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000175397101,
+        1.0000000175397101,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003051",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        0.9999999773986764,
+        0.9999999773986764,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003052",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999703398986,
+        1.0000000044981874,
+        2.0000000422266724
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003053",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000249632266,
+        1.000000025434489,
+        1.9999999815265983
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003054",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        0.9999999992777218,
+        1.0,
+        1.9999999985554435
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003055",
+      "native_shape": [
+        180,
+        180,
+        47
+      ],
+      "native_spacing": [
+        0.9999999724229571,
+        1.0000000238978453,
+        1.9999999489913367
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003056",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0000000065054364,
+        1.0,
+        2.000000013010873
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003057",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0000000056558718,
+        1.0000000085325964,
+        2.000000005809741
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003058",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        0.999999976386014,
+        1.0000000068806405,
+        2.000000054515567
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003059",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999770299236,
+        0.999999982422677,
+        2.0000000107874683
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003060",
+      "native_shape": [
+        180,
+        180,
+        46
+      ],
+      "native_spacing": [
+        1.000000017555168,
+        0.9999999804525679,
+        2.0000000359488705
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003061",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.999999989873414,
+        0.9999999925833759,
+        2.0000000574564587
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003062",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0000000172684005,
+        0.9999999972618095,
+        2.000000037259209
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003063",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        0.9999999956008138,
+        0.9999999875283754,
+        1.9999999552838246
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003064",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        0.9999999910145788,
+        1.000000028461667,
+        1.999999978953992
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003065",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.000000017503934,
+        2.000000035007868
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003066",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999808027572,
+        0.9999999826934912,
+        1.9999999907600925
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003067",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000052492057,
+        1.0000000131287594,
+        1.9999999488249711
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003068",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999948236826,
+        1.000000014470942,
+        1.999999958829495
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003069",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999968303024,
+        0.9999999968303024,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003070",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003071",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999908320677,
+        0.9999999743343992,
+        1.999999968013661
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003072",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0000000169305518,
+        1.0,
+        2.0000000338611037
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003073",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000249454717,
+        1.0000000249454717,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003074",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003075",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000205311925,
+        1.0000000205311925,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003076",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999728839345,
+        0.9999999728839345,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003077",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003078",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000288409905,
+        1.0,
+        2.000000057681981
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003079",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000204496795,
+        1.0,
+        2.000000040899359
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003080",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        0.9999999791375855,
+        1.0,
+        1.999999958275171
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003081",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0000000255410553,
+        1.0,
+        2.0000000510821105
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003082",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        0.9999999986609385,
+        0.9999999895748036,
+        1.999999983367725
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003083",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0000000146702117,
+        1.0000000027520186,
+        2.0000000312383843
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003084",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003085",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999959673258,
+        0.9999999959673258,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003086",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003087",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000267312241,
+        1.0000000267312241,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003088",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        0.9999999988557126,
+        1.0000000276947572,
+        1.9999999901649215
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003089",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003090",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003091",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003092",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0000000227969978,
+        1.0,
+        2.0000000455939957
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003093",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003094",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000274718777,
+        1.0000000274718777,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003095",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999743790036,
+        0.9999999743790036,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003096",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000272342047,
+        1.0,
+        2.0000000544684093
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003097",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000253176131,
+        1.0000000165728304,
+        1.9999999920455935
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003098",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.000000024154938,
+        0.9999999921839181,
+        1.9999999961578723
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003099",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000273932272,
+        1.0000000273932272,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003100",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999841614403,
+        0.9999999841614403,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003101",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0000000064047023,
+        0.9999999705397047,
+        2.0000000058615695
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003102",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003103",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999928034776,
+        0.9999999928034776,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003104",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999817694928,
+        0.9999999817694928,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003105",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.000000019872158,
+        1.0,
+        2.000000039744316
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003106",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.00000000774787,
+        1.0000000278042527,
+        1.999999962155055
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003107",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003108",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003109",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999867605978,
+        0.9999999867605978,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003110",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.999999970953145,
+        1.000000027521284,
+        1.9999999885125899
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003111",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003112",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999829433455,
+        1.0,
+        1.999999965886691
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003113",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000108951945,
+        1.0000000108951945,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003114",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178571513981903,
+        0.40178571513981903,
+        3.000000238418579
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003115",
+      "native_shape": [
+        528,
+        528,
+        30
+      ],
+      "native_spacing": [
+        0.3947368562221527,
+        0.3947368562221527,
+        3.0
+      ],
+      "label_voxels_cropped": 7202
+    },
+    {
+      "case_id": "003116",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857164115061,
+        0.4017856917008041,
+        3.0000000143370706
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003117",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003118",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178568549282123,
+        0.4017856897397865,
+        3.000000175285601
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003119",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003120",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003121",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003122",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003123",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003124",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017856891940335,
+        0.4017856891940335,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003125",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178567977228036,
+        0.4017857015132904,
+        2.9999994402991703
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003126",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003127",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178571199610025,
+        0.40178571199610025,
+        3.000000238418579
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003128",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003129",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857075669858,
+        3.0000002518307194
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003130",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017856985936782,
+        0.40178569519998053,
+        3.000005410369953
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003131",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017856933694164,
+        0.4017857015132904,
+        2.9999992398307933
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003132",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.401785686325557,
+        0.4017856962114506,
+        3.0000002202803735
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003133",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003134",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003135",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003136",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.401785695765843,
+        0.4017857033869837,
+        2.9999912782640767
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003137",
+      "native_shape": [
+        512,
+        512,
+        25
+      ],
+      "native_spacing": [
+        0.3515625058225142,
+        0.35156248641697163,
+        3.3000026487460894
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003139",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003140",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017856912223091,
+        0.4017857015132904,
+        2.99999601234518
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003141",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178569895796046,
+        0.40178571536220753,
+        3.0000000461419387
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003142",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178571008630276,
+        0.4017857015132904,
+        3.000000445483294
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003143",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003144",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857086512993,
+        0.4017857015132904,
+        2.9999998625977966
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003146",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.401785704134625,
+        0.401785699125677,
+        3.0000012985788396
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003147",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178568642647533,
+        0.40178570302020805,
+        3.0000035411811976
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003149",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003150",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003151",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178570618175324,
+        0.40178569639694195,
+        3.000002604658517
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003152",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857102479846,
+        0.4017857093144856,
+        2.9999984520370826
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003153",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003154",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178570447845074,
+        0.4017857015132904,
+        3.000000406289858
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003155",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857112518139,
+        0.4017857112518139,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003156",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857073206506,
+        0.40178569632176037,
+        2.9999950267646796
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003157",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003158",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003159",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003160",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178570394458435,
+        0.40178570394458435,
+        2.999999761581421
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003161",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178570051252227,
+        0.4017857032585765,
+        2.9999971183650014
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003162",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857047684139,
+        0.4017857015132904,
+        2.999998561968492
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003163",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857211976183,
+        0.4017857211976183,
+        3.000000238418579
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003165",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178568128630693,
+        0.4017857015132904,
+        3.0000010093260348
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003166",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857020444161,
+        0.4017857015132904,
+        3.0000004808084872
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003167",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178569106545675,
+        0.4017857015132904,
+        3.000002180219728
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003168",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.40178569275779097,
+        0.4017857236429626,
+        3.0000056481988477
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003169",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017856926329053,
+        0.4017856851179883,
+        2.999994486877098
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003170",
+      "native_shape": [
+        448,
+        448,
+        30
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.4017857015132904,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003171",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.000000028377546,
+        1.000000028377546,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003172",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003173",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003174",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.999999981253732,
+        0.999999981253732,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003175",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.000000022853068,
+        1.0000000008098053,
+        1.9999999655583534
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003176",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.999999989484282,
+        1.000000001312894,
+        2.0000000436231495
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003177",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.999999998155791,
+        1.0,
+        1.999999996311582
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003178",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000110556047,
+        0.9999999979372611,
+        2.0000000322647145
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003179",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000232006445,
+        1.0000000286968567,
+        2.0000000147797086
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003180",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999807695207,
+        1.000000023619951,
+        2.000000003631957
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003181",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0000000029242644,
+        1.0,
+        2.0000000058485288
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003182",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        0.9999999781908604,
+        0.9999999950886902,
+        2.000000008208904
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003183",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003184",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000097066704,
+        1.0,
+        2.0000000194133407
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003185",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999994647046,
+        0.9999999988042538,
+        1.9999999767471939
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003186",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003187",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000181913726,
+        1.0000000202832735,
+        2.0000000254602672
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003188",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000152620843,
+        1.0000000193356653,
+        1.9999999790962224
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003189",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.999999989693581,
+        0.999999989693581,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003190",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000230187736,
+        1.0000000230187736,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003191",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.000000016676127,
+        1.0,
+        2.000000033352254
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003192",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        0.9999999812343757,
+        0.9999999741752675,
+        2.0000000144391086
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003193",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003194",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        0.9999999918330061,
+        1.0000000055990867,
+        2.000000012997011
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003195",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000269008684,
+        0.9999999812607856,
+        2.0000000320330313
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003196",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003197",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003198",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003199",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999805826042,
+        0.9999999805826042,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003200",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999955486334,
+        1.0,
+        1.9999999910972668
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003201",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.000000019042779,
+        1.000000019042779,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003202",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0000000264627706,
+        1.0,
+        2.0000000529255413
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003203",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003204",
+      "native_shape": [
+        180,
+        180,
+        44
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999923867677,
+        1.9999999847735355
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003205",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003206",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.000000004456846,
+        1.000000004456846,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003207",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.000000026043034,
+        0.9999999848244299,
+        1.9999999740774312
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003208",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.999999986669212,
+        1.0000000126879733,
+        1.9999999485083648
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003209",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003210",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0000000256996737,
+        1.000000019359049,
+        1.9999999481922794
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003211",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999848663592,
+        1.0000000285728994,
+        1.9999999586147084
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003212",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        0.9999999986609385,
+        0.9999999895748036,
+        1.999999983367725
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003213",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003214",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003215",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        0.9999999931580997,
+        1.0,
+        1.9999999863161995
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003216",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        0.999999995949057,
+        1.0000000280987933,
+        2.000000001433345
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003217",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        0.9999999728907714,
+        0.9999999771324629,
+        2.0000000239556086
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003218",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999782211942,
+        1.0,
+        1.9999999564423885
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003219",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003220",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003221",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        0.9999999785402741,
+        1.0000000202753128,
+        1.9999999869073086
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003222",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999953101515,
+        0.9999999953101515,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003223",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003224",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999755457458,
+        1.0000000013043615,
+        1.9999999661911516
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "003225",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.999999976545265,
+        1.0000000029786364,
+        2.0000000284273374
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004000",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004001",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        0.9999999706170442,
+        0.9999999706170442,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004002",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004003",
+      "native_shape": [
+        191,
+        191,
+        28
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999733658862,
+        1.9999999467317724
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004004",
+      "native_shape": [
+        320,
+        320,
+        20
+      ],
+      "native_spacing": [
+        0.625,
+        0.625,
+        3.5999908447265625
+      ],
+      "label_voxels_cropped": 973
+    },
+    {
+      "case_id": "004005",
+      "native_shape": [
+        320,
+        320,
+        20
+      ],
+      "native_spacing": [
+        0.625,
+        0.625,
+        3.5999984741210938
+      ],
+      "label_voxels_cropped": 719
+    },
+    {
+      "case_id": "004006",
+      "native_shape": [
+        320,
+        320,
+        15
+      ],
+      "native_spacing": [
+        0.6000000238418579,
+        0.600000052107468,
+        4.0000006655987494
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004007",
+      "native_shape": [
+        320,
+        320,
+        20
+      ],
+      "native_spacing": [
+        0.625,
+        0.625,
+        3.6000003814697266
+      ],
+      "label_voxels_cropped": 707
+    },
+    {
+      "case_id": "004008",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004009",
+      "native_shape": [
+        191,
+        191,
+        28
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999733658862,
+        1.9999999467317724
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004010",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.000000007864723,
+        1.0,
+        2.000000015729446
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004011",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        0.9999999819627047,
+        0.9999999819627047,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004012",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004013",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004014",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004015",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004016",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004017",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.00000001805043,
+        1.0,
+        2.00000003610086
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004018",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004019",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004020",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004021",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004023",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999799015329,
+        1.9999999598030658
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004024",
+      "native_shape": [
+        320,
+        320,
+        20
+      ],
+      "native_spacing": [
+        0.625,
+        0.625,
+        3.6000003814697266
+      ],
+      "label_voxels_cropped": 603
+    },
+    {
+      "case_id": "004025",
+      "native_shape": [
+        320,
+        320,
+        20
+      ],
+      "native_spacing": [
+        0.625,
+        0.625,
+        3.6000003814697266
+      ],
+      "label_voxels_cropped": 770
+    },
+    {
+      "case_id": "004026",
+      "native_shape": [
+        320,
+        320,
+        20
+      ],
+      "native_spacing": [
+        0.625,
+        0.625,
+        3.5999984741210938
+      ],
+      "label_voxels_cropped": 744
+    },
+    {
+      "case_id": "004027",
+      "native_shape": [
+        320,
+        320,
+        20
+      ],
+      "native_spacing": [
+        0.625,
+        0.6250000015559538,
+        3.6000007834960757
+      ],
+      "label_voxels_cropped": 155
+    },
+    {
+      "case_id": "004028",
+      "native_shape": [
+        320,
+        320,
+        20
+      ],
+      "native_spacing": [
+        0.625,
+        0.6249999972574791,
+        3.5999999448786544
+      ],
+      "label_voxels_cropped": 933
+    },
+    {
+      "case_id": "004029",
+      "native_shape": [
+        320,
+        320,
+        21
+      ],
+      "native_spacing": [
+        0.6000000238418579,
+        0.6000000314110201,
+        3.000000216688841
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004030",
+      "native_shape": [
+        448,
+        448,
+        21
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.40178570636073035,
+        3.2999989094326123
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004031",
+      "native_shape": [
+        444,
+        448,
+        21
+      ],
+      "native_spacing": [
+        0.4017857015132904,
+        0.40178570836567995,
+        3.0000005289777025
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004032",
+      "native_shape": [
+        320,
+        320,
+        23
+      ],
+      "native_spacing": [
+        0.5625,
+        0.5625000294020194,
+        2.9999998395044702
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004033",
+      "native_shape": [
+        320,
+        320,
+        19
+      ],
+      "native_spacing": [
+        0.6000000238418579,
+        0.6000000253172688,
+        4.999998069846247
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004034",
+      "native_shape": [
+        640,
+        640,
+        19
+      ],
+      "native_spacing": [
+        0.28125001373742853,
+        0.28124999094796777,
+        3.300001841904704
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004035",
+      "native_shape": [
+        320,
+        320,
+        17
+      ],
+      "native_spacing": [
+        0.5625,
+        0.5625,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004036",
+      "native_shape": [
+        192,
+        191,
+        27
+      ],
+      "native_spacing": [
+        1.0000000055652787,
+        0.9999999973107956,
+        1.9999999893838172
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004037",
+      "native_shape": [
+        192,
+        192,
+        30
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000219021619,
+        2.0000000438043237
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004038",
+      "native_shape": [
+        192,
+        192,
+        27
+      ],
+      "native_spacing": [
+        1.0000000211092024,
+        1.0000000198968466,
+        2.0000000352980964
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004039",
+      "native_shape": [
+        191,
+        192,
+        27
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000234520143,
+        2.0000000469040287
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004040",
+      "native_shape": [
+        191,
+        191,
+        27
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999830955622,
+        1.9999999661911243
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004041",
+      "native_shape": [
+        191,
+        192,
+        27
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000234520143,
+        2.0000000469040287
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004042",
+      "native_shape": [
+        191,
+        192,
+        30
+      ],
+      "native_spacing": [
+        1.0,
+        1.000000028061009,
+        2.000000056122018
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004043",
+      "native_shape": [
+        192,
+        192,
+        27
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000106148854,
+        2.000000021229771
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004044",
+      "native_shape": [
+        191,
+        192,
+        27
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000219021619,
+        2.0000000438043237
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "004045",
+      "native_shape": [
+        191,
+        191,
+        27
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999908861068,
+        1.9999999817722136
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005000",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000245187308,
+        2.0000000490374616
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005001",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        1.00000002319865,
+        2.0000000463973
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005002",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        0.9999999844722445,
+        1.0000000265699922,
+        2.00000000890828
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005003",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        0.9999999715906303,
+        1.0000000199929246,
+        1.9999999574114125
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005004",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.000000000004276,
+        0.9999999943512602,
+        1.9999999887110709
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005005",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999990656898,
+        1.9999999981313796
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005006",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999866692771,
+        1.9999999733385543
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005007",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999763275812,
+        1.9999999526551624
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005008",
+      "native_shape": [
+        320,
+        320,
+        24
+      ],
+      "native_spacing": [
+        0.625,
+        0.6249997760298839,
+        3.599998571858496
+      ],
+      "label_voxels_cropped": 792
+    },
+    {
+      "case_id": "005009",
+      "native_shape": [
+        320,
+        320,
+        24
+      ],
+      "native_spacing": [
+        0.6250002892822425,
+        0.624999896771108,
+        3.59999891228567
+      ],
+      "label_voxels_cropped": 877
+    },
+    {
+      "case_id": "005010",
+      "native_shape": [
+        320,
+        320,
+        24
+      ],
+      "native_spacing": [
+        0.625,
+        0.6250002697178518,
+        3.600001070288056
+      ],
+      "label_voxels_cropped": 772
+    },
+    {
+      "case_id": "005011",
+      "native_shape": [
+        320,
+        320,
+        24
+      ],
+      "native_spacing": [
+        0.6249999123490103,
+        0.6249997505413339,
+        3.6000015658782636
+      ],
+      "label_voxels_cropped": 502
+    },
+    {
+      "case_id": "005012",
+      "native_shape": [
+        320,
+        320,
+        24
+      ],
+      "native_spacing": [
+        0.625,
+        0.6250000342403181,
+        3.6000004876804574
+      ],
+      "label_voxels_cropped": 759
+    },
+    {
+      "case_id": "005013",
+      "native_shape": [
+        320,
+        320,
+        24
+      ],
+      "native_spacing": [
+        0.625,
+        0.6250001477852732,
+        3.6000007377760914
+      ],
+      "label_voxels_cropped": 840
+    },
+    {
+      "case_id": "005014",
+      "native_shape": [
+        320,
+        320,
+        24
+      ],
+      "native_spacing": [
+        0.625,
+        0.6250001822080766,
+        3.6000010494936494
+      ],
+      "label_voxels_cropped": 724
+    },
+    {
+      "case_id": "005015",
+      "native_shape": [
+        320,
+        320,
+        24
+      ],
+      "native_spacing": [
+        0.625,
+        0.6250002697178518,
+        3.6000016605436764
+      ],
+      "label_voxels_cropped": 695
+    },
+    {
+      "case_id": "005016",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        1.00000002625562,
+        2.00000005251124
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005017",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        0.9999999882698523,
+        0.9999999722248777,
+        2.0000000321411373
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005018",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000220224547,
+        2.0000000440449095
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005019",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        1.000000019498576,
+        2.000000038997152
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005021",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999800785557,
+        1.9999999601571115
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005022",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999769229733,
+        1.9999999538459465
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005023",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        0.999999996228107,
+        1.999999992456214
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005024",
+      "native_shape": [
+        199,
+        199,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999885355901,
+        1.9999999770711803
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005025",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005026",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005027",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005028",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005029",
+      "native_shape": [
+        191,
+        191,
+        28
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999881214298,
+        1.9999999762428595
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005030",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005031",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005032",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005033",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        0.9999999935074978,
+        0.9999999935074978,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005034",
+      "native_shape": [
+        199,
+        199,
+        32
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005035",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005036",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005037",
+      "native_shape": [
+        191,
+        191,
+        28
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999830640899,
+        1.9999999661281798
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005038",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005039",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.000000010643964,
+        1.0000000096584059,
+        2.0000000302232257
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005040",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005041",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005042",
+      "native_shape": [
+        191,
+        191,
+        32
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005043",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005044",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005045",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005046",
+      "native_shape": [
+        199,
+        199,
+        34
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005048",
+      "native_shape": [
+        320,
+        320,
+        20
+      ],
+      "native_spacing": [
+        0.625,
+        0.625,
+        3.5999999046325684
+      ],
+      "label_voxels_cropped": 669
+    },
+    {
+      "case_id": "005049",
+      "native_shape": [
+        256,
+        256,
+        18
+      ],
+      "native_spacing": [
+        0.75,
+        0.7499999952770301,
+        4.000000046778986
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005050",
+      "native_shape": [
+        512,
+        512,
+        50
+      ],
+      "native_spacing": [
+        0.2734380066394806,
+        0.2734389909761663,
+        2.2000099790443963
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005051",
+      "native_shape": [
+        512,
+        512,
+        34
+      ],
+      "native_spacing": [
+        0.3124980265515121,
+        0.31249697664134235,
+        2.8000405489841063
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005052",
+      "native_shape": [
+        512,
+        512,
+        47
+      ],
+      "native_spacing": [
+        0.2734410831271109,
+        0.2734399450986739,
+        2.199980301512337
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005053",
+      "native_shape": [
+        512,
+        512,
+        46
+      ],
+      "native_spacing": [
+        0.2734390554074695,
+        0.2734359640730434,
+        2.2000995032017436
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005054",
+      "native_shape": [
+        512,
+        512,
+        45
+      ],
+      "native_spacing": [
+        0.2734380066394806,
+        0.2734380066394806,
+        2.200000047683716
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005055",
+      "native_shape": [
+        512,
+        512,
+        38
+      ],
+      "native_spacing": [
+        0.31250096691413964,
+        0.31250100067707126,
+        2.7999293438642656
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005057",
+      "native_shape": [
+        512,
+        512,
+        34
+      ],
+      "native_spacing": [
+        0.3125000457006635,
+        0.3125009706165589,
+        2.799810050675144
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005058",
+      "native_shape": [
+        512,
+        512,
+        39
+      ],
+      "native_spacing": [
+        0.2734380066394806,
+        0.2734380066394806,
+        2.200000047683716
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005059",
+      "native_shape": [
+        512,
+        512,
+        46
+      ],
+      "native_spacing": [
+        0.2734348758993972,
+        0.27343587671012326,
+        2.19996913289101
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005060",
+      "native_shape": [
+        512,
+        512,
+        34
+      ],
+      "native_spacing": [
+        0.312499984733447,
+        0.31249814983828655,
+        2.8000695369462036
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005061",
+      "native_shape": [
+        512,
+        512,
+        35
+      ],
+      "native_spacing": [
+        0.31249605308984113,
+        0.3124988569682643,
+        2.800031245753043
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005063",
+      "native_shape": [
+        512,
+        512,
+        29
+      ],
+      "native_spacing": [
+        0.35156301255267625,
+        0.3515668285358552,
+        3.0002605769046196
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005065",
+      "native_shape": [
+        512,
+        512,
+        42
+      ],
+      "native_spacing": [
+        0.2734390953494434,
+        0.27343792753888163,
+        2.200019744442138
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005067",
+      "native_shape": [
+        512,
+        512,
+        42
+      ],
+      "native_spacing": [
+        0.2734380066394806,
+        0.2734351077363313,
+        2.2000508832159773
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005068",
+      "native_shape": [
+        512,
+        512,
+        39
+      ],
+      "native_spacing": [
+        0.312498993458007,
+        0.31249599563204195,
+        2.7999306034927707
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005069",
+      "native_shape": [
+        512,
+        512,
+        34
+      ],
+      "native_spacing": [
+        0.2734379578264995,
+        0.2734379524092407,
+        2.999938660402571
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005070",
+      "native_shape": [
+        512,
+        512,
+        40
+      ],
+      "native_spacing": [
+        0.3125011628239157,
+        0.3125028499288975,
+        2.7999702052067623
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005073",
+      "native_shape": [
+        160,
+        160,
+        62
+      ],
+      "native_spacing": [
+        0.9999999776855691,
+        0.9999999874771905,
+        2.000000031636977
+      ],
+      "label_voxels_cropped": 2675
+    },
+    {
+      "case_id": "005074",
+      "native_shape": [
+        140,
+        140,
+        49
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000282496166,
+        2.0000000564992333
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005075",
+      "native_shape": [
+        199,
+        199,
+        40
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005076",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005077",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005078",
+      "native_shape": [
+        199,
+        199,
+        40
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005079",
+      "native_shape": [
+        199,
+        199,
+        43
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005080",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005081",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005082",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005083",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005084",
+      "native_shape": [
+        180,
+        180,
+        40
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005085",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005086",
+      "native_shape": [
+        195,
+        195,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005087",
+      "native_shape": [
+        180,
+        180,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005088",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005089",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005090",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005091",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005092",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005093",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005094",
+      "native_shape": [
+        199,
+        199,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005095",
+      "native_shape": [
+        180,
+        180,
+        33
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005096",
+      "native_shape": [
+        180,
+        180,
+        45
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005097",
+      "native_shape": [
+        179,
+        179,
+        36
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005098",
+      "native_shape": [
+        180,
+        180,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "005099",
+      "native_shape": [
+        199,
+        199,
+        49
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006000",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999922271403,
+        1.9999999844542806
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006001",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        0.9999999710796291,
+        0.9999999967818031,
+        1.999999965305665
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006002",
+      "native_shape": [
+        160,
+        160,
+        44
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999747623477,
+        1.9999999495246954
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006003",
+      "native_shape": [
+        160,
+        160,
+        41
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999905741426,
+        1.9999999811482851
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006004",
+      "native_shape": [
+        160,
+        160,
+        44
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000117648895,
+        2.000000023529779
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006005",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000090844599,
+        2.0000000181689197
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006006",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000259906763,
+        2.0000000519813526
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006007",
+      "native_shape": [
+        400,
+        400,
+        36
+      ],
+      "native_spacing": [
+        0.4000000059604645,
+        0.399999988902249,
+        2.9999998366962264
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006008",
+      "native_shape": [
+        400,
+        400,
+        40
+      ],
+      "native_spacing": [
+        0.40000000449135586,
+        0.3999999973214546,
+        3.0000013829962136
+      ],
+      "label_voxels_cropped": 1923
+    },
+    {
+      "case_id": "006009",
+      "native_shape": [
+        400,
+        400,
+        32
+      ],
+      "native_spacing": [
+        0.4000000059604645,
+        0.399999997454621,
+        3.000002130411336
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006010",
+      "native_shape": [
+        400,
+        400,
+        32
+      ],
+      "native_spacing": [
+        0.4000000059604645,
+        0.4000000235883227,
+        3.0000011764859034
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006011",
+      "native_shape": [
+        400,
+        400,
+        32
+      ],
+      "native_spacing": [
+        0.40000002834448645,
+        0.40000000284687387,
+        3.0000008030087826
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006012",
+      "native_shape": [
+        400,
+        400,
+        36
+      ],
+      "native_spacing": [
+        0.4000000059604645,
+        0.4000000059604645,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006013",
+      "native_shape": [
+        400,
+        400,
+        32
+      ],
+      "native_spacing": [
+        0.40000001457780265,
+        0.4000000106564258,
+        2.999999435434451
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006014",
+      "native_shape": [
+        160,
+        160,
+        37
+      ],
+      "native_spacing": [
+        1.0000000034792993,
+        1.000000021848544,
+        1.999999989998873
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006015",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        0.9999999794636885,
+        0.9999999873856181,
+        2.000000053882472
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006016",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        0.9999999792391757,
+        0.9999999813098939,
+        1.9999999978102339
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006017",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        0.9999999974379737,
+        0.9999999957523278,
+        2.0000000122707613
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006018",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0,
+        0.999999977066196,
+        1.999999954132392
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006019",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000070816026,
+        2.0000000141632053
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006020",
+      "native_shape": [
+        160,
+        160,
+        52
+      ],
+      "native_spacing": [
+        0.9999999817066545,
+        1.0000000204612345,
+        1.9999999766078695
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006021",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        1.0000000221899576,
+        0.9999999957601977,
+        2.000000058781212
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006022",
+      "native_shape": [
+        199,
+        199,
+        95
+      ],
+      "native_spacing": [
+        1.000000012370204,
+        0.9999999970931321,
+        1.9999999720838073
+      ],
+      "label_voxels_cropped": 95801
+    },
+    {
+      "case_id": "006023",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000011339854,
+        2.0000000022679707
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006024",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0000000078519473,
+        1.0000000295658662,
+        2.0000000035481436
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006025",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999954336865,
+        1.999999990867373
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006029",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        0.9999999991224662,
+        1.0000000119563734,
+        1.9999999430104838
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006030",
+      "native_shape": [
+        160,
+        160,
+        56
+      ],
+      "native_spacing": [
+        0.9999999935104166,
+        0.9999999965806362,
+        2.0000000305232137
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006031",
+      "native_shape": [
+        160,
+        160,
+        55
+      ],
+      "native_spacing": [
+        1.000000021763664,
+        0.9999999964400896,
+        2.0000000453948097
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006033",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0,
+        1.000000017753173,
+        2.000000035506346
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006034",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0,
+        1.000000026150893,
+        2.000000052301786
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006035",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999924081208,
+        1.9999999848162415
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006036",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0000000149929533,
+        1.0000000257495363,
+        1.9999999692532344
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006037",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        1.0000000094727985,
+        1.0,
+        2.000000018945597
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006038",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        0.9999999760825908,
+        0.9999999721054752,
+        2.0000000410072736
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006039",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.000000021321025,
+        1.000000019701632,
+        1.9999999498817616
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006040",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0000000240629021,
+        1.0000000183073774,
+        1.9999999965709223
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006041",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        0.999999972260382,
+        0.9999999894375413,
+        2.0000000418454125
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006042",
+      "native_shape": [
+        400,
+        400,
+        36
+      ],
+      "native_spacing": [
+        0.40000001931709417,
+        0.4000000234734343,
+        3.0000004630594774
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006043",
+      "native_shape": [
+        400,
+        400,
+        36
+      ],
+      "native_spacing": [
+        0.3999999943881282,
+        0.40000002401272855,
+        2.999999917941765
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006044",
+      "native_shape": [
+        400,
+        400,
+        19
+      ],
+      "native_spacing": [
+        0.4000000148184619,
+        0.3999999964687941,
+        4.000000060813253
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006045",
+      "native_shape": [
+        400,
+        400,
+        32
+      ],
+      "native_spacing": [
+        0.4000000059604645,
+        0.39999999795794616,
+        3.000000597030528
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006046",
+      "native_shape": [
+        400,
+        400,
+        32
+      ],
+      "native_spacing": [
+        0.4000000059604645,
+        0.3999999987715692,
+        2.9999957585636854
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006048",
+      "native_shape": [
+        400,
+        400,
+        32
+      ],
+      "native_spacing": [
+        0.39999999071526626,
+        0.3999999888918658,
+        3.000003760470518
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006052",
+      "native_shape": [
+        400,
+        400,
+        32
+      ],
+      "native_spacing": [
+        0.4000000059604645,
+        0.4000000173701099,
+        2.9999986072936506
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006056",
+      "native_shape": [
+        400,
+        400,
+        34
+      ],
+      "native_spacing": [
+        0.40000000638701,
+        0.39999999630835825,
+        2.9999968957036
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006057",
+      "native_shape": [
+        400,
+        400,
+        34
+      ],
+      "native_spacing": [
+        0.3999999875823597,
+        0.4000000135170684,
+        3.0000002450628416
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006059",
+      "native_shape": [
+        400,
+        400,
+        32
+      ],
+      "native_spacing": [
+        0.3999999994457108,
+        0.4000000259381673,
+        2.9999996114990752
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006060",
+      "native_shape": [
+        400,
+        400,
+        34
+      ],
+      "native_spacing": [
+        0.4000000059604645,
+        0.4000000154221846,
+        2.9999955025553904
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006061",
+      "native_shape": [
+        400,
+        400,
+        32
+      ],
+      "native_spacing": [
+        0.4000000059604645,
+        0.3999999860361594,
+        2.9999983108775834
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006062",
+      "native_shape": [
+        400,
+        400,
+        34
+      ],
+      "native_spacing": [
+        0.4000000059604645,
+        0.39999999900467553,
+        3.0000003773774755
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006063",
+      "native_shape": [
+        160,
+        160,
+        49
+      ],
+      "native_spacing": [
+        1.0000000000502258,
+        0.9999999851621343,
+        1.9999999703872657
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006064",
+      "native_shape": [
+        160,
+        160,
+        49
+      ],
+      "native_spacing": [
+        0.9999999874642901,
+        1.0000000163388885,
+        1.9999999791265886
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006065",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000135195393,
+        2.0000000270390785
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006066",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0000000044703972,
+        1.0000000142949241,
+        2.000000040052765
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006067",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        1.0,
+        1.000000012047066,
+        2.000000024094132
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006068",
+      "native_shape": [
+        160,
+        160,
+        50
+      ],
+      "native_spacing": [
+        1.0000000286344934,
+        0.9999999833722873,
+        2.0000000329976837
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006069",
+      "native_shape": [
+        160,
+        160,
+        49
+      ],
+      "native_spacing": [
+        0.9999999950199733,
+        1.0000000053371167,
+        1.99999999096831
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006070",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0000000107225295,
+        1.0000000041244614,
+        1.9999999836037328
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006072",
+      "native_shape": [
+        160,
+        160,
+        43
+      ],
+      "native_spacing": [
+        0.9999999871901103,
+        1.0000000226772257,
+        2.0000000503710016
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006073",
+      "native_shape": [
+        160,
+        160,
+        50
+      ],
+      "native_spacing": [
+        1.00000002369339,
+        0.9999999837625607,
+        2.0000000527977884
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006074",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        1.0,
+        1.000000024540862,
+        2.000000049081724
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006075",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000141291725,
+        2.000000028258345
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006076",
+      "native_shape": [
+        170,
+        170,
+        47
+      ],
+      "native_spacing": [
+        1.0000000274694039,
+        1.0000000106999742,
+        2.000000052612396
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006077",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        1.0000000104715319,
+        0.9999999733801965,
+        2.0000000555991164
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006078",
+      "native_shape": [
+        160,
+        160,
+        50
+      ],
+      "native_spacing": [
+        1.0000000175096755,
+        1.0000000026831,
+        1.999999973828722
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006079",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.0000000234398991,
+        0.9999999727051125,
+        1.999999962217877
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006080",
+      "native_shape": [
+        160,
+        160,
+        50
+      ],
+      "native_spacing": [
+        1.0000000143578731,
+        1.000000017549471,
+        2.0000000293278717
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006081",
+      "native_shape": [
+        160,
+        160,
+        47
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000110110348,
+        2.0000000220220695
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006082",
+      "native_shape": [
+        160,
+        160,
+        49
+      ],
+      "native_spacing": [
+        1.0,
+        0.999999985554992,
+        1.999999971109984
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006083",
+      "native_shape": [
+        160,
+        160,
+        46
+      ],
+      "native_spacing": [
+        1.000000005092312,
+        1.000000000990131,
+        2.0000000025900686
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006084",
+      "native_shape": [
+        160,
+        160,
+        50
+      ],
+      "native_spacing": [
+        0.9999999756748402,
+        1.0000000018249935,
+        2.0000000552250747
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006085",
+      "native_shape": [
+        160,
+        160,
+        50
+      ],
+      "native_spacing": [
+        1.0000000231503452,
+        1.0000000035750967,
+        2.0000000281622863
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "006086",
+      "native_shape": [
+        160,
+        160,
+        59
+      ],
+      "native_spacing": [
+        0.9999999841333741,
+        1.000000007581003,
+        2.0000000086578638
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007006",
+      "native_shape": [
+        120,
+        120,
+        39
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007013",
+      "native_shape": [
+        120,
+        120,
+        47
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007018",
+      "native_shape": [
+        256,
+        256,
+        42
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        3.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007024",
+      "native_shape": [
+        256,
+        256,
+        33
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 10362
+    },
+    {
+      "case_id": "007030",
+      "native_shape": [
+        256,
+        256,
+        33
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 5526
+    },
+    {
+      "case_id": "007031",
+      "native_shape": [
+        256,
+        256,
+        30
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 5657
+    },
+    {
+      "case_id": "007034",
+      "native_shape": [
+        256,
+        256,
+        30
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 23614
+    },
+    {
+      "case_id": "007035",
+      "native_shape": [
+        256,
+        256,
+        28
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 30366
+    },
+    {
+      "case_id": "007039",
+      "native_shape": [
+        139,
+        139,
+        75
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 12762
+    },
+    {
+      "case_id": "007042",
+      "native_shape": [
+        139,
+        139,
+        73
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 30091
+    },
+    {
+      "case_id": "007045",
+      "native_shape": [
+        139,
+        139,
+        80
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 3572
+    },
+    {
+      "case_id": "007046",
+      "native_shape": [
+        159,
+        159,
+        83
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 384
+    },
+    {
+      "case_id": "007047",
+      "native_shape": [
+        139,
+        139,
+        77
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 13871
+    },
+    {
+      "case_id": "007048",
+      "native_shape": [
+        160,
+        160,
+        50
+      ],
+      "native_spacing": [
+        0.9999999829912078,
+        1.0000000159739468,
+        2.0000000001007594
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007050",
+      "native_shape": [
+        150,
+        150,
+        53
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000206203354,
+        2.000000041240671
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007051",
+      "native_shape": [
+        139,
+        139,
+        77
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 37973
+    },
+    {
+      "case_id": "007054",
+      "native_shape": [
+        150,
+        150,
+        58
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000101635749,
+        2.0000000203271497
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007055",
+      "native_shape": [
+        139,
+        139,
+        70
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 11031
+    },
+    {
+      "case_id": "007057",
+      "native_shape": [
+        139,
+        139,
+        75
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 34404
+    },
+    {
+      "case_id": "007059",
+      "native_shape": [
+        139,
+        139,
+        80
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 3699
+    },
+    {
+      "case_id": "007060",
+      "native_shape": [
+        139,
+        139,
+        75
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 13289
+    },
+    {
+      "case_id": "007064",
+      "native_shape": [
+        139,
+        139,
+        73
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 2276
+    },
+    {
+      "case_id": "007067",
+      "native_shape": [
+        139,
+        139,
+        77
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 7690
+    },
+    {
+      "case_id": "007068",
+      "native_shape": [
+        139,
+        139,
+        77
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 3272
+    },
+    {
+      "case_id": "007069",
+      "native_shape": [
+        139,
+        139,
+        70
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 1788
+    },
+    {
+      "case_id": "007070",
+      "native_shape": [
+        160,
+        160,
+        39
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999805525948,
+        1.9999999611051895
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007072",
+      "native_shape": [
+        180,
+        180,
+        59
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999785107219,
+        1.9999999570214437
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007075",
+      "native_shape": [
+        139,
+        139,
+        53
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007076",
+      "native_shape": [
+        179,
+        179,
+        70
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 2465
+    },
+    {
+      "case_id": "007078",
+      "native_shape": [
+        139,
+        139,
+        73
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 6222
+    },
+    {
+      "case_id": "007080",
+      "native_shape": [
+        139,
+        139,
+        57
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007081",
+      "native_shape": [
+        139,
+        139,
+        60
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007082",
+      "native_shape": [
+        139,
+        139,
+        65
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 1282
+    },
+    {
+      "case_id": "007083",
+      "native_shape": [
+        120,
+        120,
+        65
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 12509
+    },
+    {
+      "case_id": "007089",
+      "native_shape": [
+        139,
+        139,
+        73
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 3453
+    },
+    {
+      "case_id": "007090",
+      "native_shape": [
+        139,
+        139,
+        80
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 8206
+    },
+    {
+      "case_id": "007091",
+      "native_shape": [
+        139,
+        139,
+        60
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 775
+    },
+    {
+      "case_id": "007093",
+      "native_shape": [
+        139,
+        139,
+        77
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 27339
+    },
+    {
+      "case_id": "007100",
+      "native_shape": [
+        139,
+        139,
+        77
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 3962
+    },
+    {
+      "case_id": "007102",
+      "native_shape": [
+        139,
+        139,
+        73
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 12974
+    },
+    {
+      "case_id": "007103",
+      "native_shape": [
+        139,
+        139,
+        85
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 44509
+    },
+    {
+      "case_id": "007105",
+      "native_shape": [
+        139,
+        139,
+        77
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 18386
+    },
+    {
+      "case_id": "007106",
+      "native_shape": [
+        139,
+        139,
+        63
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 4250
+    },
+    {
+      "case_id": "007109",
+      "native_shape": [
+        256,
+        256,
+        33
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 4552
+    },
+    {
+      "case_id": "007111",
+      "native_shape": [
+        256,
+        256,
+        28
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 13129
+    },
+    {
+      "case_id": "007112",
+      "native_shape": [
+        256,
+        256,
+        32
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 9663
+    },
+    {
+      "case_id": "007130",
+      "native_shape": [
+        256,
+        256,
+        28
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 668
+    },
+    {
+      "case_id": "007132",
+      "native_shape": [
+        256,
+        256,
+        29
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 2352
+    },
+    {
+      "case_id": "007134",
+      "native_shape": [
+        256,
+        256,
+        29
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 3892
+    },
+    {
+      "case_id": "007135",
+      "native_shape": [
+        512,
+        512,
+        34
+      ],
+      "native_spacing": [
+        0.2930000797714527,
+        0.2929999142271797,
+        2.9999990532249843
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007137",
+      "native_shape": [
+        256,
+        256,
+        28
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 5691
+    },
+    {
+      "case_id": "007138",
+      "native_shape": [
+        256,
+        256,
+        27
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 2500
+    },
+    {
+      "case_id": "007154",
+      "native_shape": [
+        256,
+        256,
+        29
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 5330
+    },
+    {
+      "case_id": "007155",
+      "native_shape": [
+        512,
+        512,
+        50
+      ],
+      "native_spacing": [
+        0.2930000126361847,
+        0.29299998084046547,
+        2.999999618829255
+      ],
+      "label_voxels_cropped": 25476
+    },
+    {
+      "case_id": "007156",
+      "native_shape": [
+        256,
+        256,
+        28
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 6540
+    },
+    {
+      "case_id": "007157",
+      "native_shape": [
+        256,
+        256,
+        30
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 18592
+    },
+    {
+      "case_id": "007158",
+      "native_shape": [
+        256,
+        256,
+        28
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 4394
+    },
+    {
+      "case_id": "007159",
+      "native_shape": [
+        256,
+        256,
+        26
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 4365
+    },
+    {
+      "case_id": "007160",
+      "native_shape": [
+        256,
+        256,
+        29
+      ],
+      "native_spacing": [
+        0.546875,
+        0.546875,
+        5.0
+      ],
+      "label_voxels_cropped": 568
+    },
+    {
+      "case_id": "007161",
+      "native_shape": [
+        256,
+        256,
+        33
+      ],
+      "native_spacing": [
+        0.703125,
+        0.703125,
+        5.0
+      ],
+      "label_voxels_cropped": 7372
+    },
+    {
+      "case_id": "007164",
+      "native_shape": [
+        150,
+        150,
+        58
+      ],
+      "native_spacing": [
+        0.9999999930150145,
+        1.0000000083400258,
+        1.99999994581794
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007165",
+      "native_shape": [
+        150,
+        150,
+        58
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000050521023,
+        2.0000000101042046
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007166",
+      "native_shape": [
+        150,
+        150,
+        50
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000268464448,
+        2.0000000536928897
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007169",
+      "native_shape": [
+        150,
+        150,
+        53
+      ],
+      "native_spacing": [
+        0.9999999816680475,
+        0.9999999834083657,
+        1.9999999648601265
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007170",
+      "native_shape": [
+        180,
+        180,
+        55
+      ],
+      "native_spacing": [
+        1.0000000011919985,
+        1.000000008793777,
+        1.9999999629025298
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007180",
+      "native_shape": [
+        180,
+        180,
+        43
+      ],
+      "native_spacing": [
+        0.9999999717292983,
+        0.9999999805915585,
+        2.0000000272183738
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007184",
+      "native_shape": [
+        159,
+        159,
+        77
+      ],
+      "native_spacing": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007185",
+      "native_shape": [
+        150,
+        150,
+        58
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999793569543,
+        1.9999999587139086
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007186",
+      "native_shape": [
+        150,
+        150,
+        47
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999958576695,
+        1.999999991715339
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007188",
+      "native_shape": [
+        150,
+        150,
+        58
+      ],
+      "native_spacing": [
+        1.0,
+        1.000000011670438,
+        2.000000023340876
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007189",
+      "native_shape": [
+        180,
+        180,
+        55
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000239269549,
+        2.0000000478539097
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007190",
+      "native_shape": [
+        150,
+        150,
+        40
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999735572824,
+        1.9999999471145649
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007194",
+      "native_shape": [
+        150,
+        150,
+        52
+      ],
+      "native_spacing": [
+        1.0,
+        1.000000010651421,
+        2.000000021302842
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007195",
+      "native_shape": [
+        150,
+        150,
+        58
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999924451437,
+        1.9999999848902874
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007198",
+      "native_shape": [
+        150,
+        150,
+        52
+      ],
+      "native_spacing": [
+        0.9999999983128303,
+        1.0000000238529345,
+        1.9999999703128382
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007202",
+      "native_shape": [
+        180,
+        180,
+        58
+      ],
+      "native_spacing": [
+        1.0,
+        1.0000000263250175,
+        2.000000052650035
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007203",
+      "native_shape": [
+        180,
+        180,
+        56
+      ],
+      "native_spacing": [
+        1.0000000132812403,
+        0.9999999732670233,
+        1.9999999639599748
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007204",
+      "native_shape": [
+        160,
+        160,
+        49
+      ],
+      "native_spacing": [
+        1.0000000295584952,
+        1.0,
+        2.0000000591169904
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007205",
+      "native_shape": [
+        140,
+        140,
+        50
+      ],
+      "native_spacing": [
+        1.0000000094361634,
+        1.0,
+        2.000000018872327
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007207",
+      "native_shape": [
+        150,
+        150,
+        49
+      ],
+      "native_spacing": [
+        1.0000000215391744,
+        1.0000000053434608,
+        1.9999999614867028
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007208",
+      "native_shape": [
+        180,
+        180,
+        49
+      ],
+      "native_spacing": [
+        1.0000000078028963,
+        0.9999999819561409,
+        1.9999999587521564
+      ],
+      "label_voxels_cropped": 0
+    },
+    {
+      "case_id": "007209",
+      "native_shape": [
+        140,
+        140,
+        39
+      ],
+      "native_spacing": [
+        1.0,
+        0.9999999792483776,
+        1.9999999584967552
+      ],
+      "label_voxels_cropped": 0
+    }
+  ]
+}

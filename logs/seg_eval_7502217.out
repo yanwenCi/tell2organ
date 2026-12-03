@@ -1,0 +1,205 @@
+=== runs/ctrl_random/seed0
+=== runs/film_dec_all/seed0
+=== runs/film_dec_all/seed1
+=== runs/film_dec_all/seed2
+=== runs/film_dec_single/seed0
+=== runs/film_dec_single/seed1
+=== runs/film_dec_single/seed2
+=== runs/film_head_all/seed0
+=== runs/film_head_all/seed1
+=== runs/film_head_all/seed2
+=== runs/film_head_single/seed0
+=== runs/film_head_single/seed1
+=== runs/film_head_single/seed2
+=== runs/mc/seed0
+=== runs/mc/seed1
+=== runs/mc/seed2
+=== runs/ml_all/seed0
+=== runs/ml_all/seed1
+=== runs/ml_all/seed2
+
+config                            Dice            HD95       Off     Vol  Empty%   p_holm
+mc                         0.838±0.002       4.41±0.05    0.0037   1.046     0.0        -
+ml_all                     0.840±0.002       4.36±0.06    0.0042   1.088     0.0    0.001
+film_head_single           0.838±0.002       4.35±0.06    0.0041   1.089     0.0    0.858
+film_head_all              0.841±0.002       4.32±0.06    0.0043   1.084     0.0  7.7e-07
+film_dec_single            0.837±0.003       4.40±0.08    0.0043   1.091     0.0    0.535
+film_dec_all               0.840±0.002       4.34±0.09    0.0044   1.078     0.0 1.48e-05
+ctrl_random                      0.203           63.59    0.1795   9.936     0.0 3.09e-10
+
+LaTeX rows:
+mc & $0.838\pm0.002$ & $4.4$ & $0.0037$ & $1.05$ & $0.0$ \\
+ml all & $0.840\pm0.002$ & $4.4$ & $0.0042$ & $1.09$ & $0.0$ \\
+film head single & $0.838\pm0.002$ & $4.4$ & $0.0041$ & $1.09$ & $0.0$ \\
+film head all & $0.841\pm0.002$ & $4.3$ & $0.0043$ & $1.08$ & $0.0$ \\
+film dec single & $0.837\pm0.003$ & $4.4$ & $0.0043$ & $1.09$ & $0.0$ \\
+film dec all & $0.840\pm0.002$ & $4.3$ & $0.0044$ & $1.08$ & $0.0$ \\
+ctrl random & $0.203\pm0.000$ & $63.6$ & $0.1795$ & $9.94$ & $0.0$ \\
+
+saved runs/table_test_correct.csv
+
+=== Bladder ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+mc                     0.930±0.000        -     3.08±0.08        -   1.022   0.0001     0.0
+ml_all                 0.929±0.002    0.143     3.10±0.15        1   1.032   0.0001     0.0
+film_head_single       0.926±0.002    5e-07     3.14±0.04        1   1.016   0.0001     0.0
+film_head_all          0.931±0.002        1     3.02±0.16        1   1.027   0.0001     0.0
+film_dec_single        0.927±0.003  0.00169     3.17±0.22    0.999   1.036   0.0001     0.0
+film_dec_all           0.930±0.003        1     3.06±0.16        1   1.031   0.0001     0.0
+ctrl_random                  0.275 2.47e-09         62.55 2.47e-09   4.423   0.1727     0.0
+
+=== Bone ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+mc                     0.928±0.000        -     2.82±0.03        -   0.992   0.0000     0.0
+ml_all                 0.927±0.000  0.00391     2.84±0.05        1   1.013   0.0000     0.0
+film_head_single       0.926±0.001 1.66e-05     2.86±0.02        1   0.998   0.0000     0.0
+film_head_all          0.929±0.001        1     2.78±0.04        1   1.018   0.0000     0.0
+film_dec_single        0.926±0.001 0.000741     2.82±0.05        1   1.009   0.0000     0.0
+film_dec_all           0.928±0.001        1     2.82±0.03        1   0.993   0.0000     0.0
+ctrl_random                  0.358 2.47e-09         76.28 2.47e-09   4.821   0.1597     0.0
+
+=== Obturator Internus ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+mc                     0.866±0.001        -     4.25±0.13        -   1.039   0.0002     0.0
+ml_all                 0.867±0.002        1     4.12±0.14     0.74   1.072   0.0003     0.0
+film_head_single       0.865±0.001    0.885     4.17±0.10        1   1.101   0.0002     0.0
+film_head_all          0.868±0.001  0.00862     4.12±0.12    0.255   1.066   0.0003     0.0
+film_dec_single        0.867±0.001        1     4.12±0.09        1   1.077   0.0003     0.0
+film_dec_all           0.868±0.002   0.0166     4.12±0.11    0.134   1.053   0.0003     0.0
+ctrl_random                  0.226 2.47e-09         43.81 2.47e-09   2.816   0.1777     0.0
+
+=== Peripheral Zone ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+mc                     0.780±0.002        -     5.03±0.21        -   1.002   0.0122     0.0
+ml_all                 0.785±0.003  0.00201     5.08±0.13        1   1.084   0.0150     0.0
+film_head_single       0.783±0.003    0.641     4.91±0.24    0.242   1.078   0.0146     0.0
+film_head_all          0.786±0.004 0.000999     4.91±0.10    0.693   1.084   0.0151     0.0
+film_dec_single        0.779±0.004        1     5.05±0.31        1   1.147   0.0174     0.0
+film_dec_all           0.786±0.004 0.000741     4.97±0.25    0.594   1.089   0.0159     0.0
+ctrl_random                  0.153 2.47e-09         61.15 2.47e-09  10.547   0.1898     0.0
+
+=== Transition Zone ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+mc                     0.877±0.003        -     3.67±0.05        -   1.047   0.0108     0.0
+ml_all                 0.881±0.001   0.0436     3.60±0.04        1   1.078   0.0121     0.0
+film_head_single       0.880±0.002   0.0853     3.61±0.05    0.641   1.064   0.0114     0.0
+film_head_all          0.880±0.001    0.123     3.62±0.04        1   1.076   0.0121     0.0
+film_dec_single        0.879±0.004    0.277     3.63±0.07        1   1.044   0.0105     0.0
+film_dec_all           0.880±0.002    0.143     3.62±0.05        1   1.084   0.0124     0.0
+ctrl_random                  0.237 2.47e-09         68.32 2.47e-09   8.420   0.1691     0.0
+
+=== Rectum ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+mc                     0.906±0.001        -     5.38±0.33        -   1.037   0.0008     0.0
+ml_all                 0.908±0.001    0.939     5.20±0.02        1   1.053   0.0007     0.0
+film_head_single       0.905±0.002        1     5.24±0.15        1   1.057   0.0006     0.0
+film_head_all          0.909±0.000   0.0255     5.21±0.04    0.499   1.047   0.0008     0.0
+film_dec_single        0.907±0.000        1     5.29±0.02        1   1.027   0.0008     0.0
+film_dec_all           0.909±0.001   0.0344     5.22±0.06    0.297   1.047   0.0010     0.0
+ctrl_random                  0.219 2.47e-09         73.18 2.47e-09   2.788   0.1774     0.0
+
+=== Seminal Vesicle ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+mc                     0.761±0.004        -     4.61±0.17        -   1.104   0.0013     0.0
+ml_all                 0.764±0.006    0.939     4.48±0.11    0.898   1.128   0.0011     0.0
+film_head_single       0.761±0.008        1     4.49±0.14        1   1.169   0.0013     0.0
+film_head_all          0.765±0.007    0.885     4.49±0.16    0.898   1.112   0.0011     0.0
+film_dec_single        0.758±0.011    0.885     4.60±0.18        1   1.166   0.0013     0.0
+film_dec_all           0.762±0.007        1     4.53±0.15        1   1.089   0.0011     0.0
+ctrl_random                  0.111 2.47e-09         63.02 2.47e-09  14.090   0.1920     0.0
+
+=== Neurovascular Bundle ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+mc                     0.651±0.010        -     6.45±0.31        -   1.122   0.0040     0.0
+ml_all                 0.658±0.005    0.143     6.48±0.13        1   1.246   0.0044     0.0
+film_head_single       0.658±0.007   0.0884     6.41±0.08    0.663   1.230   0.0043     0.0
+film_head_all          0.660±0.006  0.00216     6.41±0.11    0.893   1.242   0.0046     0.0
+film_dec_single        0.653±0.000        1     6.53±0.15        1   1.225   0.0040     0.0
+film_dec_all           0.659±0.005   0.0117     6.41±0.11    0.893   1.237   0.0047     0.0
+ctrl_random                  0.044 2.47e-09         60.40 2.47e-09  31.585   0.1976     0.0
+
+saved runs/table_per_organ_test_correct.csv
+
+config                            Dice            HD95       Off     Vol  Empty%   p_holm
+film_dec_all               0.152±0.044      62.22±5.95    0.1525  10.328     0.0        -
+
+LaTeX rows:
+film dec all & $0.152\pm0.044$ & $62.2$ & $0.1525$ & $10.33$ & $0.0$ \\
+
+saved runs/table_test_null.csv
+
+=== Bladder ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.222±0.144        -    60.46±7.63        -   3.682   0.1425     0.0
+
+=== Bone ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.248±0.087        -    73.38±7.35        -   4.194   0.1388     0.0
+
+=== Obturator Internus ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.218±0.141        -    43.33±4.81        -   2.560   0.1430     0.0
+
+=== Peripheral Zone ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.006±0.007        -    58.83±6.04        -   9.058   0.1733     0.0
+
+=== Transition Zone ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.068±0.054        -    66.36±5.30        -  10.313   0.1646     0.0
+
+=== Rectum ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.258±0.216        -    71.26±6.21        -   2.580   0.1374     0.0
+
+=== Seminal Vesicle ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.168±0.229        -    61.93±5.50        -  13.864   0.1503     0.0
+
+=== Neurovascular Bundle ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.032±0.047        -    62.19±4.82        -  36.371   0.1697     0.0
+
+saved runs/table_per_organ_test_null.csv
+
+config                            Dice            HD95       Off     Vol  Empty%   p_holm
+film_dec_all               0.011±0.001      48.78±0.08    0.1229   3.251     0.0        -
+
+LaTeX rows:
+film dec all & $0.011\pm0.001$ & $48.8$ & $0.1229$ & $3.25$ & $0.0$ \\
+
+saved runs/table_test_shuffled.csv
+
+=== Bladder ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.000±0.000        -    74.04±0.24        -   1.329   0.1326     0.0
+
+=== Bone ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.000±0.000        -    47.63±0.10        -   1.836   0.1243     0.0
+
+=== Obturator Internus ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.000±0.000        -    45.26±0.11        -   0.331   0.1281     0.0
+
+=== Peripheral Zone ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.085±0.005        -    10.93±0.06        -   1.151   0.1259     0.0
+
+=== Transition Zone ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.000±0.000        -    61.10±0.13        -   5.345   0.1308     0.0
+
+=== Rectum ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.001±0.000        -    57.83±0.26        -   0.246   0.1099     0.0
+
+=== Seminal Vesicle ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.000±0.000        -    30.93±0.19        -   0.506   0.0988     0.0
+
+=== Neurovascular Bundle ===
+config                        Dice   p_holm     HD95 (mm)   p_holm     Vol      Off  Empty%
+film_dec_all           0.000±0.000        -    62.51±0.09        -  15.265   0.1330     0.0
+
+saved runs/table_per_organ_test_shuffled.csv

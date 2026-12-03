@@ -1,0 +1,5 @@
+skip runs_reg/instruct/seed0 (no best.pt)
+skip runs_reg/instruct/seed1 (no best.pt)
+skip runs_reg/instruct/seed2 (no best.pt)
+skip runs_reg/instruct_gtcond/seed0 (no best.pt)
+nothing to aggregate

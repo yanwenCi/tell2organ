@@ -1,0 +1,71 @@
+=== runs_reg/text_lam08/seed0 (synthetic, best.pt)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+[test] 57 cases
+[1/57] synth_001001
+[2/57] synth_002008
+[3/57] synth_002050
+[4/57] synth_002063
+[5/57] synth_002067
+[6/57] synth_002073
+[7/57] synth_002080
+[8/57] synth_002081
+[9/57] synth_002082
+[10/57] synth_003002
+[11/57] synth_003011
+[12/57] synth_003012
+[13/57] synth_003039
+[14/57] synth_003042
+[15/57] synth_003057
+[16/57] synth_003059
+[17/57] synth_003067
+[18/57] synth_003070
+[19/57] synth_003107
+[20/57] synth_003123
+[21/57] synth_003131
+[22/57] synth_003146
+[23/57] synth_003157
+[24/57] synth_003166
+[25/57] synth_003188
+[26/57] synth_003200
+[27/57] synth_003201
+[28/57] synth_003203
+[29/57] synth_003217
+[30/57] synth_004004
+[31/57] synth_004006
+[32/57] synth_004014
+[33/57] synth_004035
+[34/57] synth_005009
+[35/57] synth_005031
+[36/57] synth_005032
+[37/57] synth_005033
+[38/57] synth_005043
+[39/57] synth_005045
+[40/57] synth_005058
+[41/57] synth_005085
+[42/57] synth_005095
+[43/57] synth_006000
+[44/57] synth_006010
+[45/57] synth_006039
+[46/57] synth_006065
+[47/57] synth_006066
+[48/57] synth_006068
+[49/57] synth_006078
+[50/57] synth_007060
+[51/57] synth_007075
+[52/57] synth_007081
+[53/57] synth_007135
+[54/57] synth_007184
+[55/57] synth_007185
+[56/57] synth_007189
+[57/57] synth_007194
+
+mode            Dice    HD95   fold%     EPE
+all           0.8958    2.19   0.780    2.53
+composed      0.8959    2.19   0.000     nan
+heldout       0.8959    2.19   0.000     nan
+identity      0.7025    4.65   0.000    4.04
+null          0.5894    8.35   0.578    7.04
+selectivity: mean target gain vs 'all' = +0.0001, mean non-target change = +0.0001
+saved -> runs_reg/text_lam08/seed0/reg_eval_synthetic
+no ./longitudinal/pairs.csv: longitudinal evaluation skipped

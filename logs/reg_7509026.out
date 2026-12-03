@@ -1,0 +1,9 @@
+0 text_lam08 seed0
+1 text_lam08 seed1
+2 text_lam08 seed2
+3 text_lamcond seed0
+4 text_lamcond seed1
+5 text_lamcond seed2
+6 multihot_lam08 seed0
+7 text_synthonly seed0
+8 text_intersubj seed0

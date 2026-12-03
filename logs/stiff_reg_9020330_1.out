@@ -1,0 +1,8 @@
+=== train runs_reg/stiff/seed1
+[train] 472 cases
+[valid] 60 cases
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg_stiff.py:125: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+[2026-12-01T22:22:40.752] error: *** JOB 9020332 ON nid010506 CANCELLED AT 2026-12-01T22:22:40 DUE to SIGNAL Terminated ***

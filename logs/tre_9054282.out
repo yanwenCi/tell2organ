@@ -1,0 +1,548 @@
+=== runs_reg/stiff_aff_as/seed0 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+setting                    Dice     PZ     TZ    Bla    Rec P affRMS B affRMS R affRMS  fold%   EPE    TRE TREmed
+identity                  0.693  0.756  0.900  0.677  0.647    0.000    0.000    0.000  0.000   nan   3.50   3.08
+free                      0.805  0.771  0.915  0.816  0.834    1.325    2.005    3.162  0.693   nan   3.08   2.75
+prostate_rigid            0.760  0.737  0.893  0.791  0.772    0.018    1.808    2.761  0.673   nan   3.54   3.15
+prostate_sv_rigid         0.748  0.738  0.893  0.785  0.717    0.016    1.777    2.011  0.676   nan   3.54   3.16
+prostate_bone_rigid       0.738  0.739  0.894  0.795  0.776    0.018    1.856    2.872  0.671   nan   3.55   3.24
+bladder_rectum_rigid      0.734  0.760  0.918  0.672  0.645    1.028    0.024    0.017  0.697   nan   3.31   2.84
+all_rigid                 0.690  0.744  0.896  0.674  0.646    0.012    0.016    0.017  0.623   nan   3.54   3.20
+prostate=0                0.805  0.771  0.915  0.816  0.834    1.325    2.005    3.162  0.693   nan   3.08   2.75
+prostate=0.25             0.805  0.773  0.914  0.817  0.832    1.325    2.002    3.178  0.693   nan   3.26   2.96
+prostate=0.5              0.801  0.762  0.909  0.818  0.828    0.871    1.971    3.147  0.686   nan   3.38   2.83
+prostate=0.75             0.778  0.740  0.894  0.806  0.806    0.048    1.891    3.085  0.677   nan   3.53   3.18
+prostate=1                0.760  0.737  0.893  0.791  0.772    0.018    1.808    2.761  0.673   nan   3.54   3.15
+(affRMS: RMS distance in mm of the field from the best affine map inside the region; 0 = affine)
+(TRE: landmark error in mm, mean / median over 78 landmarks)
+saved -> runs_reg/stiff_aff_as/seed0/reg_stiff_eval_AS_baseline_prealign_ldmk
+=== runs_reg/stiff_aff_as/seed1 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+setting                    Dice     PZ     TZ    Bla    Rec P affRMS B affRMS R affRMS  fold%   EPE    TRE TREmed
+identity                  0.693  0.756  0.900  0.677  0.647    0.000    0.000    0.000  0.000   nan   3.50   3.08
+free                      0.782  0.755  0.916  0.786  0.812    1.807    2.352    3.873  0.087   nan   3.31   2.96
+prostate_rigid            0.754  0.757  0.894  0.764  0.754    0.018    1.839    3.111  0.099   nan   3.37   3.05
+prostate_sv_rigid         0.741  0.757  0.894  0.757  0.695    0.015    1.706    1.757  0.099   nan   3.40   3.09
+prostate_bone_rigid       0.733  0.758  0.896  0.765  0.745    0.015    1.839    2.950  0.085   nan   3.39   3.04
+bladder_rectum_rigid      0.732  0.763  0.915  0.683  0.650    1.362    0.054    0.023  0.101   nan   3.37   3.09
+all_rigid                 0.697  0.762  0.899  0.676  0.650    0.011    0.037    0.022  0.093   nan   3.37   3.06
+prostate=0                0.782  0.755  0.916  0.786  0.812    1.807    2.352    3.873  0.087   nan   3.31   2.96
+prostate=0.25             0.780  0.749  0.915  0.786  0.810    1.730    2.405    3.893  0.089   nan   3.36   2.78
+prostate=0.5              0.779  0.761  0.905  0.780  0.807    0.822    2.222    3.795  0.091   nan   3.15   2.89
+prostate=0.75             0.766  0.760  0.895  0.771  0.783    0.036    2.019    3.611  0.095   nan   3.34   3.05
+prostate=1                0.754  0.757  0.894  0.764  0.754    0.018    1.839    3.111  0.099   nan   3.37   3.05
+(affRMS: RMS distance in mm of the field from the best affine map inside the region; 0 = affine)
+(TRE: landmark error in mm, mean / median over 78 landmarks)
+saved -> runs_reg/stiff_aff_as/seed1/reg_stiff_eval_AS_baseline_prealign_ldmk
+=== runs_reg/stiff_aff_as/seed2 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+setting                    Dice     PZ     TZ    Bla    Rec P affRMS B affRMS R affRMS  fold%   EPE    TRE TREmed
+identity                  0.693  0.756  0.900  0.677  0.647    0.000    0.000    0.000  0.000   nan   3.50   3.08
+free                      0.783  0.743  0.901  0.806  0.808    1.577    2.079    3.185  0.176   nan   3.45   3.09
+prostate_rigid            0.758  0.757  0.896  0.783  0.759    0.020    1.668    2.707  0.203   nan   3.52   3.04
+prostate_sv_rigid         0.750  0.757  0.893  0.778  0.720    0.018    1.596    1.926  0.205   nan   3.51   3.02
+prostate_bone_rigid       0.737  0.759  0.893  0.780  0.757    0.017    1.578    2.637  0.206   nan   3.49   2.97
+bladder_rectum_rigid      0.738  0.780  0.913  0.684  0.651    1.010    0.027    0.024  0.213   nan   3.17   2.64
+all_rigid                 0.698  0.759  0.893  0.684  0.650    0.012    0.031    0.021  0.171   nan   3.44   2.92
+prostate=0                0.783  0.743  0.901  0.806  0.808    1.577    2.079    3.185  0.176   nan   3.45   3.09
+prostate=0.25             0.783  0.743  0.901  0.806  0.807    1.331    2.099    3.152  0.179   nan   3.84   3.62
+prostate=0.5              0.781  0.763  0.906  0.806  0.797    0.639    2.020    3.067  0.193   nan   3.47   3.01
+prostate=0.75             0.767  0.760  0.897  0.795  0.777    0.049    1.847    2.968  0.200   nan   3.49   3.05
+prostate=1                0.758  0.757  0.896  0.783  0.759    0.020    1.668    2.707  0.203   nan   3.52   3.04
+(affRMS: RMS distance in mm of the field from the best affine map inside the region; 0 = affine)
+(TRE: landmark error in mm, mean / median over 78 landmarks)
+saved -> runs_reg/stiff_aff_as/seed2/reg_stiff_eval_AS_baseline_prealign_ldmk
+=== runs_reg/stiff_v2/seed0 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+setting                    Dice     PZ     TZ    Bla    Rec P rigRMS B rigRMS R rigRMS  fold%   EPE    TRE TREmed
+identity                  0.693  0.756  0.900  0.677  0.647    0.000    0.000    0.000  0.000   nan   3.50   3.08
+free                      0.801  0.763  0.913  0.808  0.836    1.813    3.694    5.848  0.052   nan   3.29   2.89
+prostate_rigid            0.758  0.659  0.855  0.802  0.819    1.114    3.553    5.874  0.049   nan   6.07   5.35
+prostate_sv_rigid         0.731  0.645  0.847  0.795  0.786    1.008    3.448    5.209  0.049   nan   6.03   5.33
+prostate_bone_rigid       0.735  0.655  0.855  0.806  0.822    1.197    3.671    5.949  0.057   nan   5.99   4.96
+bladder_rectum_rigid      0.751  0.755  0.911  0.679  0.652    1.929    1.351    1.611  0.045   nan   3.53   2.89
+all_rigid                 0.676  0.654  0.859  0.708  0.662    1.065    1.525    1.725  0.067   nan   5.68   4.94
+prostate=0                0.801  0.763  0.913  0.808  0.836    1.813    3.694    5.848  0.052   nan   3.29   2.89
+prostate=0.25             0.803  0.764  0.915  0.809  0.837    1.901    3.691    5.908  0.053   nan   3.15   2.65
+prostate=0.5              0.797  0.738  0.905  0.810  0.835    1.982    3.680    5.938  0.054   nan   3.41   2.95
+prostate=0.75             0.777  0.682  0.870  0.809  0.827    1.676    3.613    5.939  0.052   nan   5.36   4.49
+prostate=1                0.758  0.659  0.855  0.802  0.819    1.114    3.553    5.874  0.049   nan   6.07   5.35
+(rigRMS: RMS distance in mm of the field from the best rigid map inside the region; 0 = rigid)
+(TRE: landmark error in mm, mean / median over 78 landmarks)
+saved -> runs_reg/stiff_v2/seed0/reg_stiff_eval_AS_baseline_prealign_ldmk
+=== runs_reg/stiff_v2/seed1 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+setting                    Dice     PZ     TZ    Bla    Rec P rigRMS B rigRMS R rigRMS  fold%   EPE    TRE TREmed
+identity                  0.693  0.756  0.900  0.677  0.647    0.000    0.000    0.000  0.000   nan   3.50   3.08
+free                      0.784  0.748  0.906  0.782  0.807    1.824    2.865    4.880  0.010   nan   3.33   2.80
+prostate_rigid            0.747  0.677  0.851  0.782  0.793    0.874    2.999    4.791  0.010   nan   5.60   5.31
+prostate_sv_rigid         0.720  0.678  0.863  0.771  0.749    0.691    2.840    3.683  0.011   nan   5.17   4.63
+prostate_bone_rigid       0.726  0.685  0.856  0.779  0.792    0.891    2.960    4.704  0.009   nan   5.51   5.28
+bladder_rectum_rigid      0.743  0.753  0.907  0.678  0.668    1.786    0.809    1.036  0.010   nan   3.62   3.22
+all_rigid                 0.670  0.672  0.864  0.694  0.665    0.800    1.040    0.964  0.010   nan   5.00   4.83
+prostate=0                0.784  0.748  0.906  0.782  0.807    1.824    2.865    4.880  0.010   nan   3.33   2.80
+prostate=0.25             0.783  0.739  0.901  0.782  0.807    1.769    2.876    4.893  0.010   nan   3.49   2.99
+prostate=0.5              0.779  0.723  0.895  0.783  0.805    1.844    2.844    4.891  0.010   nan   3.75   3.25
+prostate=0.75             0.762  0.678  0.869  0.783  0.802    1.590    2.892    4.910  0.010   nan   5.28   4.92
+prostate=1                0.747  0.677  0.851  0.782  0.793    0.874    2.999    4.791  0.010   nan   5.60   5.31
+(rigRMS: RMS distance in mm of the field from the best rigid map inside the region; 0 = rigid)
+(TRE: landmark error in mm, mean / median over 78 landmarks)
+saved -> runs_reg/stiff_v2/seed1/reg_stiff_eval_AS_baseline_prealign_ldmk
+=== runs_reg/stiff_v2/seed2 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+setting                    Dice     PZ     TZ    Bla    Rec P rigRMS B rigRMS R rigRMS  fold%   EPE    TRE TREmed
+identity                  0.693  0.756  0.900  0.677  0.647    0.000    0.000    0.000  0.000   nan   3.50   3.08
+free                      0.781  0.776  0.910  0.795  0.795    1.987    2.912    5.220  0.003   nan   3.28   2.73
+prostate_rigid            0.739  0.700  0.851  0.794  0.770    0.508    3.112    4.781  0.003   nan   5.02   4.78
+prostate_sv_rigid         0.724  0.701  0.855  0.787  0.738    0.482    3.097    3.810  0.003   nan   4.87   4.49
+prostate_bone_rigid       0.723  0.704  0.856  0.791  0.772    0.545    3.000    4.698  0.003   nan   4.95   4.78
+bladder_rectum_rigid      0.731  0.765  0.906  0.684  0.657    1.598    0.714    0.776  0.003   nan   3.41   3.04
+all_rigid                 0.680  0.698  0.863  0.697  0.658    0.638    0.974    0.708  0.003   nan   4.61   4.47
+prostate=0                0.781  0.776  0.910  0.795  0.795    1.987    2.912    5.220  0.003   nan   3.28   2.73
+prostate=0.25             0.781  0.777  0.909  0.797  0.795    2.102    2.916    5.242  0.003   nan   3.30   2.76
+prostate=0.5              0.773  0.758  0.890  0.798  0.791    1.718    2.955    5.187  0.003   nan   3.98   3.60
+prostate=0.75             0.756  0.718  0.863  0.797  0.783    0.857    3.053    5.042  0.003   nan   4.86   4.65
+prostate=1                0.739  0.700  0.851  0.794  0.770    0.508    3.112    4.781  0.003   nan   5.02   4.78
+(rigRMS: RMS distance in mm of the field from the best rigid map inside the region; 0 = rigid)
+(TRE: landmark error in mm, mean / median over 78 landmarks)
+saved -> runs_reg/stiff_v2/seed2/reg_stiff_eval_AS_baseline_prealign_ldmk
+=== runs_reg/vxm/seed0 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+mode            Dice    HD95   fold%     EPE     TRE  TREmed
+all           0.8118    4.45   0.413     nan    2.94    2.41
+identity      0.6932    6.84   0.000     nan    3.50    3.08
+saved -> runs_reg/vxm/seed0/reg_eval_AS_baseline_prealign_ldmk
+=== runs_reg/vxm/seed1 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+mode            Dice    HD95   fold%     EPE     TRE  TREmed
+all           0.8103    4.47   0.025     nan    2.92    2.37
+identity      0.6932    6.84   0.000     nan    3.50    3.08
+saved -> runs_reg/vxm/seed1/reg_eval_AS_baseline_prealign_ldmk
+=== runs_reg/vxm/seed2 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+mode            Dice    HD95   fold%     EPE     TRE  TREmed
+all           0.8173    4.38   0.315     nan    3.01    2.56
+identity      0.6932    6.84   0.000     nan    3.50    3.08
+saved -> runs_reg/vxm/seed2/reg_eval_AS_baseline_prealign_ldmk
+=== runs_reg/tm/seed0 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+mode            Dice    HD95   fold%     EPE     TRE  TREmed
+all           0.8259    4.32   0.000     nan    2.66    1.92
+identity      0.6932    6.84   0.000     nan    3.50    3.08
+saved -> runs_reg/tm/seed0/reg_eval_AS_baseline_prealign_ldmk
+=== runs_reg/tm/seed1 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+mode            Dice    HD95   fold%     EPE     TRE  TREmed
+all           0.8253    4.29   0.000     nan    2.60    2.16
+identity      0.6932    6.84   0.000     nan    3.50    3.08
+saved -> runs_reg/tm/seed1/reg_eval_AS_baseline_prealign_ldmk
+=== runs_reg/tm/seed2 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+mode            Dice    HD95   fold%     EPE     TRE  TREmed
+all           0.8263    4.35   0.000     nan    2.67    2.20
+identity      0.6932    6.84   0.000     nan    3.50    3.08
+saved -> runs_reg/tm/seed2/reg_eval_AS_baseline_prealign_ldmk
+=== runs_reg/vxm_unsup/seed0 (AS_baseline)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_baseline_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v01_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v01_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v01_to_AS127_v03
+[12/13] AS127_v01_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+mode            Dice    HD95   fold%     EPE     TRE  TREmed
+all           0.7974    5.27   0.003     nan    2.63    2.24
+identity      0.6932    6.84   0.000     nan    3.50    3.08
+saved -> runs_reg/vxm_unsup/seed0/reg_eval_AS_baseline_prealign_ldmk
+
+pairs: AS_baseline_prealign_ldmk   (rigRMS / affRMS = RMS distance from the best rigid / affine map, mm; 0 = rigid / affine)
+config        setting                   n        Dice          PZ          TZ          SV         NVB     Bladder      Rectum        Bone          OI    P rigRMS   SV rigRMS    B rigRMS    R rigRMS Bone rigRMS  NVB rigRMS    P affRMS   SV affRMS    B affRMS    R affRMS Bone affRMS  NVB affRMS       Fold%         EPE         TRE      TREmed
+stiff_aff_as  identity                  3       0.693       0.756       0.900       0.580       0.537       0.677       0.647       0.673       0.775       0.000       0.000       0.000       0.000       0.000       0.000       0.000       0.000       0.000       0.000       0.000       0.000       0.000         nan       3.505       3.085
+stiff_aff_as  free                      3       0.790       0.756       0.911       0.667       0.633       0.803       0.818       0.855       0.878       2.145       3.102       3.228       5.323       3.551       2.425       1.570       2.020       2.146       3.407       2.692       1.673       0.319         nan       3.281       2.934
+stiff_aff_as  prostate_rigid            3       0.758       0.751       0.894       0.610       0.545       0.780       0.762       0.851       0.869       0.023       0.933       2.486       3.767       3.424       0.204       0.018       0.709       1.772       2.860       2.593       0.176       0.325         nan       3.481       3.079
+stiff_aff_as  prostate_sv_rigid         3       0.746       0.751       0.893       0.583       0.546       0.774       0.711       0.848       0.865       0.021       0.022       2.339       2.360       3.347       0.186       0.016       0.017       1.693       1.898       2.534       0.158       0.327         nan       3.484       3.091
+stiff_aff_as  prostate_bone_rigid       3       0.736       0.752       0.894       0.610       0.546       0.780       0.759       0.676       0.868       0.021       0.909       2.488       3.708       0.034       0.185       0.016       0.689       1.758       2.820       0.029       0.161       0.321         nan       3.475       3.082
+stiff_aff_as  bladder_rectum_rigid      3       0.735       0.768       0.915       0.595       0.555       0.680       0.649       0.844       0.871       1.423       0.593       0.040       0.026       3.224       0.744       1.133       0.448       0.035       0.022       2.437       0.576       0.337         nan       3.281       2.854
+stiff_aff_as  all_rigid                 3       0.695       0.755       0.896       0.582       0.541       0.678       0.649       0.677       0.780       0.014       0.015       0.032       0.023       0.034       0.016       0.012       0.013       0.028       0.020       0.030       0.013       0.296         nan       3.450       3.062
+stiff_aff_as  prostate=0                3       0.790       0.756       0.911       0.667       0.633       0.803       0.818       0.855       0.878       2.145       3.102       3.228       5.323       3.551       2.425       1.570       2.020       2.146       3.407       2.692       1.673       0.319         nan       3.281       2.934
+stiff_aff_as  prostate=0.25             3       0.789       0.755       0.910       0.665       0.632       0.803       0.817       0.855       0.878       1.985       3.048       3.249       5.308       3.558       2.414       1.462       1.981       2.169       3.408       2.700       1.635       0.320         nan       3.489       3.117
+stiff_aff_as  prostate=0.5              3       0.787       0.762       0.907       0.658       0.624       0.801       0.811       0.855       0.877       0.945       2.666       3.089       5.094       3.553       1.897       0.778       1.713       2.071       3.337       2.696       1.299       0.323         nan       3.334       2.908
+stiff_aff_as  prostate=0.75             3       0.770       0.753       0.895       0.638       0.567       0.791       0.789       0.853       0.873       0.051       1.729       2.783       4.548       3.505       0.660       0.045       1.220       1.919       3.221       2.656       0.522       0.324         nan       3.457       3.091
+stiff_aff_as  prostate=1                3       0.758       0.751       0.894       0.610       0.545       0.780       0.762       0.851       0.869       0.023       0.933       2.486       3.767       3.424       0.204       0.018       0.709       1.772       2.860       2.593       0.176       0.325         nan       3.481       3.079
+stiff_v2      identity                  3       0.693       0.756       0.900       0.580       0.537       0.677       0.647       0.673       0.775       0.000       0.000       0.000       0.000       0.000       0.000       0.000       0.000       0.000       0.000       0.000       0.000       0.000         nan       3.505       3.085
+stiff_v2      free                      3       0.789       0.762       0.909       0.665       0.632       0.795       0.813       0.856       0.878       1.875       2.669       3.157       5.316       3.268       2.134       1.354       1.838       2.178       3.605       2.502       1.449       0.022         nan       3.299       2.807
+stiff_v2      prostate_rigid            3       0.748       0.679       0.852       0.611       0.534       0.793       0.794       0.852       0.871       0.832       2.522       3.222       5.149       3.082       1.820       0.707       1.748       2.243       3.556       2.348       1.474       0.021         nan       5.567       5.146
+stiff_v2      prostate_sv_rigid         3       0.725       0.675       0.855       0.498       0.510       0.784       0.758       0.851       0.870       0.727       0.718       3.128       4.234       3.073       1.223       0.591       0.504       2.183       3.149       2.340       0.955       0.021         nan       5.356       4.818
+stiff_v2      prostate_bone_rigid       3       0.728       0.681       0.856       0.621       0.542       0.792       0.795       0.668       0.871       0.877       2.579       3.210       5.117       0.907       1.891       0.741       1.777       2.227       3.490       0.677       1.506       0.023         nan       5.484       5.007
+stiff_v2      bladder_rectum_rigid      3       0.742       0.757       0.908       0.599       0.606       0.681       0.659       0.850       0.874       1.771       1.828       0.958       1.141       3.026       1.871       1.376       1.329       0.778       0.953       2.292       1.407       0.019         nan       3.519       3.050
+stiff_v2      all_rigid                 3       0.675       0.675       0.862       0.522       0.488       0.700       0.662       0.706       0.788       0.835       0.730       1.180       1.133       1.178       0.769       0.682       0.530       0.943       0.923       0.921       0.543       0.027         nan       5.097       4.747
+stiff_v2      prostate=0                3       0.789       0.762       0.909       0.665       0.632       0.795       0.813       0.856       0.878       1.875       2.669       3.157       5.316       3.268       2.134       1.354       1.838       2.178       3.605       2.502       1.449       0.022         nan       3.299       2.807
+stiff_v2      prostate=0.25             3       0.789       0.760       0.908       0.667       0.633       0.796       0.813       0.856       0.878       1.924       2.725       3.161       5.348       3.279       2.132       1.400       1.877       2.188       3.631       2.511       1.444       0.022         nan       3.314       2.801
+stiff_v2      prostate=0.5              3       0.783       0.740       0.897       0.663       0.623       0.797       0.810       0.855       0.878       1.848       2.717       3.160       5.339       3.256       2.129       1.376       1.882       2.191       3.623       2.492       1.458       0.022         nan       3.714       3.267
+stiff_v2      prostate=0.75             3       0.765       0.693       0.867       0.648       0.582       0.797       0.804       0.854       0.876       1.374       2.660       3.186       5.297       3.181       2.122       1.163       1.849       2.209       3.604       2.430       1.591       0.022         nan       5.169       4.686
+stiff_v2      prostate=1                3       0.748       0.679       0.852       0.611       0.534       0.793       0.794       0.852       0.871       0.832       2.522       3.222       5.149       3.082       1.820       0.707       1.748       2.243       3.556       2.348       1.474       0.021         nan       5.567       5.146
+
+saved runs_reg/table_tre_stiff_AS_baseline_prealign.csv
+
+pairs: AS_baseline_prealign_ldmk   (lam-conditioned runs at lam=0.8)
+config              n        Dice id       Dice all      Dice comp        Dice HO           Gain        Non-tgt          Fold%            EPE         TRE id        TRE all
+vxm                 3    0.693±0.000    0.813±0.004              -              -              -              -    0.251±0.202              -      3.50±0.00      2.96±0.04
+tm                  3    0.693±0.000    0.826±0.001              -              -              -              -    0.000±0.000              -      3.50±0.00      2.64±0.03
+vxm_unsup           1          0.693          0.797              -              -              -              -          0.003              -           3.50           2.63
+
+LaTeX rows:
+vxm & $0.693\pm0.000$ & $0.813\pm0.004$ & -- & -- & -- & -- & $0.251\pm0.202$ & -- & $3.50\pm0.00$ & $2.96\pm0.04$ \\
+tm & $0.693\pm0.000$ & $0.826\pm0.001$ & -- & -- & -- & -- & $0.000\pm0.000$ & -- & $3.50\pm0.00$ & $2.64\pm0.03$ \\
+vxm unsup & $0.693$ & $0.797$ & -- & -- & -- & -- & $0.003$ & -- & $3.50$ & $2.63$ \\
+
+saved runs_reg/table_tre_base_AS_baseline_prealign.csv
+=== runs_reg/stiff_aff_as/seed0 (AS_consecutive)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_consecutive_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v02_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v02_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v02_to_AS127_v03
+[12/13] AS127_v03_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+setting                    Dice     PZ     TZ    Bla    Rec P affRMS B affRMS R affRMS  fold%   EPE    TRE TREmed
+identity                  0.717  0.803  0.916  0.657  0.685    0.000    0.000    0.000  0.000   nan   3.07   2.50
+free                      0.825  0.808  0.925  0.825  0.859    1.167    2.069    2.993  0.599   nan   2.75   2.48
+prostate_rigid            0.784  0.779  0.906  0.800  0.808    0.018    1.952    2.613  0.590   nan   3.11   2.66
+prostate_sv_rigid         0.772  0.780  0.906  0.794  0.763    0.017    1.945    2.078  0.593   nan   3.11   2.67
+prostate_bone_rigid       0.764  0.782  0.907  0.804  0.812    0.018    1.974    2.696  0.586   nan   3.11   2.64
+bladder_rectum_rigid      0.754  0.800  0.925  0.654  0.683    0.945    0.020    0.017  0.608   nan   2.86   2.42
+all_rigid                 0.711  0.786  0.909  0.655  0.684    0.012    0.016    0.016  0.564   nan   3.10   2.61
+prostate=0                0.825  0.808  0.925  0.825  0.859    1.167    2.069    2.993  0.599   nan   2.75   2.48
+prostate=0.25             0.825  0.812  0.925  0.825  0.858    1.181    2.062    3.005  0.601   nan   2.89   2.56
+prostate=0.5              0.822  0.805  0.919  0.825  0.855    0.772    2.031    2.962  0.596   nan   2.98   2.51
+prostate=0.75             0.802  0.781  0.907  0.814  0.837    0.051    1.991    2.878  0.588   nan   3.10   2.69
+prostate=1                0.784  0.779  0.906  0.800  0.808    0.018    1.952    2.613  0.590   nan   3.11   2.66
+(affRMS: RMS distance in mm of the field from the best affine map inside the region; 0 = affine)
+(TRE: landmark error in mm, mean / median over 78 landmarks)
+saved -> runs_reg/stiff_aff_as/seed0/reg_stiff_eval_AS_consecutive_prealign_ldmk
+=== runs_reg/stiff_aff_as/seed1 (AS_consecutive)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_consecutive_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v02_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v02_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v02_to_AS127_v03
+[12/13] AS127_v03_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+setting                    Dice     PZ     TZ    Bla    Rec P affRMS B affRMS R affRMS  fold%   EPE    TRE TREmed
+identity                  0.717  0.803  0.916  0.657  0.685    0.000    0.000    0.000  0.000   nan   3.07   2.50
+free                      0.799  0.785  0.922  0.784  0.833    1.552    2.305    3.549  0.083   nan   2.99   2.78
+prostate_rigid            0.779  0.801  0.910  0.757  0.790    0.018    1.867    2.863  0.094   nan   2.96   2.43
+prostate_sv_rigid         0.767  0.801  0.910  0.749  0.742    0.015    1.727    1.720  0.095   nan   2.97   2.38
+prostate_bone_rigid       0.759  0.801  0.911  0.757  0.785    0.015    1.833    2.775  0.083   nan   2.98   2.41
+bladder_rectum_rigid      0.753  0.796  0.921  0.659  0.690    1.263    0.054    0.024  0.094   nan   2.98   2.50
+all_rigid                 0.720  0.804  0.914  0.656  0.688    0.011    0.037    0.021  0.085   nan   2.94   2.46
+prostate=0                0.799  0.785  0.922  0.784  0.833    1.552    2.305    3.549  0.083   nan   2.99   2.78
+prostate=0.25             0.797  0.783  0.921  0.782  0.832    1.488    2.360    3.563  0.085   nan   3.11   2.78
+prostate=0.5              0.798  0.799  0.913  0.773  0.828    0.681    2.224    3.442  0.087   nan   2.84   2.37
+prostate=0.75             0.787  0.798  0.908  0.764  0.811    0.036    2.048    3.234  0.090   nan   2.95   2.41
+prostate=1                0.779  0.801  0.910  0.757  0.790    0.018    1.867    2.863  0.094   nan   2.96   2.43
+(affRMS: RMS distance in mm of the field from the best affine map inside the region; 0 = affine)
+(TRE: landmark error in mm, mean / median over 78 landmarks)
+saved -> runs_reg/stiff_aff_as/seed1/reg_stiff_eval_AS_consecutive_prealign_ldmk
+=== runs_reg/stiff_aff_as/seed2 (AS_consecutive)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_consecutive_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v02_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v02_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v02_to_AS127_v03
+[12/13] AS127_v03_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+setting                    Dice     PZ     TZ    Bla    Rec P affRMS B affRMS R affRMS  fold%   EPE    TRE TREmed
+identity                  0.717  0.803  0.916  0.657  0.685    0.000    0.000    0.000  0.000   nan   3.07   2.50
+free                      0.801  0.770  0.908  0.802  0.837    1.449    2.143    3.124  0.156   nan   3.26   2.82
+prostate_rigid            0.783  0.795  0.907  0.779  0.805    0.019    1.733    2.690  0.173   nan   3.11   2.49
+prostate_sv_rigid         0.774  0.794  0.904  0.772  0.766    0.018    1.664    2.005  0.179   nan   3.11   2.53
+prostate_bone_rigid       0.762  0.797  0.905  0.774  0.802    0.016    1.632    2.612  0.178   nan   3.09   2.54
+bladder_rectum_rigid      0.758  0.805  0.916  0.664  0.691    0.960    0.025    0.024  0.186   nan   2.89   2.49
+all_rigid                 0.720  0.786  0.900  0.662  0.691    0.012    0.025    0.021  0.148   nan   3.09   2.51
+prostate=0                0.801  0.770  0.908  0.802  0.837    1.449    2.143    3.124  0.156   nan   3.26   2.82
+prostate=0.25             0.801  0.767  0.909  0.802  0.837    1.218    2.154    3.104  0.159   nan   3.55   3.27
+prostate=0.5              0.801  0.789  0.915  0.802  0.834    0.637    2.090    3.003  0.166   nan   3.05   2.36
+prostate=0.75             0.793  0.797  0.908  0.792  0.822    0.049    1.901    2.890  0.169   nan   3.10   2.48
+prostate=1                0.783  0.795  0.907  0.779  0.805    0.019    1.733    2.690  0.174   nan   3.11   2.49
+(affRMS: RMS distance in mm of the field from the best affine map inside the region; 0 = affine)
+(TRE: landmark error in mm, mean / median over 78 landmarks)
+saved -> runs_reg/stiff_aff_as/seed2/reg_stiff_eval_AS_consecutive_prealign_ldmk
+=== runs_reg/stiff_v2/seed0 (AS_consecutive)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_consecutive_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v02_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[8/13] AS125_v02_to_AS125_v03
+[9/13] AS126_v01_to_AS126_v02
+[10/13] AS127_v01_to_AS127_v02
+[11/13] AS127_v02_to_AS127_v03
+[12/13] AS127_v03_to_AS127_v04
+[13/13] AS137_v01_to_AS137_v02
+
+setting                    Dice     PZ     TZ    Bla    Rec P rigRMS B rigRMS R rigRMS  fold%   EPE    TRE TREmed
+identity                  0.717  0.803  0.916  0.657  0.685    0.000    0.000    0.000  0.000   nan   3.07   2.50
+free                      0.812  0.789  0.922  0.818  0.845    1.543    4.162    5.315  0.067   nan   3.05   2.66
+prostate_rigid            0.775  0.694  0.872  0.807  0.834    1.075    3.992    5.320  0.064   nan   5.61   4.56
+prostate_sv_rigid         0.750  0.678  0.865  0.800  0.806    1.001    3.874    4.783  0.063   nan   5.56   4.88
+prostate_bone_rigid       0.754  0.692  0.872  0.812  0.836    1.145    4.107    5.378  0.074   nan   5.52   4.64
+bladder_rectum_rigid      0.767  0.784  0.920  0.654  0.688    1.745    1.335    1.617  0.064   nan   3.22   2.55
+all_rigid                 0.698  0.688  0.875  0.687  0.704    1.022    1.587    1.704  0.092   nan   5.23   4.67
+prostate=0                0.812  0.789  0.922  0.818  0.845    1.543    4.162    5.315  0.067   nan   3.05   2.66
+prostate=0.25             0.813  0.789  0.924  0.819  0.846    1.598    4.158    5.374  0.068   nan   2.95   2.49
+prostate=0.5              0.809  0.773  0.917  0.819  0.845    1.658    4.139    5.394  0.069   nan   3.18   2.65
+prostate=0.75             0.793  0.724  0.886  0.818  0.839    1.542    4.065    5.376  0.067   nan   4.92   4.11
+prostate=1                0.775  0.694  0.872  0.807  0.834    1.075    3.992    5.320  0.064   nan   5.61   4.56
+(rigRMS: RMS distance in mm of the field from the best rigid map inside the region; 0 = rigid)
+(TRE: landmark error in mm, mean / median over 78 landmarks)
+saved -> runs_reg/stiff_v2/seed0/reg_stiff_eval_AS_consecutive_prealign_ldmk
+=== runs_reg/stiff_v2/seed1 (AS_consecutive)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+landmarks: ./data_longitudinal/AS_landmarks/AS_consecutive_prealign_landmarks.csv (13 pairs, 78 landmarks)
+[1/13] AS116_v01_to_AS116_v02
+[2/13] AS117_v01_to_AS117_v02
+[3/13] AS118_v01_to_AS118_v02
+[4/13] AS122_v01_to_AS122_v02
+[5/13] AS124_v01_to_AS124_v02
+[6/13] AS124_v02_to_AS124_v03
+[7/13] AS125_v01_to_AS125_v02
+[2026-12-03T17:15:47.718] error: *** JOB 9054282 ON nid011015 CANCELLED AT 2026-12-03T17:15:47 DUE to SIGNAL Terminated ***

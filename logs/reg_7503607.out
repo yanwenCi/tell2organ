@@ -1,0 +1,59 @@
+=== train runs_reg/text_lam08/seed0
+[train] 472 cases
+[valid] 60 cases
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg.py:95: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:83: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  return x[_idx({dim_1: slice_plus})] - 2 * x[_idx({})] + x[_idx({dim_1: slice_minus})]
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:85: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  x[_idx({dim_1: slice_plus, dim_2: slice_plus})]
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:86: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  - x[_idx({dim_1: slice_plus, dim_2: slice_minus})]
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:87: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  - x[_idx({dim_1: slice_minus, dim_2: slice_plus})]
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:88: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  + x[_idx({dim_1: slice_minus, dim_2: slice_minus})]
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/src/reg_losses.py:55: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return total, {"seg": l_seg.item(), "sim": float(l_sim), "bend": float(l_reg), "epe": float(l_ddf)}
+epoch 1/100 loss=-55.5924 seg=0.5029 sim=-56.4440 bend=0.1420 epe=2.0676
+epoch 2/100 loss=-148.4993 seg=0.5236 sim=-149.3308 bend=0.0837 epe=2.2417
+epoch 3/100 loss=-136.1912 seg=0.5139 sim=-137.1007 bend=0.1524 epe=2.4326
+epoch 4/100 loss=-81.1397 seg=0.5410 sim=-82.0454 bend=0.1146 epe=2.5010
+epoch 5/100 loss=-49.6649 seg=0.5118 sim=-50.6284 bend=0.2103 epe=2.4130 | val Dice(all) 0.6678 (best)
+epoch 6/100 loss=-143.3040 seg=0.5250 sim=-144.3512 bend=0.2972 epe=2.2509
+epoch 7/100 loss=-91.5752 seg=0.5336 sim=-92.5448 bend=0.2019 epe=2.3412
+epoch 8/100 loss=-95.9233 seg=0.5265 sim=-96.8549 bend=0.1481 epe=2.5698
+epoch 9/100 loss=-166.8567 seg=0.5287 sim=-167.7828 bend=0.1429 epe=2.5443
+epoch 10/100 loss=-79.5393 seg=0.5169 sim=-80.4363 bend=0.1189 epe=2.6127 | val Dice(all) 0.6594
+epoch 11/100 loss=-33.9655 seg=0.5270 sim=-34.8655 bend=0.1073 epe=2.6576
+epoch 12/100 loss=-59.1837 seg=0.5236 sim=-60.0750 bend=0.1022 epe=2.6546
+epoch 13/100 loss=-35.5318 seg=0.5222 sim=-36.4262 bend=0.0967 epe=2.7560
+epoch 14/100 loss=-92.2216 seg=0.5113 sim=-93.1163 bend=0.0998 epe=2.8360
+epoch 15/100 loss=-47.9443 seg=0.5111 sim=-48.8349 bend=0.1102 epe=2.6924 | val Dice(all) 0.6531
+epoch 16/100 loss=-277.2407 seg=0.5296 sim=-278.1446 bend=0.1202 epe=2.5401
+epoch 17/100 loss=-310.0142 seg=0.5148 sim=-310.9106 bend=0.1321 epe=2.4945
+epoch 18/100 loss=-181.8442 seg=0.5200 sim=-182.7951 bend=0.1746 epe=2.5625
+epoch 19/100 loss=-78.0262 seg=0.5256 sim=-79.0477 bend=0.2642 epe=2.3171
+epoch 20/100 loss=-266.9245 seg=0.5175 sim=-267.9928 bend=0.3142 epe=2.3662 | val Dice(all) 0.6615
+epoch 21/100 loss=-139.4918 seg=0.5198 sim=-140.7452 bend=0.4926 epe=2.4107
+epoch 22/100 loss=-143.1862 seg=0.5160 sim=-144.4995 bend=0.5359 epe=2.6144
+epoch 23/100 loss=-87.8761 seg=0.4929 sim=-89.1507 bend=0.5267 epe=2.5494
+epoch 24/100 loss=-216.9298 seg=0.5337 sim=-217.9826 bend=0.3013 epe=2.1775
+epoch 25/100 loss=-117.7143 seg=0.5140 sim=-118.7775 bend=0.2919 epe=2.5740 | val Dice(all) 0.6626
+epoch 26/100 loss=-147.7045 seg=0.5098 sim=-148.7988 bend=0.3223 epe=2.6227
+epoch 27/100 loss=-199.9372 seg=0.5206 sim=-201.0217 bend=0.3233 epe=2.4067
+epoch 28/100 loss=-257.8468 seg=0.5211 sim=-259.2235 bend=0.6149 epe=2.4069
+epoch 29/100 loss=-110.2641 seg=0.5267 sim=-111.7687 bend=0.7560 epe=2.2193
+epoch 30/100 loss=-89.0226 seg=0.5170 sim=-90.4770 bend=0.6978 epe=2.3957 | val Dice(all) 0.6689 (best)
+epoch 31/100 loss=-152.1180 seg=0.5184 sim=-153.5602 bend=0.6790 epe=2.4488
+epoch 32/100 loss=-91.7666 seg=0.5262 sim=-93.3640 bend=0.8341 epe=2.3719
+epoch 33/100 loss=-82.4718 seg=0.5231 sim=-83.9969 bend=0.7521 epe=2.4986
+epoch 34/100 loss=-94.8262 seg=0.5144 sim=-96.1982 bend=0.5986 epe=2.5908
+epoch 35/100 loss=-27.4420 seg=0.5351 sim=-28.7959 bend=0.5768 epe=2.4206 | val Dice(all) 0.6599
+epoch 36/100 loss=-876.1517 seg=0.5230 sim=-877.4606 bend=0.5379 epe=2.4807
+epoch 37/100 loss=-175.5160 seg=0.5149 sim=-176.7737 bend=0.4691 epe=2.7366
+epoch 38/100 loss=-411.1870 seg=0.5268 sim=-412.4033 bend=0.4419 epe=2.4761
+[2026-10-17T17:26:03.761] error: *** JOB 7503607 ON nid010014 CANCELLED AT 2026-10-17T17:26:03 DUE to SIGNAL Terminated ***

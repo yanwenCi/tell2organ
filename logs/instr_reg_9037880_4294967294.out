@@ -1,0 +1,741 @@
+=== runs_reg/instruct/seed0 (synthetic)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+[test] 57 cases
+[1/57] synth_001001  prior clauses: ['bladder|1', 'rectum|3', 'shift|0|1|1']
+[2/57] synth_002008  prior clauses: ['bladder|3', 'rectum|1', 'shift|1|-1|2']
+[3/57] synth_002050  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|-1|3']
+[4/57] synth_002063  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|1|2']
+[5/57] synth_002067  prior clauses: ['bladder|4', 'rectum|2', 'shift|2|1|3']
+[6/57] synth_002073  prior clauses: ['bladder|1', 'rectum|0', 'shift|1|1|3']
+[7/57] synth_002080  prior clauses: ['bladder|4', 'rectum|3', 'shift|1|-1|3']
+[8/57] synth_002081  prior clauses: ['bladder|2', 'rectum|2', 'shift|0|-1|2']
+[9/57] synth_002082  prior clauses: ['bladder|4', 'rectum|0', 'shift|1|-1|2']
+[10/57] synth_003002  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|-1|1']
+[11/57] synth_003011  prior clauses: ['bladder|2', 'rectum|2', 'shift|0|1|2']
+[12/57] synth_003012  prior clauses: ['bladder|1', 'rectum|2', 'shift|1|-1|3']
+[13/57] synth_003039  prior clauses: ['bladder|2', 'rectum|3', 'shift|0|1|2']
+[14/57] synth_003042  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|-1|1']
+[15/57] synth_003057  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|1|1']
+[16/57] synth_003059  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|1|3']
+[17/57] synth_003067  prior clauses: ['bladder|4', 'rectum|2', 'shift|1|1|2']
+[18/57] synth_003070  prior clauses: ['bladder|2', 'rectum|3', 'shift|2|-1|3']
+[19/57] synth_003107  prior clauses: ['bladder|3', 'rectum|3', 'shift|2|1|3']
+[20/57] synth_003123  prior clauses: ['bladder|4', 'rectum|0', 'shift|0|1|2']
+[21/57] synth_003131  prior clauses: ['bladder|4', 'rectum|1', 'shift|1|1|2']
+[22/57] synth_003146  prior clauses: ['bladder|1', 'rectum|1', 'shift|1|-1|3']
+[23/57] synth_003157  prior clauses: ['bladder|2', 'rectum|2', 'shift|1|-1|3']
+[24/57] synth_003166  prior clauses: ['bladder|4', 'rectum|0', 'shift|0|1|3']
+[25/57] synth_003188  prior clauses: ['bladder|0', 'rectum|3', 'shift|2|1|3']
+[26/57] synth_003200  prior clauses: ['bladder|2', 'rectum|1', 'shift|2|1|2']
+[27/57] synth_003201  prior clauses: ['bladder|2', 'rectum|2', 'shift|0|1|3']
+[28/57] synth_003203  prior clauses: ['bladder|4', 'rectum|2', 'shift|0|1|3']
+[29/57] synth_003217  prior clauses: ['bladder|2', 'rectum|3', 'shift|1|1|1']
+[30/57] synth_004004  prior clauses: ['bladder|4', 'rectum|1', 'shift|1|-1|2']
+[31/57] synth_004006  prior clauses: ['bladder|0', 'rectum|0', 'shift|1|1|3']
+[32/57] synth_004014  prior clauses: ['bladder|3', 'rectum|1', 'shift|1|-1|2']
+[33/57] synth_004035  prior clauses: ['bladder|0', 'rectum|2', 'shift|2|1|2']
+[34/57] synth_005009  prior clauses: ['bladder|0', 'rectum|2', 'shift|2|-1|1']
+[35/57] synth_005031  prior clauses: ['bladder|1', 'rectum|1', 'shift|2|1|2']
+[36/57] synth_005032  prior clauses: ['bladder|2', 'rectum|2', 'shift|0|-1|1']
+[37/57] synth_005033  prior clauses: ['bladder|4', 'rectum|0', 'shift|0|-1|2']
+[38/57] synth_005043  prior clauses: ['bladder|2', 'rectum|0', 'shift|2|1|3']
+[39/57] synth_005045  prior clauses: ['bladder|4', 'rectum|0', 'shift|2|-1|3']
+[40/57] synth_005058  prior clauses: ['bladder|4', 'rectum|1', 'shift|1|-1|3']
+[41/57] synth_005085  prior clauses: ['bladder|0', 'rectum|0', 'shift|0|-1|3']
+[42/57] synth_005095  prior clauses: ['bladder|4', 'rectum|0', 'shift|2|-1|2']
+[43/57] synth_006000  prior clauses: ['bladder|4', 'rectum|2', 'shift|2|1|2']
+[44/57] synth_006010  prior clauses: ['bladder|2', 'rectum|1', 'shift|2|1|2']
+[45/57] synth_006039  prior clauses: ['bladder|2', 'rectum|2', 'shift|1|-1|2']
+[46/57] synth_006065  prior clauses: ['bladder|4', 'rectum|0', 'shift|2|-1|3']
+[47/57] synth_006066  prior clauses: ['bladder|0', 'rectum|2', 'shift|2|-1|2']
+[48/57] synth_006068  prior clauses: ['bladder|1', 'rectum|1', 'shift|1|1|3']
+[49/57] synth_006078  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|1|3']
+[50/57] synth_007060  prior clauses: ['bladder|3', 'rectum|1', 'shift|0|1|2']
+[51/57] synth_007075  prior clauses: ['bladder|4', 'rectum|2', 'shift|2|1|3']
+[52/57] synth_007081  prior clauses: ['bladder|4', 'rectum|0', 'shift|1|-1|2']
+[53/57] synth_007135  prior clauses: ['bladder|4', 'rectum|1', 'shift|2|1|2']
+[54/57] synth_007184  prior clauses: ['bladder|2', 'rectum|0', 'shift|0|1|2']
+[55/57] synth_007185  prior clauses: ['bladder|2', 'rectum|1', 'shift|0|1|1']
+[56/57] synth_007189  prior clauses: ['bladder|3', 'rectum|1', 'shift|0|-1|1']
+[57/57] synth_007194  prior clauses: ['bladder|2', 'rectum|1', 'shift|2|-1|2']
+
+== deform
+scenario                            Dice        PZ        TZ   Bladder    Rectum  P rigRMS  B rigRMS  R rigRMS P-R shear     fold%
+none                               0.628     0.481     0.670     0.692     0.793     0.012     0.016     0.015     0.009     0.000
+prostate_rigid                     0.628     0.481     0.670     0.692     0.793     0.012     0.015     0.014     0.009     0.000
+prostate_rigid_heldout             0.628     0.481     0.670     0.692     0.793     0.012     0.015     0.014     0.009     0.000
+prostate_rigid_oars_free           0.628     0.481     0.670     0.692     0.793     0.012     0.015     0.014     0.009     0.000
+rectum_slide                       0.628     0.481     0.670     0.692     0.793     0.012     0.015     0.014     0.009     0.000
+prostate_rigid_rectum_slide        0.628     0.481     0.670     0.692     0.793     0.012     0.015     0.014     0.009     0.000
+
+== prior
+scenario                            Dice   Bladder    Rectum        SV       NVB    B vol%       EPE
+degraded_none                      0.628     0.692     0.793     0.506     0.360    -0.030     5.020
+degraded_prior                     0.628     0.692     0.793     0.506     0.360    -0.029     5.020
+degraded_prior_wrong               0.628     0.692     0.793     0.506     0.360    -0.029     5.020
+clean_prior                        0.628     0.692     0.793     0.506     0.360    -0.022     5.020
+
+== trust
+scenario                            Dice    Rectum   Bladder        PZ        TZ       EPE   EPE@art
+gas_none                           0.628     0.793     0.692     0.481     0.670     5.019     5.037
+gas_ignore                         0.628     0.793     0.692     0.481     0.670     5.019     5.037
+gas_wrong                          0.628     0.793     0.692     0.481     0.670     5.019     5.037
+cath_none                          0.628     0.793     0.692     0.481     0.670     5.019     6.188
+cath_ignore                        0.628     0.793     0.692     0.481     0.670     5.019     6.188
+cath_wrong                         0.628     0.793     0.692     0.481     0.670     5.019     6.188
+
+parsed programs:
+  none                           (nothing)
+  prostate_rigid                 (nothing)
+  prostate_rigid_heldout         (nothing)
+  prostate_rigid_oars_free       (nothing)
+  rectum_slide                   (nothing)
+  prostate_rigid_rectum_slide    (nothing)
+  degraded_none                  (nothing)
+  degraded_prior                 prior_shift_0=0.13 prior_shift_1=-0.06 prior_shift_2=-0.12
+  degraded_prior_wrong           prior_shift_0=0.00 prior_shift_1=0.00 prior_shift_2=0.10
+  clean_prior                    prior_shift_0=0.13 prior_shift_1=-0.05 prior_shift_2=-0.11
+  gas_none                       (nothing)
+  gas_ignore                     (nothing)
+  gas_wrong                      (nothing)
+  cath_none                      (nothing)
+  cath_ignore                    (nothing)
+  cath_wrong                     (nothing)
+
+language head (exact parse, train / held-out wording):
+  deform  routing 1.000/1.000  exact 0.000/0.000  mae 0.226/0.259
+  prior   routing 0.783/0.800  exact 0.783/0.800  mae 0.160/0.259
+  trust   routing 0.000/0.000  exact 0.000/0.000  mae 0.150/0.213
+saved -> runs_reg/instruct/seed0/reg_instruct_eval_synthetic
+=== runs_reg/instruct/seed0 (AS_baseline_prealign)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+[1/240] AS002_v01_to_AS002_v02  prior clauses: ['bladder|4', 'rectum|1']
+[2/240] AS002_v01_to_AS002_v03  prior clauses: ['bladder|4', 'rectum|0']
+[3/240] AS002_v01_to_AS002_v04  prior clauses: ['bladder|2', 'rectum|0']
+[4/240] AS002_v01_to_AS002_v05  prior clauses: ['bladder|0', 'rectum|0']
+[5/240] AS002_v01_to_AS002_v06  prior clauses: ['bladder|3', 'rectum|0']
+[6/240] AS003_v01_to_AS003_v02  prior clauses: ['bladder|1', 'rectum|1']
+[7/240] AS004_v01_to_AS004_v02  prior clauses: ['bladder|4', 'rectum|0']
+[8/240] AS004_v01_to_AS004_v03  prior clauses: ['bladder|4', 'rectum|0']
+[9/240] AS007_v01_to_AS007_v02  prior clauses: ['bladder|4', 'rectum|2']
+[10/240] AS007_v01_to_AS007_v03  prior clauses: ['bladder|3', 'rectum|3']
+[11/240] AS007_v01_to_AS007_v04  prior clauses: ['bladder|2', 'rectum|3']
+[12/240] AS007_v01_to_AS007_v05  prior clauses: ['bladder|1', 'rectum|1']
+[13/240] AS008_v01_to_AS008_v02  prior clauses: ['bladder|2', 'rectum|0']
+[14/240] AS008_v01_to_AS008_v03  prior clauses: ['bladder|1', 'rectum|1']
+[15/240] AS011_v01_to_AS011_v02  prior clauses: ['bladder|4', 'rectum|1']
+[16/240] AS011_v01_to_AS011_v03  prior clauses: ['bladder|2', 'rectum|1']
+[17/240] AS011_v01_to_AS011_v04  prior clauses: ['bladder|0', 'rectum|2']
+[18/240] AS011_v01_to_AS011_v05  prior clauses: ['bladder|3', 'rectum|1']
+[19/240] AS011_v01_to_AS011_v06  prior clauses: ['bladder|4', 'rectum|2']
+[20/240] AS012_v01_to_AS012_v02  prior clauses: ['bladder|3', 'rectum|0']
+[21/240] AS012_v01_to_AS012_v03  prior clauses: ['bladder|3', 'rectum|0']
+[22/240] AS012_v01_to_AS012_v04  prior clauses: ['bladder|3', 'rectum|3']
+[23/240] AS013_v01_to_AS013_v02  prior clauses: ['bladder|1', 'rectum|2']
+[24/240] AS013_v01_to_AS013_v03  prior clauses: ['bladder|1', 'rectum|1']
+[25/240] AS013_v01_to_AS013_v04  prior clauses: ['bladder|2', 'rectum|3']
+[26/240] AS013_v01_to_AS013_v05  prior clauses: ['bladder|1', 'rectum|2']
+[27/240] AS013_v01_to_AS013_v06  prior clauses: ['bladder|1', 'rectum|2']
+[28/240] AS016_v01_to_AS016_v02  prior clauses: ['bladder|2', 'rectum|0']
+[29/240] AS016_v01_to_AS016_v03  prior clauses: ['bladder|2', 'rectum|0']
+[30/240] AS016_v01_to_AS016_v04  prior clauses: ['bladder|1', 'rectum|0']
+[31/240] AS016_v01_to_AS016_v05  prior clauses: ['bladder|1', 'rectum|0']
+[32/240] AS017_v01_to_AS017_v02  prior clauses: ['bladder|3', 'rectum|0']
+[33/240] AS017_v01_to_AS017_v04  prior clauses: ['bladder|4', 'rectum|0']
+[34/240] AS017_v01_to_AS017_v05  prior clauses: ['bladder|3', 'rectum|1']
+[35/240] AS018_v01_to_AS018_v02  prior clauses: ['bladder|1', 'rectum|1']
+[36/240] AS018_v01_to_AS018_v03  prior clauses: ['bladder|1', 'rectum|2']
+[37/240] AS018_v01_to_AS018_v04  prior clauses: ['bladder|0', 'rectum|1']
+[38/240] AS018_v01_to_AS018_v05  prior clauses: ['bladder|1', 'rectum|1']
+[39/240] AS020_v01_to_AS020_v02  prior clauses: ['bladder|4', 'rectum|0']
+[40/240] AS020_v01_to_AS020_v03  prior clauses: ['bladder|2', 'rectum|1']
+[41/240] AS020_v01_to_AS020_v04  prior clauses: ['bladder|2', 'rectum|3']
+[42/240] AS020_v01_to_AS020_v05  prior clauses: ['bladder|1', 'rectum|1']
+[43/240] AS022_v01_to_AS022_v02  prior clauses: ['bladder|3', 'rectum|1']
+[44/240] AS022_v01_to_AS022_v03  prior clauses: ['bladder|3', 'rectum|3']
+[45/240] AS022_v01_to_AS022_v04  prior clauses: ['bladder|4', 'rectum|1']
+[46/240] AS022_v01_to_AS022_v05  prior clauses: ['bladder|3', 'rectum|0']
+[47/240] AS022_v01_to_AS022_v06  prior clauses: ['bladder|4', 'rectum|3']
+[48/240] AS023_v01_to_AS023_v03  prior clauses: ['bladder|3', 'rectum|0']
+[49/240] AS027_v01_to_AS027_v02  prior clauses: ['bladder|3', 'rectum|0']
+[50/240] AS027_v01_to_AS027_v04  prior clauses: ['bladder|0', 'rectum|1']
+[51/240] AS027_v01_to_AS027_v05  prior clauses: ['bladder|0', 'rectum|1']
+[52/240] AS027_v01_to_AS027_v06  prior clauses: ['bladder|0', 'rectum|3']
+[53/240] AS030_v01_to_AS030_v02  prior clauses: ['bladder|1', 'rectum|0']
+[54/240] AS032_v01_to_AS032_v04  prior clauses: ['bladder|2', 'rectum|1']
+[55/240] AS032_v01_to_AS032_v05  prior clauses: ['bladder|1', 'rectum|0']
+[56/240] AS033_v01_to_AS033_v03  prior clauses: ['bladder|0', 'rectum|1']
+[57/240] AS035_v01_to_AS035_v02  prior clauses: ['bladder|4', 'rectum|2']
+[58/240] AS035_v01_to_AS035_v03  prior clauses: ['bladder|2', 'rectum|1']
+[59/240] AS035_v01_to_AS035_v04  prior clauses: ['bladder|3', 'rectum|2']
+[60/240] AS035_v01_to_AS035_v05  prior clauses: ['bladder|3', 'rectum|1']
+[61/240] AS035_v01_to_AS035_v06  prior clauses: ['bladder|3', 'rectum|3']
+[62/240] AS036_v01_to_AS036_v02  prior clauses: ['bladder|4', 'rectum|0']
+[63/240] AS036_v01_to_AS036_v03  prior clauses: ['bladder|3', 'rectum|0']
+[64/240] AS036_v01_to_AS036_v04  prior clauses: ['bladder|4', 'rectum|1']
+[65/240] AS038_v01_to_AS038_v02  prior clauses: ['bladder|4', 'rectum|2']
+[66/240] AS038_v01_to_AS038_v03  prior clauses: ['bladder|2', 'rectum|2']
+[67/240] AS038_v01_to_AS038_v04  prior clauses: ['bladder|4', 'rectum|1']
+[68/240] AS038_v01_to_AS038_v05  prior clauses: ['bladder|4', 'rectum|1']
+[69/240] AS038_v01_to_AS038_v06  prior clauses: ['bladder|3', 'rectum|3']
+[70/240] AS038_v01_to_AS038_v07  prior clauses: ['bladder|2', 'rectum|3']
+[71/240] AS038_v01_to_AS038_v09  prior clauses: ['bladder|2', 'rectum|3']
+[72/240] AS040_v01_to_AS040_v02  prior clauses: ['bladder|2', 'rectum|2']
+[73/240] AS040_v01_to_AS040_v03  prior clauses: ['bladder|4', 'rectum|3']
+[74/240] AS040_v01_to_AS040_v04  prior clauses: ['bladder|2', 'rectum|1']
+[75/240] AS041_v01_to_AS041_v02  prior clauses: ['bladder|2', 'rectum|0']
+[76/240] AS041_v01_to_AS041_v04  prior clauses: ['bladder|3', 'rectum|0']
+[77/240] AS041_v01_to_AS041_v05  prior clauses: ['bladder|0', 'rectum|0']
+[78/240] AS042_v01_to_AS042_v02  prior clauses: ['bladder|1', 'rectum|2']
+[79/240] AS042_v01_to_AS042_v03  prior clauses: ['bladder|2', 'rectum|1']
+[80/240] AS042_v01_to_AS042_v04  prior clauses: ['bladder|0', 'rectum|3']
+[81/240] AS042_v01_to_AS042_v05  prior clauses: ['bladder|0', 'rectum|2']
+[82/240] AS042_v01_to_AS042_v06  prior clauses: ['bladder|1', 'rectum|1']
+[83/240] AS043_v01_to_AS043_v02  prior clauses: ['bladder|2', 'rectum|0']
+[84/240] AS043_v01_to_AS043_v03  prior clauses: ['bladder|2', 'rectum|0']
+[85/240] AS043_v01_to_AS043_v04  prior clauses: ['bladder|4', 'rectum|0']
+[86/240] AS043_v01_to_AS043_v06  prior clauses: ['bladder|2', 'rectum|0']
+[87/240] AS043_v01_to_AS043_v07  prior clauses: ['bladder|0', 'rectum|0']
+[88/240] AS043_v01_to_AS043_v08  prior clauses: ['bladder|0', 'rectum|0']
+[89/240] AS043_v01_to_AS043_v09  prior clauses: ['bladder|0', 'rectum|0']
+[90/240] AS044_v01_to_AS044_v02  prior clauses: ['bladder|1', 'rectum|0']
+[91/240] AS044_v01_to_AS044_v03  prior clauses: ['bladder|1', 'rectum|0']
+[92/240] AS044_v01_to_AS044_v04  prior clauses: ['bladder|2', 'rectum|3']
+[93/240] AS050_v01_to_AS050_v02  prior clauses: ['bladder|0', 'rectum|1']
+[94/240] AS050_v01_to_AS050_v03  prior clauses: ['bladder|1', 'rectum|3']
+[95/240] AS050_v01_to_AS050_v04  prior clauses: ['bladder|2', 'rectum|2']
+[96/240] AS050_v01_to_AS050_v05  prior clauses: ['bladder|1', 'rectum|2']
+[97/240] AS051_v01_to_AS051_v02  prior clauses: ['bladder|1', 'rectum|3']
+[98/240] AS051_v01_to_AS051_v03  prior clauses: ['bladder|1', 'rectum|2']
+[99/240] AS051_v01_to_AS051_v04  prior clauses: ['bladder|0', 'rectum|3']
+[100/240] AS051_v01_to_AS051_v05  prior clauses: ['bladder|0', 'rectum|3']
+[101/240] AS053_v01_to_AS053_v02  prior clauses: ['bladder|3', 'rectum|3']
+[102/240] AS053_v01_to_AS053_v03  prior clauses: ['bladder|1', 'rectum|3']
+[103/240] AS053_v01_to_AS053_v05  prior clauses: ['bladder|4', 'rectum|1']
+[104/240] AS055_v01_to_AS055_v02  prior clauses: ['bladder|4', 'rectum|3']
+[105/240] AS055_v01_to_AS055_v03  prior clauses: ['bladder|4', 'rectum|1']
+[106/240] AS056_v01_to_AS056_v02  prior clauses: ['bladder|3', 'rectum|2']
+[107/240] AS056_v01_to_AS056_v04  prior clauses: ['bladder|4', 'rectum|2']
+[108/240] AS056_v01_to_AS056_v05  prior clauses: ['bladder|4', 'rectum|1']
+[109/240] AS057_v01_to_AS057_v02  prior clauses: ['bladder|2', 'rectum|2']
+[110/240] AS057_v01_to_AS057_v03  prior clauses: ['bladder|3', 'rectum|1']
+[111/240] AS057_v01_to_AS057_v04  prior clauses: ['bladder|4', 'rectum|2']
+[112/240] AS059_v01_to_AS059_v02  prior clauses: ['bladder|0', 'rectum|3']
+[113/240] AS059_v01_to_AS059_v03  prior clauses: ['bladder|0', 'rectum|1']
+[114/240] AS059_v01_to_AS059_v04  prior clauses: ['bladder|0', 'rectum|2']
+[115/240] AS059_v01_to_AS059_v06  prior clauses: ['bladder|0', 'rectum|3']
+[116/240] AS060_v01_to_AS060_v02  prior clauses: ['bladder|1', 'rectum|3']
+[117/240] AS060_v01_to_AS060_v03  prior clauses: ['bladder|2', 'rectum|1']
+[118/240] AS060_v01_to_AS060_v04  prior clauses: ['bladder|2', 'rectum|3']
+[119/240] AS060_v01_to_AS060_v05  prior clauses: ['bladder|0', 'rectum|1']
+[120/240] AS062_v01_to_AS062_v04  prior clauses: ['bladder|1', 'rectum|1']
+[121/240] AS062_v01_to_AS062_v05  prior clauses: ['bladder|4', 'rectum|0']
+[122/240] AS062_v01_to_AS062_v06  prior clauses: ['bladder|4', 'rectum|2']
+[123/240] AS062_v01_to_AS062_v07  prior clauses: ['bladder|4', 'rectum|1']
+[124/240] AS063_v01_to_AS063_v02  prior clauses: ['bladder|4', 'rectum|2']
+[125/240] AS067_v01_to_AS067_v02  prior clauses: ['bladder|2', 'rectum|1']
+[126/240] AS067_v01_to_AS067_v03  prior clauses: ['bladder|2', 'rectum|1']
+[127/240] AS067_v01_to_AS067_v05  prior clauses: ['bladder|2', 'rectum|0']
+[128/240] AS067_v01_to_AS067_v06  prior clauses: ['bladder|2', 'rectum|0']
+[129/240] AS067_v01_to_AS067_v07  prior clauses: ['bladder|3', 'rectum|0']
+[130/240] AS068_v01_to_AS068_v02  prior clauses: ['bladder|1', 'rectum|3']
+[131/240] AS068_v01_to_AS068_v03  prior clauses: ['bladder|0', 'rectum|1']
+[132/240] AS068_v01_to_AS068_v04  prior clauses: ['bladder|0', 'rectum|2']
+[133/240] AS068_v01_to_AS068_v05  prior clauses: ['bladder|2', 'rectum|1']
+[134/240] AS068_v01_to_AS068_v06  prior clauses: ['bladder|3', 'rectum|3']
+[135/240] AS069_v01_to_AS069_v04  prior clauses: ['bladder|0', 'rectum|1']
+[136/240] AS070_v01_to_AS070_v02  prior clauses: ['bladder|3', 'rectum|2']
+[137/240] AS070_v01_to_AS070_v03  prior clauses: ['bladder|4', 'rectum|2']
+[138/240] AS070_v01_to_AS070_v04  prior clauses: ['bladder|3', 'rectum|3']
+[139/240] AS070_v01_to_AS070_v05  prior clauses: ['bladder|3', 'rectum|3']
+[140/240] AS071_v01_to_AS071_v02  prior clauses: ['bladder|4', 'rectum|0']
+[141/240] AS072_v01_to_AS072_v02  prior clauses: ['bladder|1', 'rectum|2']
+[142/240] AS073_v01_to_AS073_v02  prior clauses: ['bladder|1', 'rectum|2']
+[143/240] AS075_v01_to_AS075_v02  prior clauses: ['bladder|4', 'rectum|1']
+[144/240] AS076_v01_to_AS076_v02  prior clauses: ['bladder|3', 'rectum|0']
+[145/240] AS076_v01_to_AS076_v04  prior clauses: ['bladder|3', 'rectum|1']
+[146/240] AS076_v01_to_AS076_v05  prior clauses: ['bladder|1', 'rectum|0']
+[147/240] AS078_v01_to_AS078_v02  prior clauses: ['bladder|3', 'rectum|2']
+[148/240] AS078_v01_to_AS078_v03  prior clauses: ['bladder|2', 'rectum|1']
+[149/240] AS079_v01_to_AS079_v02  prior clauses: ['bladder|1', 'rectum|0']
+[150/240] AS079_v01_to_AS079_v04  prior clauses: ['bladder|3', 'rectum|1']
+[151/240] AS079_v01_to_AS079_v05  prior clauses: ['bladder|0', 'rectum|0']
+[152/240] AS079_v01_to_AS079_v06  prior clauses: ['bladder|0', 'rectum|0']
+[153/240] AS079_v01_to_AS079_v07  prior clauses: ['bladder|1', 'rectum|0']
+[154/240] AS079_v01_to_AS079_v08  prior clauses: ['bladder|1', 'rectum|0']
+[155/240] AS079_v01_to_AS079_v09  prior clauses: ['bladder|0', 'rectum|0']
+[156/240] AS080_v01_to_AS080_v02  prior clauses: ['bladder|2', 'rectum|0']
+[157/240] AS081_v01_to_AS081_v02  prior clauses: ['bladder|3', 'rectum|0']
+[158/240] AS081_v01_to_AS081_v04  prior clauses: ['bladder|3', 'rectum|1']
+[159/240] AS081_v01_to_AS081_v05  prior clauses: ['bladder|1', 'rectum|0']
+[160/240] AS082_v01_to_AS082_v03  prior clauses: ['bladder|1', 'rectum|2']
+[161/240] AS082_v01_to_AS082_v04  prior clauses: ['bladder|3', 'rectum|2']
+[162/240] AS082_v01_to_AS082_v05  prior clauses: ['bladder|1', 'rectum|1']
+[163/240] AS082_v01_to_AS082_v06  prior clauses: ['bladder|0', 'rectum|3']
+[164/240] AS083_v01_to_AS083_v02  prior clauses: ['bladder|4', 'rectum|3']
+[165/240] AS083_v01_to_AS083_v03  prior clauses: ['bladder|1', 'rectum|2']
+[166/240] AS083_v01_to_AS083_v04  prior clauses: ['bladder|4', 'rectum|2']
+[167/240] AS083_v01_to_AS083_v05  prior clauses: ['bladder|2', 'rectum|3']
+[168/240] AS083_v01_to_AS083_v06  prior clauses: ['bladder|1', 'rectum|3']
+[169/240] AS083_v01_to_AS083_v07  prior clauses: ['bladder|4', 'rectum|3']
+[170/240] AS086_v01_to_AS086_v02  prior clauses: ['bladder|0', 'rectum|2']
+[171/240] AS088_v01_to_AS088_v03  prior clauses: ['bladder|4', 'rectum|2']
+[172/240] AS088_v01_to_AS088_v04  prior clauses: ['bladder|4', 'rectum|1']
+[173/240] AS099_v01_to_AS099_v02  prior clauses: ['bladder|1', 'rectum|1']
+[174/240] AS101_v01_to_AS101_v02  prior clauses: ['bladder|2', 'rectum|2']
+[175/240] AS101_v01_to_AS101_v03  prior clauses: ['bladder|4', 'rectum|2']
+[176/240] AS102_v01_to_AS102_v02  prior clauses: ['bladder|0', 'rectum|0']
+[177/240] AS102_v01_to_AS102_v03  prior clauses: ['bladder|2', 'rectum|0']
+[178/240] AS102_v01_to_AS102_v04  prior clauses: ['bladder|0', 'rectum|3']
+[179/240] AS104_v01_to_AS104_v02  prior clauses: ['bladder|4', 'rectum|0']
+[180/240] AS104_v01_to_AS104_v03  prior clauses: ['bladder|4', 'rectum|0']
+[181/240] AS105_v01_to_AS105_v02  prior clauses: ['bladder|4', 'rectum|3']
+[182/240] AS105_v01_to_AS105_v03  prior clauses: ['bladder|3', 'rectum|2']
+[183/240] AS108_v01_to_AS108_v02  prior clauses: ['bladder|1', 'rectum|1']
+[184/240] AS108_v01_to_AS108_v03  prior clauses: ['bladder|1', 'rectum|2']
+[185/240] AS109_v01_to_AS109_v02  prior clauses: ['bladder|4', 'rectum|2']
+[186/240] AS109_v01_to_AS109_v03  prior clauses: ['bladder|4', 'rectum|2']
+[187/240] AS109_v01_to_AS109_v04  prior clauses: ['bladder|3', 'rectum|3']
+[188/240] AS109_v01_to_AS109_v05  prior clauses: ['bladder|4', 'rectum|3']
+[189/240] AS109_v01_to_AS109_v06  prior clauses: ['bladder|3', 'rectum|3']
+[190/240] AS110_v01_to_AS110_v02  prior clauses: ['bladder|0', 'rectum|0']
+[191/240] AS111_v01_to_AS111_v02  prior clauses: ['bladder|2', 'rectum|0']
+[192/240] AS111_v01_to_AS111_v03  prior clauses: ['bladder|3', 'rectum|0']
+[193/240] AS111_v01_to_AS111_v04  prior clauses: ['bladder|1', 'rectum|0']
+[194/240] AS111_v01_to_AS111_v06  prior clauses: ['bladder|3', 'rectum|0']
+[195/240] AS111_v01_to_AS111_v07  prior clauses: ['bladder|4', 'rectum|2']
+[196/240] AS111_v01_to_AS111_v08  prior clauses: ['bladder|4', 'rectum|1']
+[197/240] AS111_v01_to_AS111_v10  prior clauses: ['bladder|2', 'rectum|0']
+[198/240] AS112_v01_to_AS112_v02  prior clauses: ['bladder|4', 'rectum|0']
+[199/240] AS112_v01_to_AS112_v03  prior clauses: ['bladder|0', 'rectum|0']
+[200/240] AS112_v01_to_AS112_v05  prior clauses: ['bladder|3', 'rectum|0']
+[201/240] AS113_v01_to_AS113_v02  prior clauses: ['bladder|3', 'rectum|0']
+[202/240] AS113_v01_to_AS113_v03  prior clauses: ['bladder|2', 'rectum|1']
+[203/240] AS114_v01_to_AS114_v02  prior clauses: ['bladder|2', 'rectum|1']
+[204/240] AS114_v01_to_AS114_v03  prior clauses: ['bladder|0', 'rectum|1']
+[205/240] AS114_v01_to_AS114_v04  prior clauses: ['bladder|2', 'rectum|1']
+[206/240] AS114_v01_to_AS114_v05  prior clauses: ['bladder|3', 'rectum|0']
+[207/240] AS114_v01_to_AS114_v06  prior clauses: ['bladder|3', 'rectum|1']
+[208/240] AS114_v01_to_AS114_v07  prior clauses: ['bladder|2', 'rectum|2']
+[209/240] AS114_v01_to_AS114_v08  prior clauses: ['bladder|1', 'rectum|1']
+[210/240] AS114_v01_to_AS114_v10  prior clauses: ['bladder|0', 'rectum|2']
+[211/240] AS114_v01_to_AS114_v11  prior clauses: ['bladder|2', 'rectum|3']
+[212/240] AS115_v01_to_AS115_v02  prior clauses: ['bladder|0', 'rectum|0']
+[213/240] AS116_v01_to_AS116_v02  prior clauses: ['bladder|0', 'rectum|0']
+[214/240] AS116_v01_to_AS116_v04  prior clauses: ['bladder|0', 'rectum|2']
+[215/240] AS116_v01_to_AS116_v05  prior clauses: ['bladder|1', 'rectum|0']
+[216/240] AS117_v01_to_AS117_v02  prior clauses: ['bladder|3', 'rectum|1']
+[217/240] AS117_v01_to_AS117_v05  prior clauses: ['bladder|4', 'rectum|1']
+[218/240] AS118_v01_to_AS118_v02  prior clauses: ['bladder|4', 'rectum|3']
+[219/240] AS118_v01_to_AS118_v03  prior clauses: ['bladder|4', 'rectum|2']
+[220/240] AS122_v01_to_AS122_v02  prior clauses: ['bladder|0', 'rectum|1']
+[221/240] AS122_v01_to_AS122_v03  prior clauses: ['bladder|3', 'rectum|0']
+[222/240] AS122_v01_to_AS122_v04  prior clauses: ['bladder|0', 'rectum|1']
+[223/240] AS122_v01_to_AS122_v05  prior clauses: ['bladder|2', 'rectum|3']
+[224/240] AS124_v01_to_AS124_v02  prior clauses: ['bladder|3', 'rectum|1']
+[225/240] AS124_v01_to_AS124_v03  prior clauses: ['bladder|3', 'rectum|2']
+[226/240] AS125_v01_to_AS125_v02  prior clauses: ['bladder|3', 'rectum|3']
+[227/240] AS125_v01_to_AS125_v03  prior clauses: ['bladder|0', 'rectum|3']
+[228/240] AS125_v01_to_AS125_v04  prior clauses: ['bladder|0', 'rectum|1']
+[229/240] AS126_v01_to_AS126_v02  prior clauses: ['bladder|1', 'rectum|1']
+[230/240] AS126_v01_to_AS126_v03  prior clauses: ['bladder|1', 'rectum|1']
+[231/240] AS126_v01_to_AS126_v04  prior clauses: ['bladder|3', 'rectum|1']
+[232/240] AS126_v01_to_AS126_v05  prior clauses: ['bladder|1', 'rectum|0']
+[233/240] AS127_v01_to_AS127_v02  prior clauses: ['bladder|2', 'rectum|0']
+[234/240] AS127_v01_to_AS127_v03  prior clauses: ['bladder|0', 'rectum|0']
+[235/240] AS127_v01_to_AS127_v04  prior clauses: ['bladder|2', 'rectum|0']
+[236/240] AS127_v01_to_AS127_v05  prior clauses: ['bladder|3', 'rectum|0']
+[237/240] AS127_v01_to_AS127_v06  prior clauses: ['bladder|0', 'rectum|0']
+[238/240] AS137_v01_to_AS137_v02  prior clauses: ['bladder|3', 'rectum|0']
+[239/240] AS137_v01_to_AS137_v03  prior clauses: ['bladder|0', 'rectum|0']
+[240/240] AS138_v01_to_AS138_v02  prior clauses: ['bladder|4', 'rectum|2']
+
+== deform
+scenario                            Dice        PZ        TZ   Bladder    Rectum  P rigRMS  B rigRMS  R rigRMS P-R shear     fold%
+none                               0.680     0.699     0.840     0.655     0.680     0.009     0.010     0.012     0.006     0.000
+prostate_rigid                     0.680     0.699     0.840     0.655     0.680     0.009     0.010     0.012     0.006     0.000
+prostate_rigid_heldout             0.680     0.699     0.840     0.655     0.680     0.009     0.010     0.012     0.006     0.000
+prostate_rigid_oars_free           0.680     0.699     0.840     0.655     0.680     0.009     0.010     0.012     0.006     0.000
+rectum_slide                       0.680     0.699     0.840     0.655     0.680     0.009     0.010     0.012     0.006     0.000
+prostate_rigid_rectum_slide        0.680     0.699     0.840     0.655     0.680     0.009     0.010     0.012     0.006     0.000
+
+== prior
+scenario                            Dice   Bladder    Rectum        SV       NVB    B vol%       EPE
+degraded_none                      0.680     0.655     0.680     0.559     0.546    -0.006       nan
+degraded_prior                     0.680     0.655     0.680     0.559     0.546    -0.006       nan
+degraded_prior_wrong               0.680     0.655     0.680     0.559     0.546    -0.006       nan
+clean_prior                        0.680     0.655     0.680     0.559     0.546    -0.000       nan
+
+== trust
+scenario                            Dice    Rectum   Bladder        PZ        TZ       EPE   EPE@art
+gas_none                           0.680     0.680     0.655     0.699     0.840       nan       nan
+gas_ignore                         0.680     0.680     0.655     0.699     0.840       nan       nan
+gas_wrong                          0.680     0.680     0.655     0.699     0.840       nan       nan
+cath_none                          0.680     0.680     0.655     0.699     0.840       nan       nan
+cath_ignore                        0.680     0.680     0.655     0.699     0.840       nan       nan
+cath_wrong                         0.680     0.680     0.655     0.699     0.840       nan       nan
+
+parsed programs:
+  none                           (nothing)
+  prostate_rigid                 (nothing)
+  prostate_rigid_heldout         (nothing)
+  prostate_rigid_oars_free       (nothing)
+  rectum_slide                   (nothing)
+  prostate_rigid_rectum_slide    (nothing)
+  degraded_none                  (nothing)
+  degraded_prior                 (nothing)
+  degraded_prior_wrong           (nothing)
+  clean_prior                    (nothing)
+  gas_none                       (nothing)
+  gas_ignore                     (nothing)
+  gas_wrong                      (nothing)
+  cath_none                      (nothing)
+  cath_ignore                    (nothing)
+  cath_wrong                     (nothing)
+
+language head (exact parse, train / held-out wording):
+  deform  routing 1.000/1.000  exact 0.000/0.000  mae 0.226/0.259
+  prior   routing 0.783/0.800  exact 0.783/0.800  mae 0.160/0.259
+  trust   routing 0.000/0.000  exact 0.000/0.000  mae 0.150/0.213
+saved -> runs_reg/instruct/seed0/reg_instruct_eval_AS_baseline_prealign
+=== runs_reg/instruct/seed0 (AS_consecutive_prealign)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+[1/240] AS002_v01_to_AS002_v02  prior clauses: ['bladder|4', 'rectum|1']
+[2/240] AS002_v02_to_AS002_v03  prior clauses: ['bladder|2', 'rectum|0']
+[3/240] AS002_v03_to_AS002_v04  prior clauses: ['bladder|0', 'rectum|1']
+[4/240] AS002_v04_to_AS002_v05  prior clauses: ['bladder|0', 'rectum|0']
+[5/240] AS002_v05_to_AS002_v06  prior clauses: ['bladder|4', 'rectum|1']
+[6/240] AS003_v01_to_AS003_v02  prior clauses: ['bladder|1', 'rectum|1']
+[7/240] AS004_v01_to_AS004_v02  prior clauses: ['bladder|4', 'rectum|0']
+[8/240] AS004_v02_to_AS004_v03  prior clauses: ['bladder|0', 'rectum|1']
+[9/240] AS007_v01_to_AS007_v02  prior clauses: ['bladder|4', 'rectum|2']
+[10/240] AS007_v02_to_AS007_v03  prior clauses: ['bladder|0', 'rectum|3']
+[11/240] AS007_v03_to_AS007_v04  prior clauses: ['bladder|1', 'rectum|1']
+[12/240] AS007_v04_to_AS007_v05  prior clauses: ['bladder|2', 'rectum|0']
+[13/240] AS008_v01_to_AS008_v02  prior clauses: ['bladder|2', 'rectum|0']
+[14/240] AS008_v02_to_AS008_v03  prior clauses: ['bladder|2', 'rectum|2']
+[15/240] AS011_v01_to_AS011_v02  prior clauses: ['bladder|4', 'rectum|1']
+[16/240] AS011_v02_to_AS011_v03  prior clauses: ['bladder|1', 'rectum|1']
+[17/240] AS011_v03_to_AS011_v04  prior clauses: ['bladder|0', 'rectum|2']
+[18/240] AS011_v04_to_AS011_v05  prior clauses: ['bladder|4', 'rectum|0']
+[19/240] AS011_v05_to_AS011_v06  prior clauses: ['bladder|2', 'rectum|2']
+[20/240] AS012_v01_to_AS012_v02  prior clauses: ['bladder|3', 'rectum|0']
+[21/240] AS012_v02_to_AS012_v03  prior clauses: ['bladder|2', 'rectum|1']
+[22/240] AS012_v03_to_AS012_v04  prior clauses: ['bladder|2', 'rectum|3']
+[23/240] AS013_v01_to_AS013_v02  prior clauses: ['bladder|1', 'rectum|2']
+[24/240] AS013_v02_to_AS013_v03  prior clauses: ['bladder|3', 'rectum|0']
+[25/240] AS013_v03_to_AS013_v04  prior clauses: ['bladder|2', 'rectum|3']
+[26/240] AS013_v04_to_AS013_v05  prior clauses: ['bladder|1', 'rectum|0']
+[27/240] AS013_v05_to_AS013_v06  prior clauses: ['bladder|3', 'rectum|1']
+[28/240] AS016_v01_to_AS016_v02  prior clauses: ['bladder|2', 'rectum|0']
+[29/240] AS016_v02_to_AS016_v03  prior clauses: ['bladder|2', 'rectum|1']
+[30/240] AS016_v03_to_AS016_v04  prior clauses: ['bladder|1', 'rectum|0']
+[31/240] AS016_v04_to_AS016_v05  prior clauses: ['bladder|2', 'rectum|2']
+[32/240] AS017_v01_to_AS017_v02  prior clauses: ['bladder|3', 'rectum|0']
+[33/240] AS017_v02_to_AS017_v04  prior clauses: ['bladder|4', 'rectum|2']
+[34/240] AS017_v04_to_AS017_v05  prior clauses: ['bladder|1', 'rectum|2']
+[35/240] AS018_v01_to_AS018_v02  prior clauses: ['bladder|1', 'rectum|1']
+[36/240] AS018_v02_to_AS018_v03  prior clauses: ['bladder|1', 'rectum|3']
+[37/240] AS018_v03_to_AS018_v04  prior clauses: ['bladder|1', 'rectum|0']
+[38/240] AS018_v04_to_AS018_v05  prior clauses: ['bladder|3', 'rectum|2']
+[39/240] AS020_v01_to_AS020_v02  prior clauses: ['bladder|4', 'rectum|0']
+[40/240] AS020_v02_to_AS020_v03  prior clauses: ['bladder|0', 'rectum|3']
+[41/240] AS020_v03_to_AS020_v04  prior clauses: ['bladder|2', 'rectum|2']
+[42/240] AS020_v04_to_AS020_v05  prior clauses: ['bladder|1', 'rectum|0']
+[43/240] AS022_v01_to_AS022_v02  prior clauses: ['bladder|3', 'rectum|1']
+[44/240] AS022_v02_to_AS022_v03  prior clauses: ['bladder|2', 'rectum|3']
+[45/240] AS022_v03_to_AS022_v04  prior clauses: ['bladder|4', 'rectum|0']
+[46/240] AS022_v04_to_AS022_v05  prior clauses: ['bladder|0', 'rectum|0']
+[47/240] AS022_v05_to_AS022_v06  prior clauses: ['bladder|3', 'rectum|3']
+[48/240] AS023_v01_to_AS023_v03  prior clauses: ['bladder|3', 'rectum|0']
+[49/240] AS027_v01_to_AS027_v02  prior clauses: ['bladder|3', 'rectum|0']
+[50/240] AS027_v02_to_AS027_v04  prior clauses: ['bladder|0', 'rectum|2']
+[51/240] AS027_v04_to_AS027_v05  prior clauses: ['bladder|3', 'rectum|2']
+[52/240] AS027_v05_to_AS027_v06  prior clauses: ['bladder|1', 'rectum|3']
+[53/240] AS030_v01_to_AS030_v02  prior clauses: ['bladder|1', 'rectum|0']
+[54/240] AS032_v01_to_AS032_v04  prior clauses: ['bladder|2', 'rectum|1']
+[55/240] AS032_v04_to_AS032_v05  prior clauses: ['bladder|1', 'rectum|0']
+[56/240] AS033_v01_to_AS033_v03  prior clauses: ['bladder|0', 'rectum|1']
+[57/240] AS035_v01_to_AS035_v02  prior clauses: ['bladder|4', 'rectum|2']
+[58/240] AS035_v02_to_AS035_v03  prior clauses: ['bladder|0', 'rectum|0']
+[59/240] AS035_v03_to_AS035_v04  prior clauses: ['bladder|2', 'rectum|2']
+[60/240] AS035_v04_to_AS035_v05  prior clauses: ['bladder|3', 'rectum|1']
+[61/240] AS035_v05_to_AS035_v06  prior clauses: ['bladder|2', 'rectum|3']
+[62/240] AS036_v01_to_AS036_v02  prior clauses: ['bladder|4', 'rectum|0']
+[63/240] AS036_v02_to_AS036_v03  prior clauses: ['bladder|1', 'rectum|3']
+[64/240] AS036_v03_to_AS036_v04  prior clauses: ['bladder|3', 'rectum|1']
+[65/240] AS038_v01_to_AS038_v02  prior clauses: ['bladder|4', 'rectum|2']
+[66/240] AS038_v02_to_AS038_v03  prior clauses: ['bladder|0', 'rectum|0']
+[67/240] AS038_v03_to_AS038_v04  prior clauses: ['bladder|4', 'rectum|0']
+[68/240] AS038_v04_to_AS038_v05  prior clauses: ['bladder|2', 'rectum|2']
+[69/240] AS038_v05_to_AS038_v06  prior clauses: ['bladder|1', 'rectum|3']
+[70/240] AS038_v06_to_AS038_v07  prior clauses: ['bladder|1', 'rectum|1']
+[71/240] AS038_v07_to_AS038_v09  prior clauses: ['bladder|2', 'rectum|1']
+[72/240] AS040_v01_to_AS040_v02  prior clauses: ['bladder|2', 'rectum|2']
+[73/240] AS040_v02_to_AS040_v03  prior clauses: ['bladder|4', 'rectum|2']
+[74/240] AS040_v03_to_AS040_v04  prior clauses: ['bladder|0', 'rectum|0']
+[75/240] AS041_v01_to_AS041_v02  prior clauses: ['bladder|2', 'rectum|0']
+[76/240] AS041_v02_to_AS041_v04  prior clauses: ['bladder|3', 'rectum|1']
+[77/240] AS041_v04_to_AS041_v05  prior clauses: ['bladder|0', 'rectum|0']
+[78/240] AS042_v01_to_AS042_v02  prior clauses: ['bladder|1', 'rectum|2']
+[79/240] AS042_v02_to_AS042_v03  prior clauses: ['bladder|3', 'rectum|1']
+[80/240] AS042_v03_to_AS042_v04  prior clauses: ['bladder|0', 'rectum|3']
+[81/240] AS042_v04_to_AS042_v05  prior clauses: ['bladder|0', 'rectum|0']
+[82/240] AS042_v05_to_AS042_v06  prior clauses: ['bladder|4', 'rectum|0']
+[83/240] AS043_v01_to_AS043_v02  prior clauses: ['bladder|2', 'rectum|0']
+[84/240] AS043_v02_to_AS043_v03  prior clauses: ['bladder|2', 'rectum|1']
+[85/240] AS043_v03_to_AS043_v04  prior clauses: ['bladder|4', 'rectum|3']
+[86/240] AS043_v04_to_AS043_v06  prior clauses: ['bladder|1', 'rectum|1']
+[87/240] AS043_v06_to_AS043_v07  prior clauses: ['bladder|0', 'rectum|0']
+[88/240] AS043_v07_to_AS043_v08  prior clauses: ['bladder|4', 'rectum|3']
+[89/240] AS043_v08_to_AS043_v09  prior clauses: ['bladder|2', 'rectum|0']
+[90/240] AS044_v01_to_AS044_v02  prior clauses: ['bladder|1', 'rectum|0']
+[91/240] AS044_v02_to_AS044_v03  prior clauses: ['bladder|2', 'rectum|1']
+[92/240] AS044_v03_to_AS044_v04  prior clauses: ['bladder|3', 'rectum|3']
+[93/240] AS050_v01_to_AS050_v02  prior clauses: ['bladder|0', 'rectum|1']
+[94/240] AS050_v02_to_AS050_v03  prior clauses: ['bladder|3', 'rectum|3']
+[95/240] AS050_v03_to_AS050_v04  prior clauses: ['bladder|2', 'rectum|0']
+[96/240] AS050_v04_to_AS050_v05  prior clauses: ['bladder|1', 'rectum|1']
+[97/240] AS051_v01_to_AS051_v02  prior clauses: ['bladder|1', 'rectum|3']
+[98/240] AS051_v02_to_AS051_v03  prior clauses: ['bladder|2', 'rectum|1']
+[99/240] AS051_v03_to_AS051_v04  prior clauses: ['bladder|1', 'rectum|2']
+[100/240] AS051_v04_to_AS051_v05  prior clauses: ['bladder|1', 'rectum|3']
+[101/240] AS053_v01_to_AS053_v02  prior clauses: ['bladder|3', 'rectum|3']
+[102/240] AS053_v02_to_AS053_v03  prior clauses: ['bladder|1', 'rectum|0']
+[103/240] AS053_v03_to_AS053_v05  prior clauses: ['bladder|4', 'rectum|0']
+[104/240] AS055_v01_to_AS055_v02  prior clauses: ['bladder|4', 'rectum|3']
+[105/240] AS055_v02_to_AS055_v03  prior clauses: ['bladder|2', 'rectum|0']
+[106/240] AS056_v01_to_AS056_v02  prior clauses: ['bladder|3', 'rectum|2']
+[107/240] AS056_v02_to_AS056_v04  prior clauses: ['bladder|3', 'rectum|1']
+[108/240] AS056_v04_to_AS056_v05  prior clauses: ['bladder|2', 'rectum|1']
+[109/240] AS057_v01_to_AS057_v02  prior clauses: ['bladder|2', 'rectum|2']
+[110/240] AS057_v02_to_AS057_v03  prior clauses: ['bladder|3', 'rectum|0']
+[111/240] AS057_v03_to_AS057_v04  prior clauses: ['bladder|4', 'rectum|2']
+[112/240] AS059_v01_to_AS059_v02  prior clauses: ['bladder|0', 'rectum|3']
+[113/240] AS059_v02_to_AS059_v03  prior clauses: ['bladder|2', 'rectum|0']
+[114/240] AS059_v03_to_AS059_v04  prior clauses: ['bladder|4', 'rectum|1']
+[115/240] AS059_v04_to_AS059_v06  prior clauses: ['bladder|2', 'rectum|2']
+[116/240] AS060_v01_to_AS060_v02  prior clauses: ['bladder|1', 'rectum|3']
+[117/240] AS060_v02_to_AS060_v03  prior clauses: ['bladder|3', 'rectum|0']
+[118/240] AS060_v03_to_AS060_v04  prior clauses: ['bladder|2', 'rectum|3']
+[119/240] AS060_v04_to_AS060_v05  prior clauses: ['bladder|0', 'rectum|0']
+[120/240] AS062_v01_to_AS062_v04  prior clauses: ['bladder|1', 'rectum|1']
+[121/240] AS062_v04_to_AS062_v05  prior clauses: ['bladder|4', 'rectum|0']
+[122/240] AS062_v05_to_AS062_v06  prior clauses: ['bladder|3', 'rectum|3']
+[123/240] AS062_v06_to_AS062_v07  prior clauses: ['bladder|2', 'rectum|0']
+[124/240] AS063_v01_to_AS063_v02  prior clauses: ['bladder|4', 'rectum|2']
+[125/240] AS067_v01_to_AS067_v02  prior clauses: ['bladder|2', 'rectum|1']
+[126/240] AS067_v02_to_AS067_v03  prior clauses: ['bladder|2', 'rectum|1']
+[127/240] AS067_v03_to_AS067_v05  prior clauses: ['bladder|2', 'rectum|0']
+[128/240] AS067_v05_to_AS067_v06  prior clauses: ['bladder|3', 'rectum|2']
+[129/240] AS067_v06_to_AS067_v07  prior clauses: ['bladder|3', 'rectum|1']
+[130/240] AS068_v01_to_AS068_v02  prior clauses: ['bladder|1', 'rectum|3']
+[131/240] AS068_v02_to_AS068_v03  prior clauses: ['bladder|1', 'rectum|0']
+[132/240] AS068_v03_to_AS068_v04  prior clauses: ['bladder|1', 'rectum|2']
+[133/240] AS068_v04_to_AS068_v05  prior clauses: ['bladder|4', 'rectum|0']
+[134/240] AS068_v05_to_AS068_v06  prior clauses: ['bladder|3', 'rectum|3']
+[135/240] AS069_v01_to_AS069_v04  prior clauses: ['bladder|0', 'rectum|1']
+[136/240] AS070_v01_to_AS070_v02  prior clauses: ['bladder|3', 'rectum|2']
+[137/240] AS070_v02_to_AS070_v03  prior clauses: ['bladder|4', 'rectum|1']
+[138/240] AS070_v03_to_AS070_v04  prior clauses: ['bladder|0', 'rectum|2']
+[139/240] AS070_v04_to_AS070_v05  prior clauses: ['bladder|2', 'rectum|2']
+[140/240] AS071_v01_to_AS071_v02  prior clauses: ['bladder|4', 'rectum|0']
+[141/240] AS072_v01_to_AS072_v02  prior clauses: ['bladder|1', 'rectum|2']
+[142/240] AS073_v01_to_AS073_v02  prior clauses: ['bladder|1', 'rectum|2']
+[143/240] AS075_v01_to_AS075_v02  prior clauses: ['bladder|4', 'rectum|1']
+[144/240] AS076_v01_to_AS076_v02  prior clauses: ['bladder|3', 'rectum|0']
+[145/240] AS076_v02_to_AS076_v04  prior clauses: ['bladder|2', 'rectum|3']
+[146/240] AS076_v04_to_AS076_v05  prior clauses: ['bladder|1', 'rectum|0']
+[147/240] AS078_v01_to_AS078_v02  prior clauses: ['bladder|3', 'rectum|2']
+[148/240] AS078_v02_to_AS078_v03  prior clauses: ['bladder|1', 'rectum|0']
+[149/240] AS079_v01_to_AS079_v02  prior clauses: ['bladder|1', 'rectum|0']
+[150/240] AS079_v02_to_AS079_v04  prior clauses: ['bladder|4', 'rectum|2']
+[151/240] AS079_v04_to_AS079_v05  prior clauses: ['bladder|0', 'rectum|0']
+[152/240] AS079_v05_to_AS079_v06  prior clauses: ['bladder|3', 'rectum|1']
+[153/240] AS079_v06_to_AS079_v07  prior clauses: ['bladder|3', 'rectum|1']
+[154/240] AS079_v07_to_AS079_v08  prior clauses: ['bladder|3', 'rectum|1']
+[155/240] AS079_v08_to_AS079_v09  prior clauses: ['bladder|0', 'rectum|1']
+[156/240] AS080_v01_to_AS080_v02  prior clauses: ['bladder|2', 'rectum|0']
+[157/240] AS081_v01_to_AS081_v02  prior clauses: ['bladder|3', 'rectum|0']
+[158/240] AS081_v02_to_AS081_v04  prior clauses: ['bladder|2', 'rectum|3']
+[159/240] AS081_v04_to_AS081_v05  prior clauses: ['bladder|1', 'rectum|0']
+[160/240] AS082_v01_to_AS082_v03  prior clauses: ['bladder|1', 'rectum|2']
+[161/240] AS082_v03_to_AS082_v04  prior clauses: ['bladder|3', 'rectum|1']
+[162/240] AS082_v04_to_AS082_v05  prior clauses: ['bladder|1', 'rectum|1']
+[163/240] AS082_v05_to_AS082_v06  prior clauses: ['bladder|1', 'rectum|2']
+[164/240] AS083_v01_to_AS083_v02  prior clauses: ['bladder|4', 'rectum|3']
+[165/240] AS083_v02_to_AS083_v03  prior clauses: ['bladder|0', 'rectum|0']
+[166/240] AS083_v03_to_AS083_v04  prior clauses: ['bladder|4', 'rectum|2']
+[167/240] AS083_v04_to_AS083_v05  prior clauses: ['bladder|1', 'rectum|1']
+[168/240] AS083_v05_to_AS083_v06  prior clauses: ['bladder|1', 'rectum|3']
+[169/240] AS083_v06_to_AS083_v07  prior clauses: ['bladder|4', 'rectum|0']
+[170/240] AS086_v01_to_AS086_v02  prior clauses: ['bladder|0', 'rectum|2']
+[171/240] AS088_v01_to_AS088_v03  prior clauses: ['bladder|4', 'rectum|2']
+[172/240] AS088_v03_to_AS088_v04  prior clauses: ['bladder|1', 'rectum|0']
+[173/240] AS099_v01_to_AS099_v02  prior clauses: ['bladder|1', 'rectum|1']
+[174/240] AS101_v01_to_AS101_v02  prior clauses: ['bladder|2', 'rectum|2']
+[175/240] AS101_v02_to_AS101_v03  prior clauses: ['bladder|3', 'rectum|1']
+[176/240] AS102_v01_to_AS102_v02  prior clauses: ['bladder|0', 'rectum|0']
+[177/240] AS102_v02_to_AS102_v03  prior clauses: ['bladder|4', 'rectum|1']
+[178/240] AS102_v03_to_AS102_v04  prior clauses: ['bladder|0', 'rectum|3']
+[179/240] AS104_v01_to_AS104_v02  prior clauses: ['bladder|4', 'rectum|0']
+[180/240] AS104_v02_to_AS104_v03  prior clauses: ['bladder|1', 'rectum|0']
+[181/240] AS105_v01_to_AS105_v02  prior clauses: ['bladder|4', 'rectum|3']
+[182/240] AS105_v02_to_AS105_v03  prior clauses: ['bladder|2', 'rectum|0']
+[183/240] AS108_v01_to_AS108_v02  prior clauses: ['bladder|1', 'rectum|1']
+[184/240] AS108_v02_to_AS108_v03  prior clauses: ['bladder|2', 'rectum|1']
+[185/240] AS109_v01_to_AS109_v02  prior clauses: ['bladder|4', 'rectum|2']
+[186/240] AS109_v02_to_AS109_v03  prior clauses: ['bladder|2', 'rectum|1']
+[187/240] AS109_v03_to_AS109_v04  prior clauses: ['bladder|1', 'rectum|2']
+[188/240] AS109_v04_to_AS109_v05  prior clauses: ['bladder|3', 'rectum|1']
+[189/240] AS109_v05_to_AS109_v06  prior clauses: ['bladder|0', 'rectum|2']
+[190/240] AS110_v01_to_AS110_v02  prior clauses: ['bladder|0', 'rectum|0']
+[191/240] AS111_v01_to_AS111_v02  prior clauses: ['bladder|2', 'rectum|0']
+[192/240] AS111_v02_to_AS111_v03  prior clauses: ['bladder|3', 'rectum|1']
+[193/240] AS111_v03_to_AS111_v04  prior clauses: ['bladder|0', 'rectum|1']
+[194/240] AS111_v04_to_AS111_v06  prior clauses: ['bladder|4', 'rectum|1']
+[195/240] AS111_v06_to_AS111_v07  prior clauses: ['bladder|4', 'rectum|3']
+[196/240] AS111_v07_to_AS111_v08  prior clauses: ['bladder|1', 'rectum|0']
+[197/240] AS111_v08_to_AS111_v10  prior clauses: ['bladder|1', 'rectum|0']
+[198/240] AS112_v01_to_AS112_v02  prior clauses: ['bladder|4', 'rectum|0']
+[199/240] AS112_v02_to_AS112_v03  prior clauses: ['bladder|0', 'rectum|0']
+[200/240] AS112_v03_to_AS112_v05  prior clauses: ['bladder|4', 'rectum|3']
+[201/240] AS113_v01_to_AS113_v02  prior clauses: ['bladder|3', 'rectum|0']
+[202/240] AS113_v02_to_AS113_v03  prior clauses: ['bladder|1', 'rectum|1']
+[203/240] AS114_v01_to_AS114_v02  prior clauses: ['bladder|2', 'rectum|1']
+[204/240] AS114_v02_to_AS114_v03  prior clauses: ['bladder|0', 'rectum|1']
+[205/240] AS114_v03_to_AS114_v04  prior clauses: ['bladder|4', 'rectum|2']
+[206/240] AS114_v04_to_AS114_v05  prior clauses: ['bladder|2', 'rectum|0']
+[207/240] AS114_v05_to_AS114_v06  prior clauses: ['bladder|2', 'rectum|2']
+[208/240] AS114_v06_to_AS114_v07  prior clauses: ['bladder|1', 'rectum|2']
+[209/240] AS114_v07_to_AS114_v08  prior clauses: ['bladder|1', 'rectum|0']
+[210/240] AS114_v08_to_AS114_v10  prior clauses: ['bladder|1', 'rectum|2']
+[211/240] AS114_v10_to_AS114_v11  prior clauses: ['bladder|4', 'rectum|1']
+[212/240] AS115_v01_to_AS115_v02  prior clauses: ['bladder|0', 'rectum|0']
+[213/240] AS116_v01_to_AS116_v02  prior clauses: ['bladder|0', 'rectum|0']
+[214/240] AS116_v02_to_AS116_v04  prior clauses: ['bladder|1', 'rectum|3']
+[215/240] AS116_v04_to_AS116_v05  prior clauses: ['bladder|4', 'rectum|0']
+[216/240] AS117_v01_to_AS117_v02  prior clauses: ['bladder|3', 'rectum|1']
+[217/240] AS117_v02_to_AS117_v05  prior clauses: ['bladder|4', 'rectum|1']
+[218/240] AS118_v01_to_AS118_v02  prior clauses: ['bladder|4', 'rectum|3']
+[219/240] AS118_v02_to_AS118_v03  prior clauses: ['bladder|2', 'rectum|0']
+[220/240] AS122_v01_to_AS122_v02  prior clauses: ['bladder|0', 'rectum|1']
+[221/240] AS122_v02_to_AS122_v03  prior clauses: ['bladder|4', 'rectum|0']
+[222/240] AS122_v03_to_AS122_v04  prior clauses: ['bladder|0', 'rectum|2']
+[223/240] AS122_v04_to_AS122_v05  prior clauses: ['bladder|3', 'rectum|2']
+[224/240] AS124_v01_to_AS124_v02  prior clauses: ['bladder|3', 'rectum|1']
+[225/240] AS124_v02_to_AS124_v03  prior clauses: ['bladder|3', 'rectum|3']
+[226/240] AS125_v01_to_AS125_v02  prior clauses: ['bladder|3', 'rectum|3']
+[227/240] AS125_v02_to_AS125_v03  prior clauses: ['bladder|0', 'rectum|1']
+[228/240] AS125_v03_to_AS125_v04  prior clauses: ['bladder|0', 'rectum|0']
+[229/240] AS126_v01_to_AS126_v02  prior clauses: ['bladder|1', 'rectum|1']
+[230/240] AS126_v02_to_AS126_v03  prior clauses: ['bladder|2', 'rectum|1']
+[231/240] AS126_v03_to_AS126_v04  prior clauses: ['bladder|4', 'rectum|1']
+[232/240] AS126_v04_to_AS126_v05  prior clauses: ['bladder|0', 'rectum|0']
+[233/240] AS127_v01_to_AS127_v02  prior clauses: ['bladder|2', 'rectum|0']
+[234/240] AS127_v02_to_AS127_v03  prior clauses: ['bladder|0', 'rectum|0']
+[235/240] AS127_v03_to_AS127_v04  prior clauses: ['bladder|4', 'rectum|1']
+[236/240] AS127_v04_to_AS127_v05  prior clauses: ['bladder|2', 'rectum|1']
+[237/240] AS127_v05_to_AS127_v06  prior clauses: ['bladder|0', 'rectum|2']
+[238/240] AS137_v01_to_AS137_v02  prior clauses: ['bladder|3', 'rectum|0']
+[239/240] AS137_v02_to_AS137_v03  prior clauses: ['bladder|0', 'rectum|3']
+[240/240] AS138_v01_to_AS138_v02  prior clauses: ['bladder|4', 'rectum|2']
+
+== deform
+scenario                            Dice        PZ        TZ   Bladder    Rectum  P rigRMS  B rigRMS  R rigRMS P-R shear     fold%
+none                               0.720     0.776     0.889     0.660     0.694     0.009     0.010     0.012     0.006     0.000
+prostate_rigid                     0.720     0.776     0.889     0.660     0.694     0.009     0.010     0.012     0.006     0.000
+prostate_rigid_heldout             0.720     0.776     0.889     0.660     0.694     0.009     0.010     0.012     0.006     0.000
+prostate_rigid_oars_free           0.720     0.776     0.889     0.660     0.694     0.009     0.010     0.012     0.006     0.000
+rectum_slide                       0.720     0.776     0.889     0.660     0.694     0.009     0.010     0.012     0.006     0.000
+prostate_rigid_rectum_slide        0.720     0.776     0.889     0.660     0.694     0.009     0.010     0.012     0.006     0.000
+
+== prior
+scenario                            Dice   Bladder    Rectum        SV       NVB    B vol%       EPE
+degraded_none                      0.719     0.660     0.694     0.593     0.610    -0.005       nan
+degraded_prior                     0.720     0.660     0.694     0.593     0.610    -0.004       nan
+degraded_prior_wrong               0.720     0.660     0.694     0.593     0.610    -0.004       nan
+clean_prior                        0.720     0.660     0.694     0.593     0.610     0.001       nan
+
+== trust
+scenario                            Dice    Rectum   Bladder        PZ        TZ       EPE   EPE@art
+gas_none                           0.720     0.694     0.660     0.776     0.889       nan       nan
+gas_ignore                         0.720     0.694     0.660     0.776     0.889       nan       nan
+gas_wrong                          0.720     0.694     0.660     0.776     0.889       nan       nan
+cath_none                          0.720     0.694     0.660     0.776     0.889       nan       nan
+cath_ignore                        0.720     0.694     0.660     0.776     0.889       nan       nan
+cath_wrong                         0.720     0.694     0.660     0.776     0.889       nan       nan
+
+parsed programs:
+  none                           (nothing)
+  prostate_rigid                 (nothing)
+  prostate_rigid_heldout         (nothing)
+  prostate_rigid_oars_free       (nothing)
+  rectum_slide                   (nothing)
+  prostate_rigid_rectum_slide    (nothing)
+  degraded_none                  (nothing)
+  degraded_prior                 (nothing)
+  degraded_prior_wrong           (nothing)
+  clean_prior                    (nothing)
+  gas_none                       (nothing)
+  gas_ignore                     (nothing)
+  gas_wrong                      (nothing)
+  cath_none                      (nothing)
+  cath_ignore                    (nothing)
+  cath_wrong                     (nothing)
+
+language head (exact parse, train / held-out wording):
+  deform  routing 1.000/1.000  exact 0.000/0.000  mae 0.226/0.259
+  prior   routing 0.783/0.800  exact 0.783/0.800  mae 0.160/0.259
+  trust   routing 0.000/0.000  exact 0.000/0.000  mae 0.150/0.213
+saved -> runs_reg/instruct/seed0/reg_instruct_eval_AS_consecutive_prealign
+=== runs_reg/instruct/seed1 (synthetic)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+[test] 57 cases
+[1/57] synth_001001  prior clauses: ['bladder|1', 'rectum|3', 'shift|0|1|1']
+[2/57] synth_002008  prior clauses: ['bladder|3', 'rectum|1', 'shift|1|-1|2']
+[3/57] synth_002050  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|-1|3']
+[4/57] synth_002063  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|1|2']
+[5/57] synth_002067  prior clauses: ['bladder|4', 'rectum|2', 'shift|2|1|3']
+[6/57] synth_002073  prior clauses: ['bladder|1', 'rectum|0', 'shift|1|1|3']
+[7/57] synth_002080  prior clauses: ['bladder|4', 'rectum|3', 'shift|1|-1|3']
+[8/57] synth_002081  prior clauses: ['bladder|2', 'rectum|2', 'shift|0|-1|2']
+[9/57] synth_002082  prior clauses: ['bladder|4', 'rectum|0', 'shift|1|-1|2']
+[10/57] synth_003002  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|-1|1']
+[11/57] synth_003011  prior clauses: ['bladder|2', 'rectum|2', 'shift|0|1|2']
+[12/57] synth_003012  prior clauses: ['bladder|1', 'rectum|2', 'shift|1|-1|3']
+[13/57] synth_003039  prior clauses: ['bladder|2', 'rectum|3', 'shift|0|1|2']
+[14/57] synth_003042  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|-1|1']
+[15/57] synth_003057  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|1|1']
+[16/57] synth_003059  prior clauses: ['bladder|4', 'rectum|1', 'shift|0|1|3']
+[17/57] synth_003067  prior clauses: ['bladder|4', 'rectum|2', 'shift|1|1|2']
+[18/57] synth_003070  prior clauses: ['bladder|2', 'rectum|3', 'shift|2|-1|3']
+[19/57] synth_003107  prior clauses: ['bladder|3', 'rectum|3', 'shift|2|1|3']
+[20/57] synth_003123  prior clauses: ['bladder|4', 'rectum|0', 'shift|0|1|2']
+[21/57] synth_003131  prior clauses: ['bladder|4', 'rectum|1', 'shift|1|1|2']
+[22/57] synth_003146  prior clauses: ['bladder|1', 'rectum|1', 'shift|1|-1|3']
+[23/57] synth_003157  prior clauses: ['bladder|2', 'rectum|2', 'shift|1|-1|3']
+[24/57] synth_003166  prior clauses: ['bladder|4', 'rectum|0', 'shift|0|1|3']
+[25/57] synth_003188  prior clauses: ['bladder|0', 'rectum|3', 'shift|2|1|3']
+[26/57] synth_003200  prior clauses: ['bladder|2', 'rectum|1', 'shift|2|1|2']
+[27/57] synth_003201  prior clauses: ['bladder|2', 'rectum|2', 'shift|0|1|3']
+[28/57] synth_003203  prior clauses: ['bladder|4', 'rectum|2', 'shift|0|1|3']
+[29/57] synth_003217  prior clauses: ['bladder|2', 'rectum|3', 'shift|1|1|1']
+[30/57] synth_004004  prior clauses: ['bladder|4', 'rectum|1', 'shift|1|-1|2']
+[31/57] synth_004006  prior clauses: ['bladder|0', 'rectum|0', 'shift|1|1|3']
+[32/57] synth_004014  prior clauses: ['bladder|3', 'rectum|1', 'shift|1|-1|2']
+[33/57] synth_004035  prior clauses: ['bladder|0', 'rectum|2', 'shift|2|1|2']
+[34/57] synth_005009  prior clauses: ['bladder|0', 'rectum|2', 'shift|2|-1|1']
+[35/57] synth_005031  prior clauses: ['bladder|1', 'rectum|1', 'shift|2|1|2']
+[36/57] synth_005032  prior clauses: ['bladder|2', 'rectum|2', 'shift|0|-1|1']
+[37/57] synth_005033  prior clauses: ['bladder|4', 'rectum|0', 'shift|0|-1|2']
+[38/57] synth_005043  prior clauses: ['bladder|2', 'rectum|0', 'shift|2|1|3']
+[39/57] synth_005045  prior clauses: ['bladder|4', 'rectum|0', 'shift|2|-1|3']
+[40/57] synth_005058  prior clauses: ['bladder|4', 'rectum|1', 'shift|1|-1|3']
+[41/57] synth_005085  prior clauses: ['bladder|0', 'rectum|0', 'shift|0|-1|3']
+[42/57] synth_005095  prior clauses: ['bladder|4', 'rectum|0', 'shift|2|-1|2']
+[2026-12-02T22:22:54.438] error: *** JOB 9037880 ON nid010646 CANCELLED AT 2026-12-02T22:22:54 DUE to SIGNAL Terminated ***

@@ -1,0 +1,238 @@
+=== train runs_reg/text_lam08/seed0
+[train] 472 cases
+[valid] 60 cases
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg.py:95: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:83: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  return x[_idx({dim_1: slice_plus})] - 2 * x[_idx({})] + x[_idx({dim_1: slice_minus})]
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:85: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  x[_idx({dim_1: slice_plus, dim_2: slice_plus})]
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:86: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  - x[_idx({dim_1: slice_plus, dim_2: slice_minus})]
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:87: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  - x[_idx({dim_1: slice_minus, dim_2: slice_plus})]
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:88: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  + x[_idx({dim_1: slice_minus, dim_2: slice_minus})]
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/src/reg_losses.py:84: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return total, {"seg": l_seg.item(), "sim": float(l_sim), "bend": float(l_reg), "epe": float(l_ddf)}
+epoch 1/100 loss=0.7114 seg=0.5028 sim=-0.1331 bend=0.1349 epe=2.0685
+epoch 2/100 loss=0.5895 seg=0.5101 sim=-0.1251 bend=0.0042 epe=2.0034
+epoch 3/100 loss=0.5679 seg=0.4942 sim=-0.1331 bend=0.0015 epe=2.0531
+epoch 4/100 loss=0.5791 seg=0.5111 sim=-0.1277 bend=0.0009 epe=1.9478
+epoch 5/100 loss=0.5640 seg=0.4976 sim=-0.1328 bend=0.0008 epe=1.9837 | val Dice(all) 0.6860 (best)
+epoch 6/100 loss=0.5801 seg=0.5130 sim=-0.1312 bend=0.0017 epe=1.9661
+epoch 7/100 loss=0.5807 seg=0.5173 sim=-0.1269 bend=0.0012 epe=1.8901
+epoch 8/100 loss=0.5638 seg=0.5009 sim=-0.1343 bend=0.0023 epe=1.9485
+epoch 9/100 loss=0.5239 seg=0.4835 sim=-0.1554 bend=0.0041 epe=1.9168
+epoch 10/100 loss=0.5059 seg=0.4683 sim=-0.1632 bend=0.0036 epe=1.9720 | val Dice(all) 0.7221 (best)
+epoch 11/100 loss=0.5147 seg=0.4740 sim=-0.1647 bend=0.0040 epe=2.0145
+epoch 12/100 loss=0.4969 seg=0.4636 sim=-0.1698 bend=0.0050 epe=1.9818
+epoch 13/100 loss=0.4908 seg=0.4543 sim=-0.1746 bend=0.0060 epe=2.0507
+epoch 14/100 loss=0.4800 seg=0.4374 sim=-0.1820 bend=0.0065 epe=2.1800
+epoch 15/100 loss=0.4550 seg=0.4280 sim=-0.1885 bend=0.0079 epe=2.0761 | val Dice(all) 0.7795 (best)
+epoch 16/100 loss=0.4584 seg=0.4405 sim=-0.1864 bend=0.0082 epe=1.9601
+epoch 17/100 loss=0.4276 seg=0.4181 sim=-0.1944 bend=0.0085 epe=1.9536
+epoch 18/100 loss=0.4311 seg=0.4210 sim=-0.1975 bend=0.0093 epe=1.9841
+epoch 19/100 loss=0.4302 seg=0.4307 sim=-0.1922 bend=0.0096 epe=1.8216
+epoch 20/100 loss=0.4126 seg=0.4166 sim=-0.2001 bend=0.0099 epe=1.8611 | val Dice(all) 0.8035 (best)
+epoch 21/100 loss=0.4028 seg=0.4082 sim=-0.2044 bend=0.0105 epe=1.8850
+epoch 22/100 loss=0.3962 seg=0.3959 sim=-0.2125 bend=0.0106 epe=2.0215
+epoch 23/100 loss=0.3706 seg=0.3800 sim=-0.2182 bend=0.0114 epe=1.9746
+epoch 24/100 loss=0.4046 seg=0.4222 sim=-0.1994 bend=0.0120 epe=1.6981
+epoch 25/100 loss=0.3826 seg=0.3920 sim=-0.2175 bend=0.0115 epe=1.9663 | val Dice(all) 0.8142 (best)
+epoch 26/100 loss=0.3736 seg=0.3809 sim=-0.2206 bend=0.0125 epe=2.0075
+epoch 27/100 loss=0.3782 seg=0.3924 sim=-0.2088 bend=0.0130 epe=1.8168
+epoch 28/100 loss=0.3712 seg=0.3876 sim=-0.2123 bend=0.0134 epe=1.8248
+epoch 29/100 loss=0.3808 seg=0.4045 sim=-0.2090 bend=0.0129 epe=1.7240
+epoch 30/100 loss=0.3637 seg=0.3818 sim=-0.2206 bend=0.0131 epe=1.8947 | val Dice(all) 0.8227 (best)
+epoch 31/100 loss=0.3759 seg=0.3857 sim=-0.2144 bend=0.0136 epe=1.9102
+epoch 32/100 loss=0.3716 seg=0.3898 sim=-0.2114 bend=0.0140 epe=1.7926
+epoch 33/100 loss=0.3605 seg=0.3811 sim=-0.2194 bend=0.0139 epe=1.8486
+epoch 34/100 loss=0.3467 seg=0.3699 sim=-0.2236 bend=0.0136 epe=1.8680
+epoch 35/100 loss=0.3591 seg=0.3866 sim=-0.2182 bend=0.0146 epe=1.7610 | val Dice(all) 0.8236 (best)
+epoch 36/100 loss=0.3558 seg=0.3807 sim=-0.2183 bend=0.0145 epe=1.7895
+epoch 37/100 loss=0.3406 seg=0.3606 sim=-0.2306 bend=0.0153 epe=1.9534
+epoch 38/100 loss=0.3519 seg=0.3799 sim=-0.2203 bend=0.0151 epe=1.7711
+epoch 39/100 loss=0.3416 seg=0.3688 sim=-0.2262 bend=0.0151 epe=1.8401
+epoch 40/100 loss=0.3320 seg=0.3565 sim=-0.2361 bend=0.0149 epe=1.9677 | val Dice(all) 0.8225
+epoch 41/100 loss=0.3321 seg=0.3614 sim=-0.2273 bend=0.0156 epe=1.8232
+epoch 42/100 loss=0.3339 seg=0.3683 sim=-0.2203 bend=0.0156 epe=1.7025
+epoch 43/100 loss=0.3347 seg=0.3675 sim=-0.2301 bend=0.0164 epe=1.8103
+epoch 44/100 loss=0.3129 seg=0.3432 sim=-0.2320 bend=0.0164 epe=1.8528
+epoch 45/100 loss=0.3195 seg=0.3575 sim=-0.2333 bend=0.0167 epe=1.7862 | val Dice(all) 0.8365 (best)
+epoch 46/100 loss=0.2997 seg=0.3439 sim=-0.2317 bend=0.0163 epe=1.7124
+epoch 47/100 loss=0.3122 seg=0.3591 sim=-0.2314 bend=0.0165 epe=1.6797
+epoch 48/100 loss=0.3027 seg=0.3545 sim=-0.2302 bend=0.0164 epe=1.6201
+epoch 49/100 loss=0.2672 seg=0.3230 sim=-0.2525 bend=0.0148 epe=1.8190
+epoch 50/100 loss=0.2647 seg=0.3224 sim=-0.2548 bend=0.0155 epe=1.8151 | val Dice(all) 0.8540 (best)
+epoch 51/100 loss=0.2765 seg=0.3374 sim=-0.2392 bend=0.0169 epe=1.6148
+epoch 52/100 loss=0.2827 seg=0.3408 sim=-0.2413 bend=0.0166 epe=1.6660
+epoch 53/100 loss=0.2757 seg=0.3444 sim=-0.2453 bend=0.0167 epe=1.5988
+epoch 54/100 loss=0.2676 seg=0.3271 sim=-0.2448 bend=0.0169 epe=1.6842
+epoch 55/100 loss=0.2606 seg=0.3211 sim=-0.2523 bend=0.0171 epe=1.7465 | val Dice(all) 0.8550 (best)
+epoch 56/100 loss=0.2604 seg=0.3258 sim=-0.2476 bend=0.0174 epe=1.6481
+epoch 57/100 loss=0.2556 seg=0.3243 sim=-0.2496 bend=0.0169 epe=1.6397
+epoch 58/100 loss=0.2325 seg=0.2984 sim=-0.2635 bend=0.0174 epe=1.8023
+epoch 59/100 loss=0.2462 seg=0.3142 sim=-0.2452 bend=0.0182 epe=1.5899
+epoch 60/100 loss=0.2180 seg=0.2918 sim=-0.2657 bend=0.0167 epe=1.7519 | val Dice(all) 0.8679 (best)
+epoch 61/100 loss=0.2418 seg=0.3118 sim=-0.2510 bend=0.0178 epe=1.6320
+epoch 62/100 loss=0.2470 seg=0.3189 sim=-0.2484 bend=0.0187 epe=1.5783
+epoch 63/100 loss=0.2552 seg=0.3248 sim=-0.2480 bend=0.0182 epe=1.6020
+epoch 64/100 loss=0.2314 seg=0.3048 sim=-0.2557 bend=0.0176 epe=1.6472
+epoch 65/100 loss=0.2100 seg=0.2975 sim=-0.2584 bend=0.0176 epe=1.5330 | val Dice(all) 0.8697 (best)
+epoch 66/100 loss=0.2168 seg=0.2965 sim=-0.2581 bend=0.0187 epe=1.5970
+epoch 67/100 loss=0.2421 seg=0.3234 sim=-0.2493 bend=0.0183 epe=1.4976
+epoch 68/100 loss=0.2446 seg=0.3197 sim=-0.2448 bend=0.0189 epe=1.5089
+epoch 69/100 loss=0.2214 seg=0.2979 sim=-0.2526 bend=0.0186 epe=1.5743
+epoch 70/100 loss=0.2105 seg=0.2971 sim=-0.2592 bend=0.0184 epe=1.5421 | val Dice(all) 0.8752 (best)
+epoch 71/100 loss=0.2129 seg=0.2995 sim=-0.2622 bend=0.0183 epe=1.5724
+epoch 72/100 loss=0.2030 seg=0.2879 sim=-0.2656 bend=0.0179 epe=1.6281
+epoch 73/100 loss=0.2266 seg=0.3111 sim=-0.2510 bend=0.0187 epe=1.4774
+epoch 74/100 loss=0.2112 seg=0.3031 sim=-0.2561 bend=0.0188 epe=1.4542
+epoch 75/100 loss=0.2073 seg=0.2985 sim=-0.2633 bend=0.0185 epe=1.5356 | val Dice(all) 0.8790 (best)
+epoch 76/100 loss=0.2083 seg=0.2981 sim=-0.2571 bend=0.0189 epe=1.4839
+epoch 77/100 loss=0.2178 seg=0.2984 sim=-0.2497 bend=0.0192 epe=1.4981
+epoch 78/100 loss=0.2000 seg=0.2883 sim=-0.2592 bend=0.0183 epe=1.5260
+epoch 79/100 loss=0.1811 seg=0.2809 sim=-0.2717 bend=0.0182 epe=1.5365
+epoch 80/100 loss=0.1917 seg=0.2858 sim=-0.2568 bend=0.0188 epe=1.4395 | val Dice(all) 0.8844 (best)
+epoch 81/100 loss=0.1870 seg=0.2863 sim=-0.2665 bend=0.0188 epe=1.4841
+epoch 82/100 loss=0.1707 seg=0.2725 sim=-0.2675 bend=0.0177 epe=1.4803
+epoch 83/100 loss=0.1808 seg=0.2798 sim=-0.2690 bend=0.0182 epe=1.5182
+epoch 84/100 loss=0.1829 seg=0.2822 sim=-0.2673 bend=0.0188 epe=1.4924
+epoch 85/100 loss=0.1795 seg=0.2797 sim=-0.2591 bend=0.0192 epe=1.3957 | val Dice(all) 0.8861 (best)
+epoch 86/100 loss=0.1759 seg=0.2857 sim=-0.2670 bend=0.0187 epe=1.3848
+epoch 87/100 loss=0.1643 seg=0.2703 sim=-0.2682 bend=0.0186 epe=1.4361
+epoch 88/100 loss=0.1549 seg=0.2658 sim=-0.2662 bend=0.0191 epe=1.3619
+epoch 89/100 loss=0.1677 seg=0.2788 sim=-0.2695 bend=0.0185 epe=1.3986
+epoch 90/100 loss=0.1698 seg=0.2771 sim=-0.2728 bend=0.0186 epe=1.4687 | val Dice(all) 0.8864 (best)
+epoch 91/100 loss=0.1606 seg=0.2746 sim=-0.2684 bend=0.0190 epe=1.3534
+epoch 92/100 loss=0.1638 seg=0.2796 sim=-0.2653 bend=0.0198 epe=1.2970
+epoch 93/100 loss=0.1593 seg=0.2739 sim=-0.2680 bend=0.0190 epe=1.3431
+epoch 94/100 loss=0.1431 seg=0.2608 sim=-0.2737 bend=0.0184 epe=1.3754
+epoch 95/100 loss=0.1522 seg=0.2695 sim=-0.2657 bend=0.0195 epe=1.2890 | val Dice(all) 0.8909 (best)
+epoch 96/100 loss=0.1444 seg=0.2686 sim=-0.2721 bend=0.0192 epe=1.2869
+epoch 97/100 loss=0.1433 seg=0.2691 sim=-0.2769 bend=0.0187 epe=1.3243
+epoch 98/100 loss=0.1447 seg=0.2687 sim=-0.2712 bend=0.0182 epe=1.2899
+epoch 99/100 loss=0.1215 seg=0.2497 sim=-0.2866 bend=0.0178 epe=1.4064
+epoch 100/100 loss=0.1311 seg=0.2611 sim=-0.2748 bend=0.0185 epe=1.2637 | val Dice(all) 0.8956 (best)
+Done. best val Dice = 0.8956
+=== train runs_reg/text_lam08/seed1
+[train] 472 cases
+[valid] 60 cases
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg.py:95: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/100 loss=0.7748 seg=0.5198 sim=-0.1274 bend=0.1832 epe=1.9910
+epoch 2/100 loss=0.5727 seg=0.4879 sim=-0.1337 bend=0.0114 epe=2.0713
+epoch 3/100 loss=0.5749 seg=0.5016 sim=-0.1320 bend=0.0067 epe=1.9866
+epoch 4/100 loss=0.5680 seg=0.4834 sim=-0.1387 bend=0.0061 epe=2.1720
+epoch 5/100 loss=0.5809 seg=0.5193 sim=-0.1265 bend=0.0040 epe=1.8418 | val Dice(all) 0.6860 (best)
+epoch 6/100 loss=0.5733 seg=0.4979 sim=-0.1332 bend=0.0038 epe=2.0480
+epoch 7/100 loss=0.5731 seg=0.4951 sim=-0.1336 bend=0.0024 epe=2.0929
+epoch 8/100 loss=0.5831 seg=0.5110 sim=-0.1261 bend=0.0015 epe=1.9673
+epoch 9/100 loss=0.5772 seg=0.5062 sim=-0.1320 bend=0.0014 epe=2.0154
+epoch 10/100 loss=0.5843 seg=0.5191 sim=-0.1289 bend=0.0014 epe=1.9275 | val Dice(all) 0.6860
+epoch 11/100 loss=0.5761 seg=0.4995 sim=-0.1340 bend=0.0008 epe=2.0978
+epoch 12/100 loss=0.5584 seg=0.4878 sim=-0.1392 bend=0.0005 epe=2.0931
+epoch 13/100 loss=0.5647 seg=0.5060 sim=-0.1350 bend=0.0004 epe=1.9328
+epoch 14/100 loss=0.5758 seg=0.5077 sim=-0.1348 bend=0.0004 epe=2.0253
+epoch 15/100 loss=0.5633 seg=0.4976 sim=-0.1395 bend=0.0004 epe=2.0492 | val Dice(all) 0.6860
+epoch 16/100 loss=0.5591 seg=0.4975 sim=-0.1404 bend=0.0004 epe=2.0164
+epoch 17/100 loss=0.5906 seg=0.5236 sim=-0.1292 bend=0.0010 epe=1.9526
+epoch 18/100 loss=0.5399 seg=0.4897 sim=-0.1509 bend=0.0046 epe=1.9651
+epoch 19/100 loss=0.5011 seg=0.4563 sim=-0.1639 bend=0.0038 epe=2.0485
+epoch 20/100 loss=0.5087 seg=0.4701 sim=-0.1637 bend=0.0042 epe=1.9804 | val Dice(all) 0.7412 (best)
+epoch 21/100 loss=0.4947 seg=0.4629 sim=-0.1677 bend=0.0044 epe=1.9499
+epoch 22/100 loss=0.5014 seg=0.4676 sim=-0.1715 bend=0.0049 epe=2.0051
+epoch 23/100 loss=0.4822 seg=0.4473 sim=-0.1770 bend=0.0055 epe=2.0645
+epoch 24/100 loss=0.4844 seg=0.4625 sim=-0.1763 bend=0.0066 epe=1.9162
+epoch 25/100 loss=0.4764 seg=0.4474 sim=-0.1765 bend=0.0069 epe=1.9851 | val Dice(all) 0.7594 (best)
+epoch 26/100 loss=0.4678 seg=0.4458 sim=-0.1820 bend=0.0072 epe=1.9683
+epoch 27/100 loss=0.4517 seg=0.4374 sim=-0.1913 bend=0.0072 epe=1.9837
+epoch 28/100 loss=0.4608 seg=0.4502 sim=-0.1812 bend=0.0076 epe=1.8428
+epoch 29/100 loss=0.4548 seg=0.4513 sim=-0.1836 bend=0.0080 epe=1.7911
+epoch 30/100 loss=0.4591 seg=0.4443 sim=-0.1862 bend=0.0083 epe=1.9264 | val Dice(all) 0.7658 (best)
+epoch 31/100 loss=0.4340 seg=0.4260 sim=-0.1911 bend=0.0090 epe=1.9015
+epoch 32/100 loss=0.4293 seg=0.4274 sim=-0.1955 bend=0.0092 epe=1.8820
+epoch 33/100 loss=0.4279 seg=0.4339 sim=-0.1933 bend=0.0096 epe=1.7780
+epoch 34/100 loss=0.4288 seg=0.4395 sim=-0.1945 bend=0.0100 epe=1.7374
+epoch 35/100 loss=0.4284 seg=0.4415 sim=-0.1963 bend=0.0094 epe=1.7373 | val Dice(all) 0.7881 (best)
+epoch 36/100 loss=0.4110 seg=0.4132 sim=-0.2071 bend=0.0101 epe=1.9474
+epoch 37/100 loss=0.4079 seg=0.4259 sim=-0.2024 bend=0.0103 epe=1.7418
+epoch 38/100 loss=0.4184 seg=0.4256 sim=-0.1988 bend=0.0109 epe=1.8069
+epoch 39/100 loss=0.4075 seg=0.4257 sim=-0.1969 bend=0.0112 epe=1.6749
+epoch 40/100 loss=0.4016 seg=0.4226 sim=-0.2053 bend=0.0111 epe=1.7318 | val Dice(all) 0.7864
+epoch 41/100 loss=0.3898 seg=0.4053 sim=-0.2113 bend=0.0118 epe=1.8396
+epoch 42/100 loss=0.3701 seg=0.3880 sim=-0.2195 bend=0.0114 epe=1.9017
+epoch 43/100 loss=0.3770 seg=0.4050 sim=-0.2105 bend=0.0126 epe=1.6989
+epoch 44/100 loss=0.3697 seg=0.3961 sim=-0.2192 bend=0.0121 epe=1.8078
+epoch 45/100 loss=0.3569 seg=0.3861 sim=-0.2214 bend=0.0124 epe=1.7977 | val Dice(all) 0.8067 (best)
+epoch 46/100 loss=0.3712 seg=0.4062 sim=-0.2181 bend=0.0126 epe=1.7046
+epoch 47/100 loss=0.3574 seg=0.3884 sim=-0.2232 bend=0.0130 epe=1.7915
+epoch 48/100 loss=0.3416 seg=0.3749 sim=-0.2257 bend=0.0128 epe=1.7959
+epoch 49/100 loss=0.3607 seg=0.4110 sim=-0.2162 bend=0.0135 epe=1.5248
+epoch 50/100 loss=0.3644 seg=0.4093 sim=-0.2119 bend=0.0139 epe=1.5313 | val Dice(all) 0.8117 (best)
+epoch 51/100 loss=0.3382 seg=0.3828 sim=-0.2229 bend=0.0137 epe=1.6454
+epoch 52/100 loss=0.3405 seg=0.3829 sim=-0.2250 bend=0.0135 epe=1.6903
+epoch 53/100 loss=0.3294 seg=0.3795 sim=-0.2246 bend=0.0140 epe=1.6046
+epoch 54/100 loss=0.3400 seg=0.3825 sim=-0.2237 bend=0.0145 epe=1.6675
+epoch 55/100 loss=0.3231 seg=0.3742 sim=-0.2333 bend=0.0134 epe=1.6872 | val Dice(all) 0.8064
+epoch 56/100 loss=0.3079 seg=0.3591 sim=-0.2393 bend=0.0134 epe=1.7471
+epoch 57/100 loss=0.3231 seg=0.3730 sim=-0.2316 bend=0.0137 epe=1.6792
+epoch 58/100 loss=0.2939 seg=0.3472 sim=-0.2448 bend=0.0133 epe=1.7822
+epoch 59/100 loss=0.3289 seg=0.3832 sim=-0.2209 bend=0.0149 epe=1.5168
+epoch 60/100 loss=0.3243 seg=0.3806 sim=-0.2228 bend=0.0138 epe=1.5263 | val Dice(all) 0.8237 (best)
+epoch 61/100 loss=0.3083 seg=0.3648 sim=-0.2312 bend=0.0144 epe=1.6033
+epoch 62/100 loss=0.2948 seg=0.3544 sim=-0.2324 bend=0.0138 epe=1.5894
+epoch 63/100 loss=0.2836 seg=0.3458 sim=-0.2458 bend=0.0137 epe=1.6998
+epoch 64/100 loss=0.3070 seg=0.3631 sim=-0.2308 bend=0.0143 epe=1.6036
+epoch 65/100 loss=0.3029 seg=0.3677 sim=-0.2293 bend=0.0145 epe=1.5003 | val Dice(all) 0.8264 (best)
+epoch 66/100 loss=0.3079 seg=0.3745 sim=-0.2299 bend=0.0150 epe=1.4841
+epoch 67/100 loss=0.2748 seg=0.3337 sim=-0.2476 bend=0.0136 epe=1.7511
+epoch 68/100 loss=0.3066 seg=0.3736 sim=-0.2303 bend=0.0148 epe=1.4848
+epoch 69/100 loss=0.2679 seg=0.3359 sim=-0.2498 bend=0.0141 epe=1.6764
+epoch 70/100 loss=0.3041 seg=0.3701 sim=-0.2306 bend=0.0147 epe=1.4984 | val Dice(all) 0.8300 (best)
+epoch 71/100 loss=0.2656 seg=0.3340 sim=-0.2486 bend=0.0145 epe=1.6569
+epoch 72/100 loss=0.2716 seg=0.3461 sim=-0.2385 bend=0.0144 epe=1.4948
+epoch 73/100 loss=0.2807 seg=0.3537 sim=-0.2334 bend=0.0148 epe=1.4567
+epoch 74/100 loss=0.2883 seg=0.3575 sim=-0.2331 bend=0.0151 epe=1.4877
+epoch 75/100 loss=0.2572 seg=0.3354 sim=-0.2542 bend=0.0142 epe=1.6179 | val Dice(all) 0.8310 (best)
+epoch 76/100 loss=0.2654 seg=0.3311 sim=-0.2443 bend=0.0143 epe=1.6423
+epoch 77/100 loss=0.2766 seg=0.3452 sim=-0.2434 bend=0.0144 epe=1.6045
+epoch 78/100 loss=0.2771 seg=0.3614 sim=-0.2381 bend=0.0152 epe=1.3860
+epoch 79/100 loss=0.2581 seg=0.3338 sim=-0.2438 bend=0.0148 epe=1.5334
+epoch 80/100 loss=0.2633 seg=0.3374 sim=-0.2444 bend=0.0151 epe=1.5512 | val Dice(all) 0.8306
+epoch 81/100 loss=0.2917 seg=0.3661 sim=-0.2294 bend=0.0159 epe=1.3913
+epoch 82/100 loss=0.2760 seg=0.3505 sim=-0.2374 bend=0.0152 epe=1.4755
+epoch 83/100 loss=0.2507 seg=0.3335 sim=-0.2478 bend=0.0150 epe=1.5001
+epoch 84/100 loss=0.2676 seg=0.3425 sim=-0.2438 bend=0.0147 epe=1.5417
+epoch 85/100 loss=0.2339 seg=0.3155 sim=-0.2504 bend=0.0146 epe=1.5420 | val Dice(all) 0.8329 (best)
+epoch 86/100 loss=0.2712 seg=0.3546 sim=-0.2350 bend=0.0153 epe=1.3632
+epoch 87/100 loss=0.2555 seg=0.3354 sim=-0.2440 bend=0.0150 epe=1.4915
+epoch 88/100 loss=0.2572 seg=0.3368 sim=-0.2442 bend=0.0156 epe=1.4893
+epoch 89/100 loss=0.2687 seg=0.3499 sim=-0.2319 bend=0.0152 epe=1.3552
+epoch 90/100 loss=0.2574 seg=0.3385 sim=-0.2445 bend=0.0155 epe=1.4789 | val Dice(all) 0.8304
+epoch 91/100 loss=0.2436 seg=0.3229 sim=-0.2563 bend=0.0149 epe=1.6211
+epoch 92/100 loss=0.2620 seg=0.3413 sim=-0.2301 bend=0.0160 epe=1.3480
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg.py", line 147, in <module>
+    msg += " (best)"
+
+  File "/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg.py", line 139, in main
+    msg = f"epoch {epoch + 1}/{args.epochs} " + " ".join(f"{k}={v:.4f}" for k, v in means.items())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/torch/serialization.py", line 1002, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/torch/serialization.py", line 864, in _open_zipfile_writer
+    return container(name_or_buffer)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/torch/serialization.py", line 828, in __init__
+    torch._C.PyTorchFileWriter(
+RuntimeError: Parent directory runs_reg/text_lam08/seed1 does not exist.

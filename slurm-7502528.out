@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/build_text_bank.py", line 18, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'

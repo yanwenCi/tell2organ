@@ -1,0 +1,2 @@
+no ./longitudinal/pairs.csv: longitudinal evaluation skipped
+skip runs_reg/text_lam08/seed0 synthetic (done; FORCE=1 to redo)

@@ -1,0 +1,108 @@
+=== train runs_reg/stiff_aff_as/seed1
+[train] 472 cases
+[valid] 60 cases
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg_stiff.py:154: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/100 loss=0.9450 seg=0.5389 sim=-0.0949 bend=0.1445 epe=3.5646 rigid=0.0000 rig_rms_mm=0.6240 rig_rel=0.3027 | rho_scale=0.00
+epoch 2/100 loss=0.7996 seg=0.5130 sim=-0.0988 bend=0.0117 epe=3.7367 rigid=0.0000 rig_rms_mm=0.3808 rig_rel=0.1347 | rho_scale=0.00
+epoch 3/100 loss=0.7835 seg=0.5228 sim=-0.0996 bend=0.0081 epe=3.5215 rigid=0.0000 rig_rms_mm=0.2872 rig_rel=0.1198 | rho_scale=0.00
+epoch 4/100 loss=0.8000 seg=0.5055 sim=-0.1010 bend=0.0040 epe=3.9148 rigid=0.0000 rig_rms_mm=0.1914 rig_rel=0.0989 | rho_scale=0.00
+epoch 5/100 loss=0.7743 seg=0.5408 sim=-0.0981 bend=0.0033 epe=3.2822 rigid=0.0000 rig_rms_mm=0.2654 rig_rel=0.1358 | val free: Dice 0.6451 prostate-rigid-RMS 0.291mm prigid: Dice 0.6457 prostate-rigid-RMS 0.213mm | rho_scale=0.00
+epoch 6/100 loss=0.7712 seg=0.5156 sim=-0.1042 bend=0.0041 epe=3.5573 rigid=0.0000 rig_rms_mm=0.5376 rig_rel=0.3019 | rho_scale=0.00
+epoch 7/100 loss=0.7459 seg=0.4943 sim=-0.1130 bend=0.0051 epe=3.5939 rigid=0.0000 rig_rms_mm=0.8365 rig_rel=0.4023 | rho_scale=0.00
+epoch 8/100 loss=0.7305 seg=0.5089 sim=-0.1186 bend=0.0057 epe=3.3443 rigid=0.0000 rig_rms_mm=1.1989 rig_rel=0.4353 | rho_scale=0.00
+epoch 9/100 loss=0.7155 seg=0.4914 sim=-0.1257 bend=0.0060 epe=3.4383 rigid=0.0000 rig_rms_mm=1.4645 rig_rel=0.4463 | rho_scale=0.00
+epoch 10/100 loss=0.6886 seg=0.4915 sim=-0.1300 bend=0.0063 epe=3.2080 rigid=0.0000 rig_rms_mm=1.5939 rig_rel=0.4290 | val free: Dice 0.7129 prostate-rigid-RMS 0.865mm prigid: Dice 0.7115 prostate-rigid-RMS 0.862mm | rho_scale=0.00
+epoch 11/100 loss=0.6713 seg=0.4652 sim=-0.1407 bend=0.0068 epe=3.3996 rigid=0.0000 rig_rms_mm=1.6431 rig_rel=0.4077 | rho_scale=0.00
+epoch 12/100 loss=0.6581 seg=0.4532 sim=-0.1483 bend=0.0074 epe=3.4577 rigid=0.0000 rig_rms_mm=1.6673 rig_rel=0.4015 | rho_scale=0.00
+epoch 13/100 loss=0.6504 seg=0.4620 sim=-0.1454 bend=0.0083 epe=3.2559 rigid=0.0000 rig_rms_mm=1.7856 rig_rel=0.3840 | rho_scale=0.00
+epoch 14/100 loss=0.6393 seg=0.4482 sim=-0.1506 bend=0.0086 epe=3.3312 rigid=0.0000 rig_rms_mm=1.7868 rig_rel=0.3786 | rho_scale=0.00
+epoch 15/100 loss=0.6156 seg=0.4288 sim=-0.1590 bend=0.0090 epe=3.3670 rigid=0.0000 rig_rms_mm=1.8499 rig_rel=0.3763 | val free: Dice 0.7466 prostate-rigid-RMS 1.044mm prigid: Dice 0.7457 prostate-rigid-RMS 1.029mm | rho_scale=0.00
+epoch 16/100 loss=0.6065 seg=0.4305 sim=-0.1624 bend=0.0094 epe=3.2903 rigid=0.0000 rig_rms_mm=1.9353 rig_rel=0.3796 | rho_scale=0.00
+epoch 17/100 loss=0.5994 seg=0.4489 sim=-0.1575 bend=0.0096 epe=2.9850 rigid=0.0000 rig_rms_mm=2.0404 rig_rel=0.3802 | rho_scale=0.00
+epoch 18/100 loss=0.5902 seg=0.4285 sim=-0.1618 bend=0.0098 epe=3.1375 rigid=0.0000 rig_rms_mm=2.0990 rig_rel=0.3793 | rho_scale=0.00
+epoch 19/100 loss=0.5799 seg=0.4084 sim=-0.1697 bend=0.0104 epe=3.3083 rigid=0.0000 rig_rms_mm=2.1750 rig_rel=0.3755 | rho_scale=0.00
+epoch 20/100 loss=0.5778 seg=0.4164 sim=-0.1677 bend=0.0106 epe=3.1857 rigid=0.0000 rig_rms_mm=2.2367 rig_rel=0.3787 | val free: Dice 0.7657 prostate-rigid-RMS 1.331mm prigid: Dice 0.7657 prostate-rigid-RMS 1.298mm | rho_scale=0.00
+epoch 21/100 loss=0.5703 seg=0.4131 sim=-0.1707 bend=0.0108 epe=3.1705 rigid=0.0000 rig_rms_mm=2.2734 rig_rel=0.3883 | rho_scale=0.00
+epoch 22/100 loss=0.5824 seg=0.4114 sim=-0.1697 bend=0.0113 epe=3.2948 rigid=0.0000 rig_rms_mm=2.3706 rig_rel=0.3894 | rho_scale=0.00
+epoch 23/100 loss=0.5815 seg=0.3986 sim=-0.1744 bend=0.0115 epe=3.4566 rigid=0.0000 rig_rms_mm=2.3638 rig_rel=0.3884 | rho_scale=0.00
+epoch 24/100 loss=0.5711 seg=0.4110 sim=-0.1723 bend=0.0122 epe=3.2024 rigid=0.0000 rig_rms_mm=2.5160 rig_rel=0.3857 | rho_scale=0.00
+epoch 25/100 loss=0.5608 seg=0.3968 sim=-0.1737 bend=0.0123 epe=3.2538 rigid=0.0000 rig_rms_mm=2.5115 rig_rel=0.3895 | val free: Dice 0.7746 prostate-rigid-RMS 1.319mm prigid: Dice 0.7736 prostate-rigid-RMS 1.256mm | rho_scale=0.00
+epoch 26/100 loss=0.5502 seg=0.3921 sim=-0.1801 bend=0.0129 epe=3.2530 rigid=0.0000 rig_rms_mm=2.5847 rig_rel=0.3848 | rho_scale=0.00
+epoch 27/100 loss=0.5419 seg=0.3887 sim=-0.1869 bend=0.0133 epe=3.2680 rigid=0.0000 rig_rms_mm=2.6200 rig_rel=0.3874 | rho_scale=0.00
+epoch 28/100 loss=0.5479 seg=0.3957 sim=-0.1775 bend=0.0139 epe=3.1590 rigid=0.0000 rig_rms_mm=2.7696 rig_rel=0.3980 | rho_scale=0.00
+epoch 29/100 loss=0.5383 seg=0.3878 sim=-0.1794 bend=0.0149 epe=3.1505 rigid=0.0000 rig_rms_mm=2.8356 rig_rel=0.4040 | rho_scale=0.00
+epoch 30/100 loss=0.5215 seg=0.3786 sim=-0.1848 bend=0.0146 epe=3.1308 rigid=0.0000 rig_rms_mm=2.7966 rig_rel=0.3983 | val free: Dice 0.7875 prostate-rigid-RMS 1.464mm prigid: Dice 0.7866 prostate-rigid-RMS 1.499mm | rho_scale=0.00
+epoch 31/100 loss=0.5187 seg=0.3721 sim=-0.1866 bend=0.0142 epe=3.1287 rigid=0.0062 rig_rms_mm=2.6362 rig_rel=0.3761 | rho_scale=0.05
+epoch 32/100 loss=0.5273 seg=0.3753 sim=-0.1873 bend=0.0132 epe=3.1345 rigid=0.0126 rig_rms_mm=2.4724 rig_rel=0.3657 | rho_scale=0.10
+epoch 33/100 loss=0.5333 seg=0.3892 sim=-0.1816 bend=0.0136 epe=2.9636 rigid=0.0158 rig_rms_mm=2.4373 rig_rel=0.3640 | rho_scale=0.15
+epoch 34/100 loss=0.5634 seg=0.4035 sim=-0.1760 bend=0.0128 epe=2.9984 rigid=0.0232 rig_rms_mm=2.3275 rig_rel=0.3600 | rho_scale=0.20
+epoch 35/100 loss=0.5470 seg=0.4038 sim=-0.1781 bend=0.0116 epe=2.8315 rigid=0.0266 rig_rms_mm=2.0917 rig_rel=0.3321 | val free: Dice 0.7820 prostate-rigid-RMS 1.219mm prigid: Dice 0.7725 prostate-rigid-RMS 0.679mm | rho_scale=0.25
+epoch 36/100 loss=0.5880 seg=0.3928 sim=-0.1779 bend=0.0106 epe=3.3004 rigid=0.0325 rig_rms_mm=1.8145 rig_rel=0.3226 | rho_scale=0.30
+epoch 37/100 loss=0.5731 seg=0.4175 sim=-0.1731 bend=0.0103 epe=2.8838 rigid=0.0300 rig_rms_mm=1.7383 rig_rel=0.3016 | rho_scale=0.35
+epoch 38/100 loss=0.6169 seg=0.4389 sim=-0.1633 bend=0.0095 epe=2.9839 rigid=0.0334 rig_rms_mm=1.4948 rig_rel=0.2773 | rho_scale=0.40
+epoch 39/100 loss=0.5867 seg=0.4447 sim=-0.1634 bend=0.0092 epe=2.6759 rigid=0.0286 rig_rms_mm=1.4125 rig_rel=0.2783 | rho_scale=0.45
+epoch 40/100 loss=0.6107 seg=0.4577 sim=-0.1622 bend=0.0089 epe=2.8262 rigid=0.0236 rig_rms_mm=1.1944 rig_rel=0.2739 | val free: Dice 0.7827 prostate-rigid-RMS 1.255mm prigid: Dice 0.7289 prostate-rigid-RMS 0.170mm | rho_scale=0.50
+epoch 41/100 loss=0.6563 seg=0.4639 sim=-0.1566 bend=0.0084 epe=3.1875 rigid=0.0218 rig_rms_mm=0.9920 rig_rel=0.2650 | rho_scale=0.55
+epoch 42/100 loss=0.6374 seg=0.4440 sim=-0.1622 bend=0.0089 epe=3.2745 rigid=0.0194 rig_rms_mm=1.1657 rig_rel=0.2718 | rho_scale=0.60
+epoch 43/100 loss=0.6294 seg=0.4735 sim=-0.1563 bend=0.0090 epe=2.8706 rigid=0.0161 rig_rms_mm=1.1502 rig_rel=0.2695 | rho_scale=0.65
+epoch 44/100 loss=0.6247 seg=0.4589 sim=-0.1627 bend=0.0081 epe=3.0469 rigid=0.0157 rig_rms_mm=0.9607 rig_rel=0.2530 | rho_scale=0.70
+epoch 45/100 loss=0.6495 seg=0.4674 sim=-0.1593 bend=0.0088 epe=3.1719 rigid=0.0153 rig_rms_mm=1.0945 rig_rel=0.2582 | val free: Dice 0.7725 prostate-rigid-RMS 1.326mm prigid: Dice 0.7096 prostate-rigid-RMS 0.075mm | rho_scale=0.75
+epoch 46/100 loss=0.6186 seg=0.4693 sim=-0.1597 bend=0.0089 epe=2.8691 rigid=0.0131 rig_rms_mm=1.1293 rig_rel=0.2587 | rho_scale=0.80
+epoch 47/100 loss=0.6277 seg=0.4585 sim=-0.1617 bend=0.0087 epe=3.0777 rigid=0.0144 rig_rms_mm=1.1286 rig_rel=0.2543 | rho_scale=0.85
+epoch 48/100 loss=0.6288 seg=0.4536 sim=-0.1618 bend=0.0086 epe=3.1482 rigid=0.0136 rig_rms_mm=1.0874 rig_rel=0.2570 | rho_scale=0.90
+epoch 49/100 loss=0.6229 seg=0.4889 sim=-0.1569 bend=0.0086 epe=2.7066 rigid=0.0117 rig_rms_mm=1.1326 rig_rel=0.2492 | rho_scale=0.95
+epoch 50/100 loss=0.6418 seg=0.4924 sim=-0.1514 bend=0.0089 epe=2.7845 rigid=0.0134 rig_rms_mm=1.1864 rig_rel=0.2676 | val free: Dice 0.7834 prostate-rigid-RMS 1.538mm prigid: Dice 0.7284 prostate-rigid-RMS 0.063mm (best) | rho_scale=1.00
+epoch 51/100 loss=0.6355 seg=0.4729 sim=-0.1569 bend=0.0087 epe=2.9822 rigid=0.0126 rig_rms_mm=1.0661 rig_rel=0.2561 | rho_scale=1.00
+epoch 52/100 loss=0.6161 seg=0.4628 sim=-0.1646 bend=0.0090 epe=2.9648 rigid=0.0123 rig_rms_mm=1.1563 rig_rel=0.2672 | rho_scale=1.00
+epoch 53/100 loss=0.6355 seg=0.4732 sim=-0.1584 bend=0.0094 epe=2.9896 rigid=0.0123 rig_rms_mm=1.1669 rig_rel=0.2639 | rho_scale=1.00
+epoch 54/100 loss=0.5986 seg=0.4541 sim=-0.1668 bend=0.0099 epe=2.9036 rigid=0.0111 rig_rms_mm=1.2919 rig_rel=0.2707 | rho_scale=1.00
+epoch 55/100 loss=0.6143 seg=0.4605 sim=-0.1682 bend=0.0091 epe=2.9933 rigid=0.0135 rig_rms_mm=1.2099 rig_rel=0.2617 | val free: Dice 0.7881 prostate-rigid-RMS 1.444mm prigid: Dice 0.7339 prostate-rigid-RMS 0.074mm (best) | rho_scale=1.00
+epoch 56/100 loss=0.6077 seg=0.4415 sim=-0.1733 bend=0.0101 epe=3.1667 rigid=0.0127 rig_rms_mm=1.3126 rig_rel=0.2801 | rho_scale=1.00
+epoch 57/100 loss=0.6185 seg=0.4537 sim=-0.1656 bend=0.0093 epe=3.0874 rigid=0.0123 rig_rms_mm=1.1669 rig_rel=0.2644 | rho_scale=1.00
+epoch 58/100 loss=0.6037 seg=0.4319 sim=-0.1749 bend=0.0098 epe=3.2419 rigid=0.0127 rig_rms_mm=1.2582 rig_rel=0.2798 | rho_scale=1.00
+epoch 59/100 loss=0.5883 seg=0.4669 sim=-0.1649 bend=0.0103 epe=2.6563 rigid=0.0103 rig_rms_mm=1.3770 rig_rel=0.2836 | rho_scale=1.00
+epoch 60/100 loss=0.6043 seg=0.4646 sim=-0.1617 bend=0.0099 epe=2.8090 rigid=0.0106 rig_rms_mm=1.3493 rig_rel=0.2799 | val free: Dice 0.7929 prostate-rigid-RMS 1.535mm prigid: Dice 0.7289 prostate-rigid-RMS 0.042mm | rho_scale=1.00
+epoch 61/100 loss=0.5853 seg=0.4573 sim=-0.1711 bend=0.0097 epe=2.7943 rigid=0.0100 rig_rms_mm=1.2591 rig_rel=0.2752 | rho_scale=1.00
+epoch 62/100 loss=0.5985 seg=0.4501 sim=-0.1686 bend=0.0097 epe=2.9663 rigid=0.0107 rig_rms_mm=1.2524 rig_rel=0.2809 | rho_scale=1.00
+epoch 63/100 loss=0.5906 seg=0.4394 sim=-0.1773 bend=0.0099 epe=3.0771 rigid=0.0110 rig_rms_mm=1.2385 rig_rel=0.2772 | rho_scale=1.00
+epoch 64/100 loss=0.6032 seg=0.4555 sim=-0.1690 bend=0.0100 epe=2.9458 rigid=0.0121 rig_rms_mm=1.2869 rig_rel=0.2778 | rho_scale=1.00
+epoch 65/100 loss=0.5725 seg=0.4559 sim=-0.1717 bend=0.0105 epe=2.6903 rigid=0.0088 rig_rms_mm=1.4138 rig_rel=0.2900 | val free: Dice 0.7920 prostate-rigid-RMS 1.533mm prigid: Dice 0.7331 prostate-rigid-RMS 0.038mm (best) | rho_scale=1.00
+epoch 66/100 loss=0.5833 seg=0.4591 sim=-0.1699 bend=0.0109 epe=2.7116 rigid=0.0120 rig_rms_mm=1.4581 rig_rel=0.3003 | rho_scale=1.00
+epoch 67/100 loss=0.5852 seg=0.4272 sim=-0.1811 bend=0.0101 epe=3.1839 rigid=0.0106 rig_rms_mm=1.2910 rig_rel=0.2897 | rho_scale=1.00
+epoch 68/100 loss=0.5922 seg=0.4614 sim=-0.1683 bend=0.0106 epe=2.7743 rigid=0.0111 rig_rms_mm=1.4071 rig_rel=0.2978 | rho_scale=1.00
+epoch 69/100 loss=0.5774 seg=0.4314 sim=-0.1815 bend=0.0106 epe=3.0607 rigid=0.0109 rig_rms_mm=1.3833 rig_rel=0.2870 | rho_scale=1.00
+epoch 70/100 loss=0.5942 seg=0.4652 sim=-0.1684 bend=0.0102 epe=2.7522 rigid=0.0120 rig_rms_mm=1.3568 rig_rel=0.2846 | val free: Dice 0.7975 prostate-rigid-RMS 1.546mm prigid: Dice 0.7328 prostate-rigid-RMS 0.032mm (best) | rho_scale=1.00
+epoch 71/100 loss=0.6010 seg=0.4398 sim=-0.1769 bend=0.0107 epe=3.1577 rigid=0.0116 rig_rms_mm=1.4070 rig_rel=0.2836 | rho_scale=1.00
+epoch 72/100 loss=0.5916 seg=0.4530 sim=-0.1708 bend=0.0102 epe=2.8784 rigid=0.0113 rig_rms_mm=1.3051 rig_rel=0.2769 | rho_scale=1.00
+epoch 73/100 loss=0.5667 seg=0.4487 sim=-0.1721 bend=0.0104 epe=2.6926 rigid=0.0104 rig_rms_mm=1.4050 rig_rel=0.2836 | rho_scale=1.00
+epoch 74/100 loss=0.5767 seg=0.4583 sim=-0.1729 bend=0.0104 epe=2.6984 rigid=0.0111 rig_rms_mm=1.3790 rig_rel=0.2835 | rho_scale=1.00
+epoch 75/100 loss=0.5617 seg=0.4226 sim=-0.1862 bend=0.0107 epe=3.0484 rigid=0.0098 rig_rms_mm=1.3786 rig_rel=0.2871 | val free: Dice 0.8004 prostate-rigid-RMS 1.572mm prigid: Dice 0.7313 prostate-rigid-RMS 0.028mm (best) | rho_scale=1.00
+epoch 76/100 loss=0.5689 seg=0.4363 sim=-0.1802 bend=0.0108 epe=2.9223 rigid=0.0097 rig_rms_mm=1.4674 rig_rel=0.2876 | rho_scale=1.00
+epoch 77/100 loss=0.5674 seg=0.4364 sim=-0.1793 bend=0.0109 epe=2.8801 rigid=0.0114 rig_rms_mm=1.4805 rig_rel=0.2952 | rho_scale=1.00
+epoch 78/100 loss=0.5645 seg=0.4594 sim=-0.1745 bend=0.0103 epe=2.5987 rigid=0.0094 rig_rms_mm=1.3907 rig_rel=0.2812 | rho_scale=1.00
+epoch 79/100 loss=0.5480 seg=0.4341 sim=-0.1819 bend=0.0110 epe=2.7574 rigid=0.0091 rig_rms_mm=1.4451 rig_rel=0.2981 | rho_scale=1.00
+epoch 80/100 loss=0.5625 seg=0.4370 sim=-0.1794 bend=0.0107 epe=2.8450 rigid=0.0097 rig_rms_mm=1.4376 rig_rel=0.2909 | val free: Dice 0.8009 prostate-rigid-RMS 1.421mm prigid: Dice 0.7391 prostate-rigid-RMS 0.033mm (best) | rho_scale=1.00
+epoch 81/100 loss=0.5725 seg=0.4651 sim=-0.1702 bend=0.0115 epe=2.5647 rigid=0.0096 rig_rms_mm=1.4956 rig_rel=0.2871 | rho_scale=1.00
+epoch 82/100 loss=0.5622 seg=0.4480 sim=-0.1775 bend=0.0112 epe=2.7134 rigid=0.0092 rig_rms_mm=1.5404 rig_rel=0.2917 | rho_scale=1.00
+epoch 83/100 loss=0.5398 seg=0.4342 sim=-0.1863 bend=0.0112 epe=2.7228 rigid=0.0084 rig_rms_mm=1.4861 rig_rel=0.2915 | rho_scale=1.00
+epoch 84/100 loss=0.5497 seg=0.4381 sim=-0.1837 bend=0.0116 epe=2.7418 rigid=0.0096 rig_rms_mm=1.5766 rig_rel=0.3007 | rho_scale=1.00
+epoch 85/100 loss=0.5419 seg=0.4242 sim=-0.1868 bend=0.0115 epe=2.8391 rigid=0.0091 rig_rms_mm=1.5528 rig_rel=0.3004 | val free: Dice 0.8042 prostate-rigid-RMS 1.404mm prigid: Dice 0.7406 prostate-rigid-RMS 0.032mm (best) | rho_scale=1.00
+epoch 86/100 loss=0.5531 seg=0.4521 sim=-0.1745 bend=0.0120 epe=2.5354 rigid=0.0099 rig_rms_mm=1.6642 rig_rel=0.2986 | rho_scale=1.00
+epoch 87/100 loss=0.5577 seg=0.4429 sim=-0.1824 bend=0.0110 epe=2.7417 rigid=0.0121 rig_rms_mm=1.4117 rig_rel=0.2928 | rho_scale=1.00
+epoch 88/100 loss=0.5466 seg=0.4389 sim=-0.1812 bend=0.0118 epe=2.6727 rigid=0.0098 rig_rms_mm=1.5660 rig_rel=0.3008 | rho_scale=1.00
+epoch 89/100 loss=0.5464 seg=0.4588 sim=-0.1762 bend=0.0111 epe=2.4305 rigid=0.0096 rig_rms_mm=1.4815 rig_rel=0.2973 | rho_scale=1.00
+epoch 90/100 loss=0.5457 seg=0.4421 sim=-0.1825 bend=0.0112 epe=2.6499 rigid=0.0099 rig_rms_mm=1.4778 rig_rel=0.2905 | val free: Dice 0.8031 prostate-rigid-RMS 1.560mm prigid: Dice 0.7358 prostate-rigid-RMS 0.026mm | rho_scale=1.00
+epoch 91/100 loss=0.5415 seg=0.4242 sim=-0.1914 bend=0.0114 epe=2.8766 rigid=0.0096 rig_rms_mm=1.5239 rig_rel=0.2874 | rho_scale=1.00
+epoch 92/100 loss=0.5241 seg=0.4460 sim=-0.1763 bend=0.0122 epe=2.3251 rigid=0.0097 rig_rms_mm=1.7004 rig_rel=0.2971 | rho_scale=1.00
+epoch 93/100 loss=0.5075 seg=0.4306 sim=-0.1912 bend=0.0116 epe=2.4726 rigid=0.0093 rig_rms_mm=1.5844 rig_rel=0.2962 | rho_scale=1.00
+epoch 94/100 loss=0.5313 seg=0.4277 sim=-0.1873 bend=0.0116 epe=2.6989 rigid=0.0095 rig_rms_mm=1.6150 rig_rel=0.2934 | rho_scale=1.00
+epoch 95/100 loss=0.5355 seg=0.4531 sim=-0.1791 bend=0.0118 epe=2.3986 rigid=0.0098 rig_rms_mm=1.5313 rig_rel=0.2908 | val free: Dice 0.7987 prostate-rigid-RMS 1.423mm prigid: Dice 0.7384 prostate-rigid-RMS 0.032mm | rho_scale=1.00
+epoch 96/100 loss=0.5209 seg=0.4295 sim=-0.1872 bend=0.0120 epe=2.5605 rigid=0.0105 rig_rms_mm=1.6679 rig_rel=0.2973 | rho_scale=1.00
+epoch 97/100 loss=0.5409 seg=0.4438 sim=-0.1791 bend=0.0118 epe=2.5299 rigid=0.0114 rig_rms_mm=1.6734 rig_rel=0.2945 | rho_scale=1.00
+epoch 98/100 loss=0.5253 seg=0.4434 sim=-0.1850 bend=0.0112 epe=2.4550 rigid=0.0103 rig_rms_mm=1.5164 rig_rel=0.2936 | rho_scale=1.00
+epoch 99/100 loss=0.5258 seg=0.4295 sim=-0.1829 bend=0.0119 epe=2.5807 rigid=0.0092 rig_rms_mm=1.6143 rig_rel=0.3021 | rho_scale=1.00
+epoch 100/100 loss=0.5249 seg=0.4402 sim=-0.1806 bend=0.0121 epe=2.4296 rigid=0.0103 rig_rms_mm=1.7342 rig_rel=0.2981 | val free: Dice 0.8066 prostate-rigid-RMS 1.568mm prigid: Dice 0.7391 prostate-rigid-RMS 0.034mm (best) | rho_scale=1.00
+Done. best val Dice (mean over ['free', 'prigid']) = 0.7729

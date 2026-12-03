@@ -1,0 +1,1 @@
+missing banks/reg_instruct.npz: run 'bash run_instruct_reg.sh bank' on the login node

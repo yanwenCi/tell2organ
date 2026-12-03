@@ -1,0 +1,401 @@
+device=cuda
+[train] 472 cases
+[valid] 60 cases
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/100 loss 1.0256
+epoch 2/100 loss 0.4942
+epoch 3/100 loss 0.3728
+epoch 4/100 loss 0.3171
+epoch 5/100 loss 0.2930 | val Dice 0.7826  (best)
+epoch 6/100 loss 0.2757
+epoch 7/100 loss 0.2655
+epoch 8/100 loss 0.2568
+epoch 9/100 loss 0.2467
+epoch 10/100 loss 0.2422 | val Dice 0.8008  (best)
+epoch 11/100 loss 0.2373
+epoch 12/100 loss 0.2328
+epoch 13/100 loss 0.2305
+epoch 14/100 loss 0.2326
+epoch 15/100 loss 0.2270 | val Dice 0.8211  (best)
+epoch 16/100 loss 0.2243
+epoch 17/100 loss 0.2209
+epoch 18/100 loss 0.2191
+epoch 19/100 loss 0.2178
+epoch 20/100 loss 0.2134 | val Dice 0.8248  (best)
+epoch 21/100 loss 0.2154
+epoch 22/100 loss 0.2132
+epoch 23/100 loss 0.2095
+epoch 24/100 loss 0.2109
+epoch 25/100 loss 0.2085 | val Dice 0.8277  (best)
+epoch 26/100 loss 0.2060
+epoch 27/100 loss 0.2058
+epoch 28/100 loss 0.2055
+epoch 29/100 loss 0.1989
+epoch 30/100 loss 0.2026 | val Dice 0.8265
+epoch 31/100 loss 0.2025
+epoch 32/100 loss 0.1996
+epoch 33/100 loss 0.1987
+epoch 34/100 loss 0.1952
+epoch 35/100 loss 0.1983 | val Dice 0.8313  (best)
+epoch 36/100 loss 0.1946
+epoch 37/100 loss 0.1931
+epoch 38/100 loss 0.1932
+epoch 39/100 loss 0.1891
+epoch 40/100 loss 0.1933 | val Dice 0.8310
+epoch 41/100 loss 0.1894
+epoch 42/100 loss 0.1900
+epoch 43/100 loss 0.1893
+epoch 44/100 loss 0.1860
+epoch 45/100 loss 0.1861 | val Dice 0.8310
+epoch 46/100 loss 0.1859
+epoch 47/100 loss 0.1882
+epoch 48/100 loss 0.1851
+epoch 49/100 loss 0.1843
+epoch 50/100 loss 0.1826 | val Dice 0.8332  (best)
+epoch 51/100 loss 0.1849
+epoch 52/100 loss 0.1829
+epoch 53/100 loss 0.1837
+epoch 54/100 loss 0.1823
+epoch 55/100 loss 0.1776 | val Dice 0.8352  (best)
+epoch 56/100 loss 0.1816
+epoch 57/100 loss 0.1764
+epoch 58/100 loss 0.1781
+epoch 59/100 loss 0.1782
+epoch 60/100 loss 0.1780 | val Dice 0.8312
+epoch 61/100 loss 0.1748
+epoch 62/100 loss 0.1740
+epoch 63/100 loss 0.1781
+epoch 64/100 loss 0.1798
+epoch 65/100 loss 0.1726 | val Dice 0.8324
+epoch 66/100 loss 0.1718
+epoch 67/100 loss 0.1719
+epoch 68/100 loss 0.1757
+epoch 69/100 loss 0.1693
+epoch 70/100 loss 0.1725 | val Dice 0.8342
+epoch 71/100 loss 0.1724
+epoch 72/100 loss 0.1717
+epoch 73/100 loss 0.1698
+epoch 74/100 loss 0.1662
+epoch 75/100 loss 0.1709 | val Dice 0.8313
+epoch 76/100 loss 0.1687
+epoch 77/100 loss 0.1678
+epoch 78/100 loss 0.1673
+epoch 79/100 loss 0.1646
+epoch 80/100 loss 0.1665 | val Dice 0.8354  (best)
+epoch 81/100 loss 0.1689
+epoch 82/100 loss 0.1667
+epoch 83/100 loss 0.1608
+epoch 84/100 loss 0.1619
+epoch 85/100 loss 0.1666 | val Dice 0.8346
+epoch 86/100 loss 0.1617
+epoch 87/100 loss 0.1626
+epoch 88/100 loss 0.1640
+epoch 89/100 loss 0.1703
+epoch 90/100 loss 0.1696 | val Dice 0.8264
+epoch 91/100 loss 0.1679
+epoch 92/100 loss 0.1625
+epoch 93/100 loss 0.1592
+epoch 94/100 loss 0.1581
+epoch 95/100 loss 0.1554 | val Dice 0.8353
+epoch 96/100 loss 0.1607
+epoch 97/100 loss 0.1637
+epoch 98/100 loss 0.1601
+epoch 99/100 loss 0.1600
+epoch 100/100 loss 0.1628 | val Dice 0.8343
+Done. best val mean foreground Dice = 0.8354
+device=cuda
+[train] 472 cases
+[valid] 60 cases
+Loaded 59/63 tensors from runs/mc/seed2/best.pt
+  not loaded (new/shape mismatch): ['model.2.0.conv.bias', 'model.2.0.conv.weight', 'model.2.1.conv.unit0.conv.bias', 'model.2.1.conv.unit0.conv.weight']
+Param groups: loaded=4,804,641 @ 1e-05, new=8,656 @ 0.0001
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/50 loss 1.0854
+epoch 2/50 loss 0.9776
+epoch 3/50 loss 0.9339
+epoch 4/50 loss 0.7699
+epoch 5/50 loss 0.4584 | val Dice 0.7493  (best)
+epoch 6/50 loss 0.2985
+epoch 7/50 loss 0.2432
+epoch 8/50 loss 0.2004
+epoch 9/50 loss 0.1658
+epoch 10/50 loss 0.1542 | val Dice 0.8328  (best)
+epoch 11/50 loss 0.1471
+epoch 12/50 loss 0.1464
+epoch 13/50 loss 0.1423
+epoch 14/50 loss 0.1402
+epoch 15/50 loss 0.1375 | val Dice 0.8355  (best)
+epoch 16/50 loss 0.1363
+epoch 17/50 loss 0.1350
+epoch 18/50 loss 0.1350
+epoch 19/50 loss 0.1334
+epoch 20/50 loss 0.1322 | val Dice 0.8362  (best)
+epoch 21/50 loss 0.1312
+epoch 22/50 loss 0.1313
+epoch 23/50 loss 0.1302
+epoch 24/50 loss 0.1305
+epoch 25/50 loss 0.1273 | val Dice 0.8370  (best)
+epoch 26/50 loss 0.1275
+epoch 27/50 loss 0.1269
+epoch 28/50 loss 0.1265
+epoch 29/50 loss 0.1234
+epoch 30/50 loss 0.1238 | val Dice 0.8370  (best)
+epoch 31/50 loss 0.1261
+epoch 32/50 loss 0.1257
+epoch 33/50 loss 0.1254
+epoch 34/50 loss 0.1230
+epoch 35/50 loss 0.1267 | val Dice 0.8375  (best)
+epoch 36/50 loss 0.1228
+epoch 37/50 loss 0.1223
+epoch 38/50 loss 0.1240
+epoch 39/50 loss 0.1188
+epoch 40/50 loss 0.1237 | val Dice 0.8373
+epoch 41/50 loss 0.1215
+epoch 42/50 loss 0.1216
+epoch 43/50 loss 0.1207
+epoch 44/50 loss 0.1206
+epoch 45/50 loss 0.1214 | val Dice 0.8376  (best)
+epoch 46/50 loss 0.1219
+epoch 47/50 loss 0.1199
+epoch 48/50 loss 0.1192
+epoch 49/50 loss 0.1214
+epoch 50/50 loss 0.1204 | val Dice 0.8379  (best)
+Done. best val mean foreground Dice = 0.8379
+device=cuda
+[train] 472 cases
+[valid] 60 cases
+Loaded 59/63 tensors from runs/mc/seed2/best.pt
+  not loaded (new/shape mismatch): ['model.2.0.conv.bias', 'model.2.0.conv.weight', 'model.2.1.conv.unit0.conv.bias', 'model.2.1.conv.unit0.conv.weight']
+Param groups: loaded=4,804,641 @ 1e-05, new=125,905 @ 0.0001
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/50 loss 1.0497
+epoch 2/50 loss 0.8398
+epoch 3/50 loss 0.8027
+epoch 4/50 loss 0.6771
+epoch 5/50 loss 0.6059 | val Dice 0.5407  (best)
+epoch 6/50 loss 0.4881
+epoch 7/50 loss 0.3446
+epoch 8/50 loss 0.2589
+epoch 9/50 loss 0.2518
+epoch 10/50 loss 0.2238 | val Dice 0.7790  (best)
+epoch 11/50 loss 0.2144
+epoch 12/50 loss 0.2086
+epoch 13/50 loss 0.1962
+epoch 14/50 loss 0.1957
+epoch 15/50 loss 0.1915 | val Dice 0.8012  (best)
+epoch 16/50 loss 0.1794
+epoch 17/50 loss 0.1735
+epoch 18/50 loss 0.1739
+epoch 19/50 loss 0.1501
+epoch 20/50 loss 0.1539 | val Dice 0.8270  (best)
+epoch 21/50 loss 0.1446
+epoch 22/50 loss 0.1486
+epoch 23/50 loss 0.1405
+epoch 24/50 loss 0.1388
+epoch 25/50 loss 0.1341 | val Dice 0.8293  (best)
+epoch 26/50 loss 0.1362
+epoch 27/50 loss 0.1430
+epoch 28/50 loss 0.1351
+epoch 29/50 loss 0.1323
+epoch 30/50 loss 0.1275 | val Dice 0.8318  (best)
+epoch 31/50 loss 0.1364
+epoch 32/50 loss 0.1336
+epoch 33/50 loss 0.1308
+epoch 34/50 loss 0.1269
+epoch 35/50 loss 0.1253 | val Dice 0.8344  (best)
+epoch 36/50 loss 0.1323
+epoch 37/50 loss 0.1342
+epoch 38/50 loss 0.1274
+epoch 39/50 loss 0.1297
+epoch 40/50 loss 0.1266 | val Dice 0.8262
+epoch 41/50 loss 0.1329
+epoch 42/50 loss 0.1273
+epoch 43/50 loss 0.1252
+epoch 44/50 loss 0.1332
+epoch 45/50 loss 0.1277 | val Dice 0.8364  (best)
+epoch 46/50 loss 0.1314
+epoch 47/50 loss 0.1242
+epoch 48/50 loss 0.1301
+epoch 49/50 loss 0.1291
+epoch 50/50 loss 0.1270 | val Dice 0.8340
+Done. best val mean foreground Dice = 0.8364
+device=cuda
+[train] 472 cases
+[valid] 60 cases
+Loaded 59/63 tensors from runs/mc/seed2/best.pt
+  not loaded (new/shape mismatch): ['model.2.0.conv.bias', 'model.2.0.conv.weight', 'model.2.1.conv.unit0.conv.bias', 'model.2.1.conv.unit0.conv.weight']
+Param groups: loaded=4,804,641 @ 1e-05, new=125,905 @ 0.0001
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/50 loss 0.6927
+epoch 2/50 loss 0.1795
+epoch 3/50 loss 0.1482
+epoch 4/50 loss 0.1365
+epoch 5/50 loss 0.1342 | val Dice 0.8327  (best)
+epoch 6/50 loss 0.1336
+epoch 7/50 loss 0.1321
+epoch 8/50 loss 0.1316
+epoch 9/50 loss 0.1294
+epoch 10/50 loss 0.1276 | val Dice 0.8363  (best)
+epoch 11/50 loss 0.1247
+epoch 12/50 loss 0.1280
+epoch 13/50 loss 0.1258
+epoch 14/50 loss 0.1256
+epoch 15/50 loss 0.1244 | val Dice 0.8375  (best)
+epoch 16/50 loss 0.1243
+epoch 17/50 loss 0.1240
+epoch 18/50 loss 0.1248
+epoch 19/50 loss 0.1242
+epoch 20/50 loss 0.1235 | val Dice 0.8375
+epoch 21/50 loss 0.1230
+epoch 22/50 loss 0.1237
+epoch 23/50 loss 0.1230
+epoch 24/50 loss 0.1239
+epoch 25/50 loss 0.1208 | val Dice 0.8373
+epoch 26/50 loss 0.1214
+epoch 27/50 loss 0.1211
+epoch 28/50 loss 0.1209
+epoch 29/50 loss 0.1180
+epoch 30/50 loss 0.1186 | val Dice 0.8377  (best)
+epoch 31/50 loss 0.1213
+epoch 32/50 loss 0.1211
+epoch 33/50 loss 0.1210
+epoch 34/50 loss 0.1187
+epoch 35/50 loss 0.1226 | val Dice 0.8378  (best)
+epoch 36/50 loss 0.1188
+epoch 37/50 loss 0.1185
+epoch 38/50 loss 0.1203
+epoch 39/50 loss 0.1150
+epoch 40/50 loss 0.1203 | val Dice 0.8380  (best)
+epoch 41/50 loss 0.1181
+epoch 42/50 loss 0.1184
+epoch 43/50 loss 0.1176
+epoch 44/50 loss 0.1174
+epoch 45/50 loss 0.1184 | val Dice 0.8380  (best)
+epoch 46/50 loss 0.1189
+epoch 47/50 loss 0.1172
+epoch 48/50 loss 0.1163
+epoch 49/50 loss 0.1187
+epoch 50/50 loss 0.1176 | val Dice 0.8371
+Done. best val mean foreground Dice = 0.8380
+device=cuda
+[train] 472 cases
+[valid] 60 cases
+Loaded 59/63 tensors from runs/mc/seed2/best.pt
+  not loaded (new/shape mismatch): ['model.2.0.conv.bias', 'model.2.0.conv.weight', 'model.2.1.conv.unit0.conv.bias', 'model.2.1.conv.unit0.conv.weight']
+Param groups: loaded=4,804,641 @ 1e-05, new=154,801 @ 0.0001
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/50 loss 0.6289
+epoch 2/50 loss 0.1599
+epoch 3/50 loss 0.1457
+epoch 4/50 loss 0.1366
+epoch 5/50 loss 0.1346 | val Dice 0.8319  (best)
+epoch 6/50 loss 0.1337
+epoch 7/50 loss 0.1325
+epoch 8/50 loss 0.1321
+epoch 9/50 loss 0.1297
+epoch 10/50 loss 0.1278 | val Dice 0.8362  (best)
+epoch 11/50 loss 0.1251
+epoch 12/50 loss 0.1284
+epoch 13/50 loss 0.1262
+epoch 14/50 loss 0.1262
+epoch 15/50 loss 0.1249 | val Dice 0.8369  (best)
+epoch 16/50 loss 0.1249
+epoch 17/50 loss 0.1248
+epoch 18/50 loss 0.1255
+epoch 19/50 loss 0.1247
+epoch 20/50 loss 0.1242 | val Dice 0.8377  (best)
+epoch 21/50 loss 0.1237
+epoch 22/50 loss 0.1244
+epoch 23/50 loss 0.1236
+epoch 24/50 loss 0.1246
+epoch 25/50 loss 0.1215 | val Dice 0.8363
+epoch 26/50 loss 0.1220
+epoch 27/50 loss 0.1217
+epoch 28/50 loss 0.1214
+epoch 29/50 loss 0.1186
+epoch 30/50 loss 0.1193 | val Dice 0.8377
+epoch 31/50 loss 0.1219
+epoch 32/50 loss 0.1221
+epoch 33/50 loss 0.1217
+epoch 34/50 loss 0.1193
+epoch 35/50 loss 0.1233 | val Dice 0.8372
+epoch 36/50 loss 0.1193
+epoch 37/50 loss 0.1191
+epoch 38/50 loss 0.1209
+epoch 39/50 loss 0.1156
+epoch 40/50 loss 0.1210 | val Dice 0.8379  (best)
+epoch 41/50 loss 0.1187
+epoch 42/50 loss 0.1190
+epoch 43/50 loss 0.1182
+epoch 44/50 loss 0.1179
+epoch 45/50 loss 0.1189 | val Dice 0.8375
+epoch 46/50 loss 0.1196
+epoch 47/50 loss 0.1177
+epoch 48/50 loss 0.1169
+epoch 49/50 loss 0.1192
+epoch 50/50 loss 0.1182 | val Dice 0.8371
+Done. best val mean foreground Dice = 0.8379
+device=cuda
+[train] 472 cases
+[valid] 60 cases
+Loaded 59/63 tensors from runs/mc/seed2/best.pt
+  not loaded (new/shape mismatch): ['model.2.0.conv.bias', 'model.2.0.conv.weight', 'model.2.1.conv.unit0.conv.bias', 'model.2.1.conv.unit0.conv.weight']
+Param groups: loaded=4,804,641 @ 1e-05, new=154,801 @ 0.0001
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/50 loss 1.0176
+epoch 2/50 loss 0.4483
+epoch 3/50 loss 0.2145
+epoch 4/50 loss 0.1824
+epoch 5/50 loss 0.1798 | val Dice 0.8070  (best)
+epoch 6/50 loss 0.1682
+epoch 7/50 loss 0.1583
+epoch 8/50 loss 0.1592
+epoch 9/50 loss 0.1551
+epoch 10/50 loss 0.1502 | val Dice 0.8185  (best)
+epoch 11/50 loss 0.1461
+epoch 12/50 loss 0.1540
+epoch 13/50 loss 0.1480
+epoch 14/50 loss 0.1461
+epoch 15/50 loss 0.1515 | val Dice 0.8274  (best)
+epoch 16/50 loss 0.1417
+epoch 17/50 loss 0.1447
+epoch 18/50 loss 0.1427
+epoch 19/50 loss 0.1433
+epoch 20/50 loss 0.1453 | val Dice 0.8300  (best)
+epoch 21/50 loss 0.1414
+epoch 22/50 loss 0.1469
+epoch 23/50 loss 0.1408
+epoch 24/50 loss 0.1383
+epoch 25/50 loss 0.1368 | val Dice 0.8299
+epoch 26/50 loss 0.1378
+epoch 27/50 loss 0.1411
+epoch 28/50 loss 0.1367
+epoch 29/50 loss 0.1354
+epoch 30/50 loss 0.1283 | val Dice 0.8292
+epoch 31/50 loss 0.1391
+epoch 32/50 loss 0.1340
+epoch 33/50 loss 0.1333
+epoch 34/50 loss 0.1314
+epoch 35/50 loss 0.1301 | val Dice 0.8334  (best)
+epoch 36/50 loss 0.1351
+epoch 37/50 loss 0.1382
+epoch 38/50 loss 0.1309
+epoch 39/50 loss 0.1318
+epoch 40/50 loss 0.1303 | val Dice 0.8226
+epoch 41/50 loss 0.1357
+epoch 42/50 loss 0.1311
+epoch 43/50 loss 0.1289
+epoch 44/50 loss 0.1385
+epoch 45/50 loss 0.1340 | val Dice 0.8329
+epoch 46/50 loss 0.1346
+epoch 47/50 loss 0.1278
+epoch 48/50 loss 0.1308
+epoch 49/50 loss 0.1330
+epoch 50/50 loss 0.1296 | val Dice 0.8338  (best)
+Done. best val mean foreground Dice = 0.8338

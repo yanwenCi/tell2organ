@@ -1,0 +1,8 @@
+=== runs_reg/text_lam08/seed0 (AS_baseline_prealign, best.pt)
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+[1/240] AS002_v01_to_AS002_v02
+[2/240] AS002_v01_to_AS002_v03
+[3/240] AS002_v01_to_AS002_v04
+[4/240] AS002_v01_to_AS002_v05
+[2026-10-18T19:27:51.197] error: *** JOB 7530065 ON nid010063 CANCELLED AT 2026-10-18T19:27:51 DUE to SIGNAL Terminated ***

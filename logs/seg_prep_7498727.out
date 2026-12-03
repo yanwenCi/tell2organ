@@ -1,0 +1,1013 @@
+wrote 18 toy cases to toy_smoke/raw
+Found 18 cases in toy_smoke/raw
+Median native spacing (mm): [1.916 1.977 5.185]
+90th pct field of view (mm): [180.  173.  130.4]
+Chosen target spacing (mm): [2.812 2.703 8.148]
+[1/18] 000000
+[2/18] 000003
+[3/18] 000006
+[4/18] 000009
+[5/18] 000012
+[6/18] 000015
+[7/18] 001001
+[8/18] 001004
+[9/18] 001007
+[10/18] 001010
+[11/18] 001013
+[12/18] 001016
+[13/18] 002002
+[14/18] 002005
+[15/18] 002008
+[16/18] 002011
+[17/18] 002014
+[18/18] 002017
+Done. 0 cases lost some label voxels to cropping (increase --shape or spacing if this is large).
+
+site           train   valid    test
+000                4       1       1
+001                4       1       1
+002                4       1       1
+total             12       3       3
+
+Saved toy_smoke/split.json
+352 prompts (160 held out), dim=64, kinds={'single': 352}
+examples: ['segment the bladder', 'segment the urinary bladder', 'segment the bladder wall and lumen'] ... ['segment the vesica urinaria', 'delineate the vesica urinaria', 'contour the vesica urinaria']
+saved toy_smoke/banks/seg.npz
+1388 prompts (475 held out), dim=8, kinds={'single': 352, 'subset2': 308, 'subset3': 616, 'group': 68, 'all': 44}
+examples: ['align the bladder', 'align the urinary bladder', 'align the bladder wall and lumen'] ... ['align the vesica urinaria', 'register the vesica urinaria', 'match on the vesica urinaria']
+saved toy_smoke/banks/reg.npz
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+device=cuda
+[train] 12 cases
+[valid] 3 cases
+epoch 1/2 loss 3.0156 | val Dice 0.0738  (best)
+epoch 2/2 loss 2.2896 | val Dice 0.1022  (best)
+Done. best val mean foreground Dice = 0.1022
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+device=cuda
+[train] 12 cases
+[valid] 3 cases
+Loaded 59/63 tensors from toy_smoke/runs/mc/seed0/best.pt
+  not loaded (new/shape mismatch): ['model.2.0.conv.bias', 'model.2.0.conv.weight', 'model.2.1.conv.unit0.conv.bias', 'model.2.1.conv.unit0.conv.weight']
+Param groups: loaded=4,804,641 @ 1e-05, new=8,656 @ 0.0001
+epoch 1/1 loss 1.1578 | val Dice 0.0125  (best)
+Done. best val mean foreground Dice = 0.0125
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+device=cuda
+[train] 12 cases
+[valid] 3 cases
+Loaded 59/63 tensors from toy_smoke/runs/mc/seed0/best.pt
+  not loaded (new/shape mismatch): ['model.2.0.conv.bias', 'model.2.0.conv.weight', 'model.2.1.conv.unit0.conv.bias', 'model.2.1.conv.unit0.conv.weight']
+Param groups: loaded=4,804,641 @ 1e-05, new=125,905 @ 0.0001
+epoch 1/1 loss 1.7700 | val Dice 0.0124  (best)
+Done. best val mean foreground Dice = 0.0124
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+device=cuda
+[train] 12 cases
+[valid] 3 cases
+Loaded 59/63 tensors from toy_smoke/runs/mc/seed0/best.pt
+  not loaded (new/shape mismatch): ['model.2.0.conv.bias', 'model.2.0.conv.weight', 'model.2.1.conv.unit0.conv.bias', 'model.2.1.conv.unit0.conv.weight']
+Param groups: loaded=4,804,641 @ 1e-05, new=125,905 @ 0.0001
+epoch 1/1 loss 1.0926 | val Dice 0.0143  (best)
+Done. best val mean foreground Dice = 0.0143
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+device=cuda
+[train] 12 cases
+[valid] 3 cases
+Loaded 59/63 tensors from toy_smoke/runs/mc/seed0/best.pt
+  not loaded (new/shape mismatch): ['model.2.0.conv.bias', 'model.2.0.conv.weight', 'model.2.1.conv.unit0.conv.bias', 'model.2.1.conv.unit0.conv.weight']
+Param groups: loaded=4,804,641 @ 1e-05, new=154,801 @ 0.0001
+epoch 1/1 loss 1.0140 | val Dice 0.0211  (best)
+Done. best val mean foreground Dice = 0.0211
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+device=cuda
+[train] 12 cases
+[valid] 3 cases
+Loaded 59/63 tensors from toy_smoke/runs/mc/seed0/best.pt
+  not loaded (new/shape mismatch): ['model.2.0.conv.bias', 'model.2.0.conv.weight', 'model.2.1.conv.unit0.conv.bias', 'model.2.1.conv.unit0.conv.weight']
+Param groups: loaded=4,804,641 @ 1e-05, new=154,801 @ 0.0001
+epoch 1/1 loss 1.4393 | val Dice 0.0038  (best)
+Done. best val mean foreground Dice = 0.0038
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+device=cuda
+[train] 12 cases
+[valid] 3 cases
+Loaded 59/63 tensors from toy_smoke/runs/mc/seed0/best.pt
+  not loaded (new/shape mismatch): ['model.2.0.conv.bias', 'model.2.0.conv.weight', 'model.2.1.conv.unit0.conv.bias', 'model.2.1.conv.unit0.conv.weight']
+Param groups: loaded=4,804,641 @ 1e-05, new=103,345 @ 0.0001
+epoch 1/1 loss 1.0910 | val Dice 0.0193  (best)
+Done. best val mean foreground Dice = 0.0193
+[test] 3 cases
+[1/3] 000003  mean target Dice 0.099
+[2/3] 001010  mean target Dice 0.102
+[3/3] 002005  mean target Dice 0.103
+{
+  "target_dice": 0.10138523983629513,
+  "off_target_dice": 0.011310664838098098,
+  "hd95_mm": 92.61373144695668,
+  "volume_ratio": 19.704541614923265,
+  "empty_pct": 0.0,
+  "threshold": 0.5
+}
+saved -> toy_smoke/runs/mc/seed0/eval_test_correct
+[valid] 3 cases
+[1/3] 000000
+[2/3] 001001
+[3/3] 002014
+tau=0.30  target=0.0113  off=0.0111  vol_ratio=2694.790
+tau=0.50  target=0.0125  off=0.0119  vol_ratio=1512.175
+best threshold = 0.5
+[test] 3 cases
+[1/3] 000003  mean target Dice 0.011
+[2/3] 001010  mean target Dice 0.013
+[3/3] 002005  mean target Dice 0.014
+{
+  "target_dice": 0.01259006775009833,
+  "off_target_dice": 0.0120739413504221,
+  "hd95_mm": 101.05081360841709,
+  "volume_ratio": 873.4467192203972,
+  "empty_pct": 0.0,
+  "threshold": 0.5
+}
+saved -> toy_smoke/runs/ml_all/seed0/eval_test_correct
+[valid] 3 cases
+[1/3] 000000
+[2/3] 001001
+[3/3] 002014
+tau=0.30  target=0.0105  off=0.0105  vol_ratio=2724.329
+tau=0.50  target=0.0124  off=0.0125  vol_ratio=1319.103
+best threshold = 0.5
+[test] 3 cases
+[1/3] 000003  mean target Dice 0.011
+[2/3] 001010  mean target Dice 0.012
+[3/3] 002005  mean target Dice 0.013
+{
+  "target_dice": 0.012193779843539494,
+  "off_target_dice": 0.012280676306824228,
+  "hd95_mm": 100.84470629931714,
+  "volume_ratio": 766.6254426786961,
+  "empty_pct": 0.0,
+  "threshold": 0.5
+}
+saved -> toy_smoke/runs/film_head_single/seed0/eval_test_correct
+[valid] 3 cases
+[1/3] 000000
+[2/3] 001001
+[3/3] 002014
+tau=0.30  target=0.0122  off=0.0121  vol_ratio=2754.863
+tau=0.50  target=0.0143  off=0.0146  vol_ratio=1971.997
+best threshold = 0.5
+[test] 3 cases
+[1/3] 000003  mean target Dice 0.013
+[2/3] 001010  mean target Dice 0.015
+[3/3] 002005  mean target Dice 0.015
+{
+  "target_dice": 0.01440641233968681,
+  "off_target_dice": 0.014728845627986273,
+  "hd95_mm": 101.47218744062926,
+  "volume_ratio": 1147.7522631109848,
+  "empty_pct": 0.0,
+  "threshold": 0.5
+}
+saved -> toy_smoke/runs/film_head_all/seed0/eval_test_correct
+[valid] 3 cases
+[1/3] 000000
+[2/3] 001001
+[3/3] 002014
+tau=0.30  target=0.0078  off=0.0078  vol_ratio=2164.553
+tau=0.50  target=0.0211  off=0.0216  vol_ratio=253.300
+best threshold = 0.5
+[test] 3 cases
+[1/3] 000003  mean target Dice 0.019
+[2/3] 001010  mean target Dice 0.022
+[3/3] 002005  mean target Dice 0.022
+{
+  "target_dice": 0.02096291338787292,
+  "off_target_dice": 0.021429735598506812,
+  "hd95_mm": 97.93567216077824,
+  "volume_ratio": 146.56970548456815,
+  "empty_pct": 0.0,
+  "threshold": 0.5
+}
+saved -> toy_smoke/runs/film_dec_all/seed0/eval_test_correct
+[valid] 3 cases
+[1/3] 000000
+[2/3] 001001
+[3/3] 002014
+tau=0.30  target=0.0047  off=0.0046  vol_ratio=1630.756
+tau=0.50  target=0.0038  off=0.0039  vol_ratio=42.157
+best threshold = 0.3
+[test] 3 cases
+[1/3] 000003  mean target Dice 0.004
+[2/3] 001010  mean target Dice 0.005
+[3/3] 002005  mean target Dice 0.005
+{
+  "target_dice": 0.004865216940722764,
+  "off_target_dice": 0.00484651681930843,
+  "hd95_mm": 103.76940302964717,
+  "volume_ratio": 952.0267007426402,
+  "empty_pct": 0.0,
+  "threshold": 0.3
+}
+saved -> toy_smoke/runs/ctrl_random/seed0/eval_test_correct
+[valid] 3 cases
+[1/3] 000000
+[2/3] 001001
+[3/3] 002014
+tau=0.30  target=0.0123  off=0.0123  vol_ratio=2767.074
+tau=0.50  target=0.0193  off=0.0193  vol_ratio=1597.664
+best threshold = 0.5
+[test] 3 cases
+[1/3] 000003  mean target Dice 0.018
+[2/3] 001010  mean target Dice 0.019
+[3/3] 002005  mean target Dice 0.021
+{
+  "target_dice": 0.019213631695977687,
+  "off_target_dice": 0.01921098542756964,
+  "hd95_mm": 98.02428337613952,
+  "volume_ratio": 923.3828206488299,
+  "empty_pct": 0.0,
+  "threshold": 0.5
+}
+saved -> toy_smoke/runs/film_dec_text/seed0/eval_test_correct
+[test] 3 cases
+[1/3] 000003  mean target Dice 0.019
+[2/3] 001010  mean target Dice 0.023
+[3/3] 002005  mean target Dice 0.022
+{
+  "target_dice": 0.02142393430564969,
+  "off_target_dice": 0.021423934305649688,
+  "hd95_mm": 97.90461247056712,
+  "volume_ratio": 149.1620778747092,
+  "empty_pct": 0.0,
+  "threshold": 0.5
+}
+saved -> toy_smoke/runs/film_dec_all/seed0/eval_test_null
+[test] 3 cases
+[1/3] 000003  mean target Dice 0.019
+[2/3] 001010  mean target Dice 0.023
+[3/3] 002005  mean target Dice 0.022
+{
+  "target_dice": 0.02150990950044868,
+  "off_target_dice": 0.021351593296710276,
+  "hd95_mm": 97.96476327437303,
+  "volume_ratio": 148.34512347590555,
+  "empty_pct": 0.0,
+  "threshold": 0.5
+}
+saved -> toy_smoke/runs/film_dec_all/seed0/eval_test_shuffled
+[test] 3 cases
+[1/3] 000003  mean target Dice 0.018
+[2/3] 001010  mean target Dice 0.019
+[3/3] 002005  mean target Dice 0.021
+{
+  "target_dice": 0.01921973349784091,
+  "off_target_dice": 0.01921377365982236,
+  "hd95_mm": 98.02167457480581,
+  "volume_ratio": 923.8431127008098,
+  "empty_pct": 0.0,
+  "threshold": 0.5
+}
+saved -> toy_smoke/runs/film_dec_text/seed0/eval_test_heldout
+
+config                            Dice            HD95       Off     Vol  Empty%   p_holm
+mc                               0.101           92.61    0.0113  19.705     0.0        -
+ml_all                           0.013          101.05    0.0121 873.447     0.0        1
+film_head_single                 0.012          100.84    0.0123 766.625     0.0        1
+film_head_all                    0.014          101.47    0.01471147.752     0.0        1
+film_dec_all                     0.021           97.94    0.0214 146.570     0.0        1
+
+LaTeX rows:
+mc & $0.101\pm0.000$ & $92.6$ & $0.0113$ & $19.70$ & $0.0$ \\
+ml all & $0.013\pm0.000$ & $101.1$ & $0.0121$ & $873.45$ & $0.0$ \\
+film head single & $0.012\pm0.000$ & $100.8$ & $0.0123$ & $766.63$ & $0.0$ \\
+film head all & $0.014\pm0.000$ & $101.5$ & $0.0147$ & $1147.75$ & $0.0$ \\
+film dec all & $0.021\pm0.000$ & $97.9$ & $0.0214$ & $146.57$ & $0.0$ \\
+
+saved toy_smoke/runs/table_test_correct.csv
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg.py:95: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:83: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  return x[_idx({dim_1: slice_plus})] - 2 * x[_idx({})] + x[_idx({dim_1: slice_minus})]
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:85: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  x[_idx({dim_1: slice_plus, dim_2: slice_plus})]
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:86: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  - x[_idx({dim_1: slice_plus, dim_2: slice_minus})]
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:87: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  - x[_idx({dim_1: slice_minus, dim_2: slice_plus})]
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/losses/deform.py:88: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  + x[_idx({dim_1: slice_minus, dim_2: slice_minus})]
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/src/reg_losses.py:55: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return total, {"seg": l_seg.item(), "sim": float(l_sim), "bend": float(l_reg), "epe": float(l_ddf)}
+[train] 12 cases
+[valid] 3 cases
+epoch 1/2 loss=2.2051 seg=0.5306 sim=-0.1320 bend=1.6577 epe=1.4872 | val Dice(all) 0.4854 (best)
+epoch 2/2 loss=1.6580 seg=0.5136 sim=-0.1674 bend=1.1497 epe=1.6216 | val Dice(all) 0.5076 (best)
+Done. best val Dice = 0.5076
+wrote 4 fake longitudinal pairs -> toy_smoke/pairs.csv
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+[test] 3 cases
+[1/2] synth_000003
+[2/2] synth_001010
+
+mode            Dice    HD95   fold%     EPE
+all           0.6842    4.84   0.002    3.42
+composed      0.6833    4.83   0.000     nan
+heldout       0.6833    4.83   0.000     nan
+identity      0.7277    3.27   0.000    2.99
+null          0.6838    4.86   0.002    3.44
+selectivity: mean target gain vs 'all' = +0.0011, mean non-target change = +0.0011
+saved -> toy_smoke/runs_reg/lam08/seed0/reg_eval_synthetic
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+[1/4] 000000
+[2/4] 000003
+[3/4] 000006
+[4/4] 000009
+
+mode            Dice    HD95   fold%     EPE
+all           0.5082    6.42   0.000     nan
+composed      0.5065    6.44   0.000     nan
+identity      0.5410    5.79   0.000     nan
+saved -> toy_smoke/runs_reg/lam08/seed0/reg_eval_pairs
+SMOKE TEST PASSED
+Found 589 cases in /projects/u6aah/wen/ProstateDatasets/MultiOrganData
+Median native spacing (mm): [1. 1. 2.]
+90th pct field of view (mm): [199. 199. 116.]
+Chosen target spacing (mm): [1.036 1.036 2.417]
+[1/589] 001000
+[2/589] 001001  (!) 761 label voxels cropped
+[3/589] 001002
+[4/589] 001003
+[5/589] 001004
+[6/589] 001005
+[7/589] 001006
+[8/589] 002000
+[9/589] 002002
+  WARNING 002003: image/label affines differ; using image affine
+[10/589] 002003
+[11/589] 002004
+  WARNING 002005: image/label affines differ; using image affine
+[12/589] 002005
+[13/589] 002006
+[14/589] 002007  (!) 673 label voxels cropped
+[15/589] 002008  (!) 770 label voxels cropped
+[16/589] 002009  (!) 757 label voxels cropped
+[17/589] 002010  (!) 750 label voxels cropped
+[18/589] 002011  (!) 533 label voxels cropped
+[19/589] 002012  (!) 716 label voxels cropped
+[20/589] 002013  (!) 692 label voxels cropped
+[21/589] 002014
+[22/589] 002015
+  WARNING 002016: image/label affines differ; using image affine
+[23/589] 002016
+[24/589] 002017
+[25/589] 002018
+[26/589] 002019
+[27/589] 002020
+[28/589] 002021
+[29/589] 002022
+  WARNING 002023: image/label affines differ; using image affine
+[30/589] 002023
+  WARNING 002024: image/label affines differ; using image affine
+[31/589] 002024
+[32/589] 002025
+[33/589] 002026
+[34/589] 002027
+[35/589] 002028
+  WARNING 002029: image/label affines differ; using image affine
+[36/589] 002029
+[37/589] 002030
+[38/589] 002031
+[39/589] 002032
+[40/589] 002033
+[41/589] 002034
+  WARNING 002035: image/label affines differ; using image affine
+[42/589] 002035
+  WARNING 002036: image/label affines differ; using image affine
+[43/589] 002036
+[44/589] 002037
+[45/589] 002038
+[46/589] 002039
+[47/589] 002040
+  WARNING 002041: image/label affines differ; using image affine
+[48/589] 002041
+[49/589] 002042  (!) 713 label voxels cropped
+[50/589] 002043  (!) 590 label voxels cropped
+  WARNING 002044: image/label affines differ; using image affine
+[51/589] 002044  (!) 585 label voxels cropped
+[52/589] 002045
+[53/589] 002046  (!) 795 label voxels cropped
+  WARNING 002047: image/label affines differ; using image affine
+[54/589] 002047  (!) 825 label voxels cropped
+[55/589] 002048  (!) 664 label voxels cropped
+[56/589] 002050
+[57/589] 002051  (!) 467 label voxels cropped
+[58/589] 002052  (!) 169 label voxels cropped
+[59/589] 002054  (!) 540 label voxels cropped
+[60/589] 002055
+[61/589] 002057
+[62/589] 002058
+[63/589] 002059
+[64/589] 002060  (!) 394 label voxels cropped
+  WARNING 002061: image/label affines differ; using image affine
+[65/589] 002061  (!) 303 label voxels cropped
+[66/589] 002062  (!) 313 label voxels cropped
+[67/589] 002063
+[68/589] 002064
+[69/589] 002065
+[70/589] 002066
+[71/589] 002067
+  WARNING 002068: image/label affines differ; using image affine
+[72/589] 002068
+[73/589] 002069
+[74/589] 002070
+  WARNING 002071: image/label affines differ; using image affine
+[75/589] 002071
+[76/589] 002072
+[77/589] 002073
+  WARNING 002074: image/label affines differ; using image affine
+[78/589] 002074
+  WARNING 002075: image/label affines differ; using image affine
+[79/589] 002075
+[80/589] 002076
+  WARNING 002077: image/label affines differ; using image affine
+[81/589] 002077
+  WARNING 002078: image/label affines differ; using image affine
+[82/589] 002078
+[83/589] 002079
+[84/589] 002080
+  WARNING 002081: image/label affines differ; using image affine
+[85/589] 002081
+  WARNING 002082: image/label affines differ; using image affine
+[86/589] 002082
+[87/589] 002083
+[88/589] 002084
+[89/589] 002085
+[90/589] 002086
+[91/589] 002087
+[92/589] 002088
+[93/589] 002089
+[94/589] 003000
+[95/589] 003001
+[96/589] 003002
+[97/589] 003003
+[98/589] 003004
+[99/589] 003005
+[100/589] 003006
+[101/589] 003007
+[102/589] 003008
+[103/589] 003009
+[104/589] 003010
+[105/589] 003011
+[106/589] 003012
+[107/589] 003013
+[108/589] 003014
+[109/589] 003015
+  WARNING 003016: image/label affines differ; using image affine
+[110/589] 003016
+[111/589] 003017
+[112/589] 003018
+[113/589] 003038
+[114/589] 003039
+  WARNING 003040: image/label affines differ; using image affine
+[115/589] 003040
+[116/589] 003041
+[117/589] 003042
+[118/589] 003043
+[119/589] 003044
+  WARNING 003045: image/label affines differ; using image affine
+[120/589] 003045
+[121/589] 003046
+[122/589] 003047
+[123/589] 003048
+[124/589] 003049
+[125/589] 003050
+[126/589] 003051
+[127/589] 003052
+[128/589] 003053
+[129/589] 003054
+[130/589] 003055
+[131/589] 003056
+[132/589] 003057
+[133/589] 003058
+[134/589] 003059
+[135/589] 003060
+[136/589] 003061
+[137/589] 003062
+[138/589] 003063
+[139/589] 003064
+[140/589] 003065
+[141/589] 003066
+[142/589] 003067
+[143/589] 003068
+[144/589] 003069
+[145/589] 003070
+[146/589] 003071
+[147/589] 003072
+  WARNING 003073: image/label affines differ; using image affine
+[148/589] 003073
+[149/589] 003074
+[150/589] 003075
+[151/589] 003076
+[152/589] 003077
+[153/589] 003078
+[154/589] 003079
+[155/589] 003080
+[156/589] 003081
+  WARNING 003082: image/label affines differ; using image affine
+[157/589] 003082
+[158/589] 003083
+[159/589] 003084
+[160/589] 003085
+[161/589] 003086
+[162/589] 003087
+[163/589] 003088
+[164/589] 003089
+[165/589] 003090
+[166/589] 003091
+[167/589] 003092
+[168/589] 003093
+[169/589] 003094
+[170/589] 003095
+[171/589] 003096
+[172/589] 003097
+[173/589] 003098
+[174/589] 003099
+[175/589] 003100
+[176/589] 003101
+[177/589] 003102
+[178/589] 003103
+[179/589] 003104
+[180/589] 003105
+  WARNING 003106: image/label affines differ; using image affine
+[181/589] 003106
+[182/589] 003107
+[183/589] 003108
+[184/589] 003109
+  WARNING 003110: image/label affines differ; using image affine
+[185/589] 003110
+[186/589] 003111
+[187/589] 003112
+[188/589] 003113
+[189/589] 003114
+[190/589] 003115  (!) 7202 label voxels cropped
+[191/589] 003116
+[192/589] 003117
+[193/589] 003118
+[194/589] 003119
+[195/589] 003120
+[196/589] 003121
+[197/589] 003122
+[198/589] 003123
+[199/589] 003124
+[200/589] 003125
+[201/589] 003126
+  WARNING 003127: image/label affines differ; using image affine
+[202/589] 003127
+[203/589] 003128
+[204/589] 003129
+[205/589] 003130
+[206/589] 003131
+[207/589] 003132
+[208/589] 003133
+[209/589] 003134
+[210/589] 003135
+[211/589] 003136
+[212/589] 003137
+[213/589] 003139
+[214/589] 003140
+[215/589] 003141
+[216/589] 003142
+[217/589] 003143
+[218/589] 003144
+[219/589] 003146
+[220/589] 003147
+[221/589] 003149
+[222/589] 003150
+[223/589] 003151
+[224/589] 003152
+[225/589] 003153
+[226/589] 003154
+[227/589] 003155
+[228/589] 003156
+[229/589] 003157
+[230/589] 003158
+[231/589] 003159
+[232/589] 003160
+[233/589] 003161
+[234/589] 003162
+[235/589] 003163
+[236/589] 003165
+[237/589] 003166
+[238/589] 003167
+[239/589] 003168
+[240/589] 003169
+[241/589] 003170
+[242/589] 003171
+[243/589] 003172
+[244/589] 003173
+[245/589] 003174
+[246/589] 003175
+[247/589] 003176
+[248/589] 003177
+[249/589] 003178
+[250/589] 003179
+[251/589] 003180
+[252/589] 003181
+  WARNING 003182: image/label affines differ; using image affine
+[253/589] 003182
+[254/589] 003183
+[255/589] 003184
+[256/589] 003185
+[257/589] 003186
+[258/589] 003187
+[259/589] 003188
+[260/589] 003189
+[261/589] 003190
+[262/589] 003191
+  WARNING 003192: image/label affines differ; using image affine
+[263/589] 003192
+[264/589] 003193
+[265/589] 003194
+  WARNING 003195: image/label affines differ; using image affine
+[266/589] 003195
+[267/589] 003196
+[268/589] 003197
+[269/589] 003198
+[270/589] 003199
+[271/589] 003200
+[272/589] 003201
+[273/589] 003202
+[274/589] 003203
+[275/589] 003204
+[276/589] 003205
+[277/589] 003206
+[278/589] 003207
+[279/589] 003208
+[280/589] 003209
+[281/589] 003210
+[282/589] 003211
+  WARNING 003212: image/label affines differ; using image affine
+[283/589] 003212
+[284/589] 003213
+[285/589] 003214
+[286/589] 003215
+[287/589] 003216
+[288/589] 003217
+[289/589] 003218
+[290/589] 003219
+[291/589] 003220
+[292/589] 003221
+[293/589] 003222
+[294/589] 003223
+[295/589] 003224
+[296/589] 003225
+[297/589] 004000
+[298/589] 004001
+[299/589] 004002
+[300/589] 004003
+[301/589] 004004  (!) 973 label voxels cropped
+[302/589] 004005  (!) 719 label voxels cropped
+[303/589] 004006
+[304/589] 004007  (!) 707 label voxels cropped
+[305/589] 004008
+[306/589] 004009
+[307/589] 004010
+[308/589] 004011
+[309/589] 004012
+[310/589] 004013
+[311/589] 004014
+[312/589] 004015
+[313/589] 004016
+[314/589] 004017
+[315/589] 004018
+[316/589] 004019
+[317/589] 004020
+[318/589] 004021
+[319/589] 004023
+[320/589] 004024  (!) 603 label voxels cropped
+[321/589] 004025  (!) 770 label voxels cropped
+[322/589] 004026  (!) 744 label voxels cropped
+[323/589] 004027  (!) 155 label voxels cropped
+[324/589] 004028  (!) 933 label voxels cropped
+[325/589] 004029
+[326/589] 004030
+[327/589] 004031
+[328/589] 004032
+[329/589] 004033
+[330/589] 004034
+[331/589] 004035
+[332/589] 004036
+[333/589] 004037
+  WARNING 004038: image/label affines differ; using image affine
+[334/589] 004038
+[335/589] 004039
+[336/589] 004040
+[337/589] 004041
+[338/589] 004042
+[339/589] 004043
+[340/589] 004044
+[341/589] 004045
+[342/589] 005000
+[343/589] 005001
+  WARNING 005002: image/label affines differ; using image affine
+[344/589] 005002
+  WARNING 005003: image/label affines differ; using image affine
+[345/589] 005003
+[346/589] 005004
+[347/589] 005005
+[348/589] 005006
+[349/589] 005007
+[350/589] 005008  (!) 792 label voxels cropped
+[351/589] 005009  (!) 877 label voxels cropped
+[352/589] 005010  (!) 772 label voxels cropped
+[353/589] 005011  (!) 502 label voxels cropped
+[354/589] 005012  (!) 759 label voxels cropped
+  WARNING 005013: image/label affines differ; using image affine
+[355/589] 005013  (!) 840 label voxels cropped
+  WARNING 005014: image/label affines differ; using image affine
+[356/589] 005014  (!) 724 label voxels cropped
+[357/589] 005015  (!) 695 label voxels cropped
+[358/589] 005016
+  WARNING 005017: image/label affines differ; using image affine
+[359/589] 005017
+[360/589] 005018
+[361/589] 005019
+[362/589] 005021
+[363/589] 005022
+[364/589] 005023
+[365/589] 005024
+[366/589] 005025
+[367/589] 005026
+[368/589] 005027
+[369/589] 005028
+[370/589] 005029
+[371/589] 005030
+[372/589] 005031
+[373/589] 005032
+[374/589] 005033
+[375/589] 005034
+[376/589] 005035
+[377/589] 005036
+[378/589] 005037
+[379/589] 005038
+[380/589] 005039
+[381/589] 005040
+[382/589] 005041
+[383/589] 005042
+[384/589] 005043
+[385/589] 005044
+[386/589] 005045
+[387/589] 005046
+[388/589] 005048  (!) 669 label voxels cropped
+[389/589] 005049
+[390/589] 005050
+  WARNING 005051: image/label affines differ; using image affine
+[391/589] 005051
+  WARNING 005052: image/label affines differ; using image affine
+[392/589] 005052
+  WARNING 005053: image/label affines differ; using image affine
+[393/589] 005053
+[394/589] 005054
+  WARNING 005055: image/label affines differ; using image affine
+[395/589] 005055
+  WARNING 005057: image/label affines differ; using image affine
+[396/589] 005057
+[397/589] 005058
+  WARNING 005059: image/label affines differ; using image affine
+[398/589] 005059
+[399/589] 005060
+  WARNING 005061: image/label affines differ; using image affine
+[400/589] 005061
+  WARNING 005063: image/label affines differ; using image affine
+[401/589] 005063
+[402/589] 005065
+[403/589] 005067
+  WARNING 005068: image/label affines differ; using image affine
+[404/589] 005068
+[405/589] 005069
+[406/589] 005070
+  WARNING 005073: image/label affines differ; using image affine
+[407/589] 005073  (!) 2675 label voxels cropped
+[408/589] 005074
+[409/589] 005075
+[410/589] 005076
+[411/589] 005077
+[412/589] 005078
+[413/589] 005079
+[414/589] 005080
+[415/589] 005081
+[416/589] 005082
+[417/589] 005083
+[418/589] 005084
+[419/589] 005085
+[420/589] 005086
+[421/589] 005087
+[422/589] 005088
+[423/589] 005089
+[424/589] 005090
+[425/589] 005091
+[426/589] 005092
+[427/589] 005093
+[428/589] 005094
+[429/589] 005095
+[430/589] 005096
+[431/589] 005097
+[432/589] 005098
+[433/589] 005099
+[434/589] 006000
+[435/589] 006001
+[436/589] 006002
+[437/589] 006003
+[438/589] 006004
+[439/589] 006005
+[440/589] 006006
+[441/589] 006007
+[442/589] 006008  (!) 1923 label voxels cropped
+[443/589] 006009
+[444/589] 006010
+[445/589] 006011
+[446/589] 006012
+[447/589] 006013
+  WARNING 006014: image/label affines differ; using image affine
+[448/589] 006014
+[449/589] 006015
+[450/589] 006016
+[451/589] 006017
+[452/589] 006018
+[453/589] 006019
+[454/589] 006020
+  WARNING 006021: image/label affines differ; using image affine
+[455/589] 006021
+[456/589] 006022  (!) 95801 label voxels cropped
+[457/589] 006023
+  WARNING 006024: image/label affines differ; using image affine
+[458/589] 006024
+[459/589] 006025
+[460/589] 006029
+[461/589] 006030
+[462/589] 006031
+[463/589] 006033
+[464/589] 006034
+[465/589] 006035
+[466/589] 006036
+[467/589] 006037
+[468/589] 006038
+[469/589] 006039
+[470/589] 006040
+[471/589] 006041
+  WARNING 006042: image/label affines differ; using image affine
+[472/589] 006042
+[473/589] 006043
+[474/589] 006044
+[475/589] 006045
+[476/589] 006046
+[477/589] 006048
+[478/589] 006052
+[479/589] 006056
+  WARNING 006057: image/label affines differ; using image affine
+[480/589] 006057
+[481/589] 006059
+[482/589] 006060
+[483/589] 006061
+[484/589] 006062
+[485/589] 006063
+[486/589] 006064
+[487/589] 006065
+[488/589] 006066
+[489/589] 006067
+  WARNING 006068: image/label affines differ; using image affine
+[490/589] 006068
+[491/589] 006069
+[492/589] 006070
+[493/589] 006072
+  WARNING 006073: image/label affines differ; using image affine
+[494/589] 006073
+[495/589] 006074
+[496/589] 006075
+[497/589] 006076
+[498/589] 006077
+[499/589] 006078
+[500/589] 006079
+  WARNING 006080: image/label affines differ; using image affine
+[501/589] 006080
+[502/589] 006081
+[503/589] 006082
+[504/589] 006083
+[505/589] 006084
+[506/589] 006085
+[507/589] 006086
+[508/589] 007006
+[509/589] 007013
+[510/589] 007018
+[511/589] 007024  (!) 10362 label voxels cropped
+[512/589] 007030  (!) 5526 label voxels cropped
+[513/589] 007031  (!) 5657 label voxels cropped
+[514/589] 007034  (!) 23614 label voxels cropped
+[515/589] 007035  (!) 30366 label voxels cropped
+[516/589] 007039  (!) 12762 label voxels cropped
+[517/589] 007042  (!) 30091 label voxels cropped
+[518/589] 007045  (!) 3572 label voxels cropped
+[519/589] 007046  (!) 384 label voxels cropped
+[520/589] 007047  (!) 13871 label voxels cropped
+[521/589] 007048
+[522/589] 007050
+[523/589] 007051  (!) 37973 label voxels cropped
+[524/589] 007054
+[525/589] 007055  (!) 11031 label voxels cropped
+[526/589] 007057  (!) 34404 label voxels cropped
+[527/589] 007059  (!) 3699 label voxels cropped
+[528/589] 007060  (!) 13289 label voxels cropped
+[529/589] 007064  (!) 2276 label voxels cropped
+[530/589] 007067  (!) 7690 label voxels cropped
+[531/589] 007068  (!) 3272 label voxels cropped
+[532/589] 007069  (!) 1788 label voxels cropped
+[533/589] 007070
+[534/589] 007072
+[535/589] 007075
+[536/589] 007076  (!) 2465 label voxels cropped
+[537/589] 007078  (!) 6222 label voxels cropped
+[538/589] 007080
+[539/589] 007081
+[540/589] 007082  (!) 1282 label voxels cropped
+[541/589] 007083  (!) 12509 label voxels cropped
+[542/589] 007089  (!) 3453 label voxels cropped
+[543/589] 007090  (!) 8206 label voxels cropped
+[544/589] 007091  (!) 775 label voxels cropped
+[545/589] 007093  (!) 27339 label voxels cropped
+[546/589] 007100  (!) 3962 label voxels cropped
+[547/589] 007102  (!) 12974 label voxels cropped
+[548/589] 007103  (!) 44509 label voxels cropped
+[549/589] 007105  (!) 18386 label voxels cropped
+[550/589] 007106  (!) 4250 label voxels cropped
+[551/589] 007109  (!) 4552 label voxels cropped
+[552/589] 007111  (!) 13129 label voxels cropped
+[553/589] 007112  (!) 9663 label voxels cropped
+[554/589] 007130  (!) 668 label voxels cropped
+[555/589] 007132  (!) 2352 label voxels cropped
+[556/589] 007134  (!) 3892 label voxels cropped
+  WARNING 007135: image/label affines differ; using image affine
+[557/589] 007135
+[558/589] 007137  (!) 5691 label voxels cropped
+[559/589] 007138  (!) 2500 label voxels cropped
+[560/589] 007154  (!) 5330 label voxels cropped
+[561/589] 007155  (!) 25476 label voxels cropped
+[562/589] 007156  (!) 6540 label voxels cropped
+[563/589] 007157  (!) 18592 label voxels cropped
+[564/589] 007158  (!) 4394 label voxels cropped
+[565/589] 007159  (!) 4365 label voxels cropped
+[566/589] 007160  (!) 568 label voxels cropped
+[567/589] 007161  (!) 7372 label voxels cropped
+[568/589] 007164
+[569/589] 007165
+[570/589] 007166
+  WARNING 007169: image/label affines differ; using image affine
+[571/589] 007169
+  WARNING 007170: image/label affines differ; using image affine
+[572/589] 007170
+[573/589] 007180
+[574/589] 007184
+[575/589] 007185
+[576/589] 007186
+[577/589] 007188
+[578/589] 007189
+[579/589] 007190
+[580/589] 007194
+[581/589] 007195
+  WARNING 007198: image/label affines differ; using image affine
+[582/589] 007198
+[583/589] 007202
+  WARNING 007203: image/label affines differ; using image affine
+[584/589] 007203
+[585/589] 007204
+[586/589] 007205
+  WARNING 007207: image/label affines differ; using image affine
+[587/589] 007207
+  WARNING 007208: image/label affines differ; using image affine
+[588/589] 007208
+[589/589] 007209
+Done. 89 cases lost some label voxels to cropping (increase --shape or spacing if this is large).
+
+site           train   valid    test
+001                5       1       1
+002               69       9       8
+003              163      20      20
+004               36       5       4
+005               74       9       9
+006               59       8       7
+007               66       8       8
+total            472      60      57
+
+Saved ./splits/split.json

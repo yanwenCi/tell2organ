@@ -1,0 +1,60 @@
+=== train runs_reg/tm/seed2
+[train] 472 cases
+[valid] 60 cases
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+backbone transmorph: 21.21 M parameters
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg_vxm.py:110: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg_vxm.py", line 170, in <module>
+    main()
+  File "/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg_vxm.py", line 129, in main
+    ddf, warped = model(mv, fx)
+                  ^^^^^^^^^^^^^
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/src/reg_models.py", line 163, in forward
+    v = self.net(torch.cat([moving, fixed], dim=1))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/src/transmorph.py", line 70, in forward
+    f0, f1, f2, f3, f4 = self.encoder(x, normalize=True)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/nets/swin_unetr.py", line 1276, in forward
+    x0_out = self.proj_out(x0, normalize)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/nets/swin_unetr.py", line 1264, in proj_out
+    x = rearrange(x, "n c d h w -> n d h w c")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/utils/module.py", line 433, in __call__
+    raise self._exception
+monai.utils.module.OptionalImportError: from einops import rearrange (No module named 'einops').
+
+For details about installing the optional dependencies, please visit:
+    https://monai.readthedocs.io/en/latest/installation.html#installing-the-recommended-dependencies
+
+Original traceback:
+Traceback (most recent call last):
+  File "/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/utils/module.py", line 381, in optional_import
+    pkg = __import__(module)  # top level module
+          ^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'einops'
+

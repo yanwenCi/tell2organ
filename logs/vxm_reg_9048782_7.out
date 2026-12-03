@@ -1,0 +1,109 @@
+=== train runs_reg/tm/seed0
+[train] 472 cases
+[valid] 60 cases
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+backbone transmorph: 21.21 M parameters
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg_vxm.py:110: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/100 loss=0.5925 seg=0.5077 sim=-0.1674 bend=0.0096 epe=2.4259
+epoch 2/100 loss=0.5337 seg=0.4854 sim=-0.1955 bend=0.0175 epe=2.2628
+epoch 3/100 loss=0.4646 seg=0.4497 sim=-0.2212 bend=0.0193 epe=2.1675
+epoch 4/100 loss=0.4232 seg=0.4413 sim=-0.2270 bend=0.0203 epe=1.8872
+epoch 5/100 loss=0.3757 seg=0.4128 sim=-0.2397 bend=0.0204 epe=1.8223 | val Dice 0.7935 (best)
+epoch 6/100 loss=0.3569 seg=0.4070 sim=-0.2413 bend=0.0209 epe=1.7022
+epoch 7/100 loss=0.3666 seg=0.4212 sim=-0.2371 bend=0.0219 epe=1.6056
+epoch 8/100 loss=0.3414 seg=0.4037 sim=-0.2437 bend=0.0212 epe=1.6019
+epoch 9/100 loss=0.3304 seg=0.3997 sim=-0.2466 bend=0.0214 epe=1.5591
+epoch 10/100 loss=0.2976 seg=0.3789 sim=-0.2548 bend=0.0211 epe=1.5235 | val Dice 0.8287 (best)
+epoch 11/100 loss=0.2889 seg=0.3732 sim=-0.2580 bend=0.0214 epe=1.5228
+epoch 12/100 loss=0.2787 seg=0.3741 sim=-0.2614 bend=0.0212 epe=1.4477
+epoch 13/100 loss=0.2689 seg=0.3671 sim=-0.2654 bend=0.0217 epe=1.4546
+epoch 14/100 loss=0.2530 seg=0.3559 sim=-0.2728 bend=0.0204 epe=1.4950
+epoch 15/100 loss=0.2397 seg=0.3534 sim=-0.2746 bend=0.0207 epe=1.4024 | val Dice 0.8400 (best)
+epoch 16/100 loss=0.2465 seg=0.3602 sim=-0.2655 bend=0.0215 epe=1.3036
+epoch 17/100 loss=0.2361 seg=0.3562 sim=-0.2695 bend=0.0211 epe=1.2827
+epoch 18/100 loss=0.2368 seg=0.3550 sim=-0.2680 bend=0.0206 epe=1.2930
+epoch 19/100 loss=0.2489 seg=0.3701 sim=-0.2602 bend=0.0214 epe=1.1765
+epoch 20/100 loss=0.2244 seg=0.3526 sim=-0.2668 bend=0.0210 epe=1.1766 | val Dice 0.8423 (best)
+epoch 21/100 loss=0.2107 seg=0.3473 sim=-0.2730 bend=0.0207 epe=1.1575
+epoch 22/100 loss=0.1900 seg=0.3283 sim=-0.2814 bend=0.0200 epe=1.2310
+epoch 23/100 loss=0.1768 seg=0.3274 sim=-0.2877 bend=0.0200 epe=1.1714
+epoch 24/100 loss=0.2149 seg=0.3555 sim=-0.2629 bend=0.0214 epe=1.0088
+epoch 25/100 loss=0.1800 seg=0.3302 sim=-0.2845 bend=0.0198 epe=1.1449 | val Dice 0.8584 (best)
+epoch 26/100 loss=0.1744 seg=0.3259 sim=-0.2874 bend=0.0203 epe=1.1564
+epoch 27/100 loss=0.1827 seg=0.3336 sim=-0.2739 bend=0.0206 epe=1.0234
+epoch 28/100 loss=0.1799 seg=0.3283 sim=-0.2759 bend=0.0209 epe=1.0663
+epoch 29/100 loss=0.1944 seg=0.3409 sim=-0.2677 bend=0.0210 epe=1.0029
+epoch 30/100 loss=0.1661 seg=0.3235 sim=-0.2839 bend=0.0200 epe=1.0652 | val Dice 0.8592 (best)
+epoch 31/100 loss=0.1765 seg=0.3272 sim=-0.2773 bend=0.0200 epe=1.0656
+epoch 32/100 loss=0.1816 seg=0.3342 sim=-0.2714 bend=0.0204 epe=0.9826
+epoch 33/100 loss=0.1611 seg=0.3220 sim=-0.2805 bend=0.0196 epe=1.0010
+epoch 34/100 loss=0.1471 seg=0.3136 sim=-0.2862 bend=0.0198 epe=0.9986
+epoch 35/100 loss=0.1655 seg=0.3289 sim=-0.2787 bend=0.0211 epe=0.9415 | val Dice 0.8666 (best)
+epoch 36/100 loss=0.1648 seg=0.3251 sim=-0.2783 bend=0.0204 epe=0.9759
+epoch 37/100 loss=0.1256 seg=0.3024 sim=-0.2962 bend=0.0198 epe=0.9969
+epoch 38/100 loss=0.1496 seg=0.3159 sim=-0.2795 bend=0.0207 epe=0.9240
+epoch 39/100 loss=0.1438 seg=0.3163 sim=-0.2870 bend=0.0200 epe=0.9455
+epoch 40/100 loss=0.1224 seg=0.2984 sim=-0.2978 bend=0.0193 epe=1.0263 | val Dice 0.8674 (best)
+epoch 41/100 loss=0.1395 seg=0.3113 sim=-0.2856 bend=0.0198 epe=0.9402
+epoch 42/100 loss=0.1421 seg=0.3088 sim=-0.2771 bend=0.0206 epe=0.8987
+epoch 43/100 loss=0.1282 seg=0.3075 sim=-0.2904 bend=0.0199 epe=0.9124
+epoch 44/100 loss=0.1206 seg=0.2964 sim=-0.2911 bend=0.0199 epe=0.9544
+epoch 45/100 loss=0.1333 seg=0.3113 sim=-0.2906 bend=0.0202 epe=0.9242 | val Dice 0.8711 (best)
+epoch 46/100 loss=0.1230 seg=0.3013 sim=-0.2872 bend=0.0201 epe=0.8871
+epoch 47/100 loss=0.1379 seg=0.3127 sim=-0.2828 bend=0.0202 epe=0.8771
+epoch 48/100 loss=0.1390 seg=0.3127 sim=-0.2802 bend=0.0202 epe=0.8623
+epoch 49/100 loss=0.0942 seg=0.2827 sim=-0.3042 bend=0.0190 epe=0.9670
+epoch 50/100 loss=0.0922 seg=0.2826 sim=-0.3052 bend=0.0192 epe=0.9566 | val Dice 0.8848 (best)
+epoch 51/100 loss=0.1207 seg=0.3027 sim=-0.2874 bend=0.0203 epe=0.8504
+epoch 52/100 loss=0.1167 seg=0.2964 sim=-0.2886 bend=0.0203 epe=0.8850
+epoch 53/100 loss=0.1190 seg=0.3036 sim=-0.2907 bend=0.0204 epe=0.8576
+epoch 54/100 loss=0.1085 seg=0.2905 sim=-0.2900 bend=0.0198 epe=0.8815
+epoch 55/100 loss=0.0950 seg=0.2852 sim=-0.3001 bend=0.0197 epe=0.9023 | val Dice 0.8805
+epoch 56/100 loss=0.1072 seg=0.2923 sim=-0.2913 bend=0.0199 epe=0.8622
+epoch 57/100 loss=0.1081 seg=0.2931 sim=-0.2930 bend=0.0201 epe=0.8789
+epoch 58/100 loss=0.0821 seg=0.2754 sim=-0.3068 bend=0.0193 epe=0.9423
+epoch 59/100 loss=0.1058 seg=0.2887 sim=-0.2877 bend=0.0202 epe=0.8460
+epoch 60/100 loss=0.0735 seg=0.2733 sim=-0.3094 bend=0.0189 epe=0.9068 | val Dice 0.8860 (best)
+epoch 61/100 loss=0.0924 seg=0.2814 sim=-0.2938 bend=0.0200 epe=0.8484
+epoch 62/100 loss=0.1054 seg=0.2908 sim=-0.2888 bend=0.0204 epe=0.8298
+epoch 63/100 loss=0.1030 seg=0.2911 sim=-0.2909 bend=0.0204 epe=0.8243
+epoch 64/100 loss=0.0967 seg=0.2857 sim=-0.2957 bend=0.0194 epe=0.8728
+epoch 65/100 loss=0.0848 seg=0.2794 sim=-0.2966 bend=0.0196 epe=0.8227 | val Dice 0.8804
+epoch 66/100 loss=0.0814 seg=0.2747 sim=-0.2975 bend=0.0198 epe=0.8435
+epoch 67/100 loss=0.1039 seg=0.2928 sim=-0.2879 bend=0.0202 epe=0.7891
+epoch 68/100 loss=0.1186 seg=0.2956 sim=-0.2817 bend=0.0208 epe=0.8392
+epoch 69/100 loss=0.0912 seg=0.2806 sim=-0.2924 bend=0.0201 epe=0.8287
+epoch 70/100 loss=0.0775 seg=0.2722 sim=-0.2978 bend=0.0200 epe=0.8308 | val Dice 0.8874 (best)
+epoch 71/100 loss=0.0793 seg=0.2769 sim=-0.2999 bend=0.0195 epe=0.8275
+epoch 72/100 loss=0.0702 seg=0.2689 sim=-0.3041 bend=0.0190 epe=0.8640
+epoch 73/100 loss=0.0993 seg=0.2927 sim=-0.2893 bend=0.0205 epe=0.7539
+epoch 74/100 loss=0.0818 seg=0.2785 sim=-0.2933 bend=0.0203 epe=0.7629
+epoch 75/100 loss=0.0740 seg=0.2735 sim=-0.3004 bend=0.0197 epe=0.8123 | val Dice 0.8909 (best)
+epoch 76/100 loss=0.0806 seg=0.2763 sim=-0.2941 bend=0.0203 epe=0.7819
+epoch 77/100 loss=0.0956 seg=0.2834 sim=-0.2868 bend=0.0205 epe=0.7842
+epoch 78/100 loss=0.0787 seg=0.2708 sim=-0.2943 bend=0.0196 epe=0.8261
+epoch 79/100 loss=0.0638 seg=0.2693 sim=-0.3079 bend=0.0190 epe=0.8334
+epoch 80/100 loss=0.0795 seg=0.2734 sim=-0.2919 bend=0.0201 epe=0.7793 | val Dice 0.8867
+epoch 81/100 loss=0.0681 seg=0.2734 sim=-0.3029 bend=0.0201 epe=0.7749
+epoch 82/100 loss=0.0554 seg=0.2609 sim=-0.3044 bend=0.0191 epe=0.7985
+epoch 83/100 loss=0.0658 seg=0.2660 sim=-0.3023 bend=0.0191 epe=0.8305
+epoch 84/100 loss=0.0641 seg=0.2665 sim=-0.3017 bend=0.0194 epe=0.7993
+epoch 85/100 loss=0.0733 seg=0.2733 sim=-0.2948 bend=0.0200 epe=0.7486 | val Dice 0.8914 (best)
+epoch 86/100 loss=0.0610 seg=0.2669 sim=-0.3008 bend=0.0195 epe=0.7534
+epoch 87/100 loss=0.0568 seg=0.2586 sim=-0.3013 bend=0.0195 epe=0.8008
+epoch 88/100 loss=0.0562 seg=0.2613 sim=-0.3000 bend=0.0199 epe=0.7493
+epoch 89/100 loss=0.0618 seg=0.2662 sim=-0.3013 bend=0.0194 epe=0.7743
+epoch 90/100 loss=0.0502 seg=0.2592 sim=-0.3072 bend=0.0193 epe=0.7891 | val Dice 0.8938 (best)
+epoch 91/100 loss=0.0641 seg=0.2692 sim=-0.2999 bend=0.0195 epe=0.7532
+epoch 92/100 loss=0.0635 seg=0.2676 sim=-0.2976 bend=0.0202 epe=0.7335
+epoch 93/100 loss=0.0581 seg=0.2622 sim=-0.3007 bend=0.0200 epe=0.7655
+epoch 94/100 loss=0.0517 seg=0.2581 sim=-0.3045 bend=0.0193 epe=0.7883
+epoch 95/100 loss=0.0597 seg=0.2621 sim=-0.2971 bend=0.0205 epe=0.7419 | val Dice 0.8917
+epoch 96/100 loss=0.0440 seg=0.2573 sim=-0.3052 bend=0.0199 epe=0.7202
+epoch 97/100 loss=0.0389 seg=0.2527 sim=-0.3088 bend=0.0194 epe=0.7553
+epoch 98/100 loss=0.0492 seg=0.2589 sim=-0.3037 bend=0.0192 epe=0.7480
+epoch 99/100 loss=0.0250 seg=0.2453 sim=-0.3182 bend=0.0182 epe=0.7965
+epoch 100/100 loss=0.0413 seg=0.2504 sim=-0.3039 bend=0.0192 epe=0.7568 | val Dice 0.8949 (best)
+Done. best val Dice = 0.8949

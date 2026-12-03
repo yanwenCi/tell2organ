@@ -1,0 +1,361 @@
+Target spacing [1.0365 1.0365 2.4167] mm, shape [192, 192, 48] (from ./data_preprocessed/preprocess_meta.json)
+Found 358 visits in /lus/lfs1aip2/projects/u6aah/wen/ProstateDatasets/AS-Data
+[1/358] Patient2/Visit1 -> AS002_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[2/358] Patient2/Visit2 -> AS002_v02  native 384x384x28 @ 0.4687x0.4688x3.3300
+[3/358] Patient2/Visit3 -> AS002_v03  native 512x512x26 @ 0.3516x0.3516x3.3000
+[4/358] Patient2/Visit4 -> AS002_v04  native 512x512x25 @ 0.3906x0.3906x3.3000
+[5/358] Patient2/Visit5 -> AS002_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[6/358] Patient2/Visit6 -> AS002_v06  native 512x512x27 @ 0.3906x0.3906x3.3000
+[7/358] Patient3/Visit1 -> AS003_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[8/358] Patient3/Visit2 -> AS003_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[9/358] Patient4/Visit1 -> AS004_v01  native 256x256x26 @ 0.7812x0.7812x3.3000
+[10/358] Patient4/Visit2 -> AS004_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[11/358] Patient4/Visit3 -> AS004_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[12/358] Patient7/Visit1 -> AS007_v01  native 512x512x24 @ 0.3516x0.3516x3.3000
+[13/358] Patient7/Visit2 -> AS007_v02  native 512x512x26 @ 0.3516x0.3516x3.3000
+[14/358] Patient7/Visit3 -> AS007_v03  native 256x256x26 @ 0.7813x0.7812x3.3000
+[15/358] Patient7/Visit4 -> AS007_v04  native 512x512x25 @ 0.3906x0.3906x3.3000
+[16/358] Patient7/Visit5 -> AS007_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[17/358] Patient8/Visit1 -> AS008_v01  native 256x256x23 @ 0.7813x0.7812x3.3000
+[18/358] Patient8/Visit2 -> AS008_v02  native 256x256x24 @ 0.7812x0.7813x3.3000
+[19/358] Patient8/Visit3 -> AS008_v03  native 512x512x23 @ 0.3906x0.3906x3.3000
+[20/358] Patient11/Visit1 -> AS011_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[21/358] Patient11/Visit2 -> AS011_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[22/358] Patient11/Visit3 -> AS011_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[23/358] Patient11/Visit4 -> AS011_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[24/358] Patient11/Visit5 -> AS011_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[25/358] Patient11/Visit6 -> AS011_v06  native 512x512x28 @ 0.3906x0.3906x3.3000
+[26/358] Patient12/Visit1 -> AS012_v01  native 512x512x32 @ 0.3906x0.3906x3.3000
+[27/358] Patient12/Visit2 -> AS012_v02  native 512x512x27 @ 0.3516x0.3516x3.3000
+[28/358] Patient12/Visit3 -> AS012_v03  native 512x512x31 @ 0.3516x0.3516x3.3000
+[29/358] Patient12/Visit4 -> AS012_v04  native 256x256x29 @ 0.7813x0.7812x3.3000
+[30/358] Patient13/Visit1 -> AS013_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[31/358] Patient13/Visit2 -> AS013_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[32/358] Patient13/Visit3 -> AS013_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[33/358] Patient13/Visit4 -> AS013_v04  native 256x256x23 @ 0.7813x0.7812x3.3000
+[34/358] Patient13/Visit5 -> AS013_v05  native 256x256x23 @ 0.7813x0.7812x3.3000
+[35/358] Patient13/Visit6 -> AS013_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[36/358] Patient16/Visit1 -> AS016_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[37/358] Patient16/Visit2 -> AS016_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[38/358] Patient16/Visit3 -> AS016_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[39/358] Patient16/Visit4 -> AS016_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[40/358] Patient16/Visit5 -> AS016_v05  native 512x512x28 @ 0.3516x0.3516x3.3000
+[41/358] Patient17/Visit1 -> AS017_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[42/358] Patient17/Visit2 -> AS017_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[43/358] Patient17/Visit3  SKIP (no axial T2)
+[44/358] Patient17/Visit4 -> AS017_v04  native 512x512x26 @ 0.3516x0.3516x3.3000
+[45/358] Patient17/Visit5 -> AS017_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[46/358] Patient18/Visit1 -> AS018_v01  native 256x256x26 @ 0.7812x0.7812x3.3000
+[47/358] Patient18/Visit2 -> AS018_v02  native 512x512x26 @ 0.3516x0.3516x3.3000
+[48/358] Patient18/Visit3 -> AS018_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[49/358] Patient18/Visit4 -> AS018_v04  native 448x448x30 @ 0.4018x0.4018x3.0000
+[50/358] Patient18/Visit5 -> AS018_v05  native 448x448x30 @ 0.4018x0.4018x3.0000
+[51/358] Patient20/Visit1 -> AS020_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[52/358] Patient20/Visit2 -> AS020_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[53/358] Patient20/Visit3 -> AS020_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[54/358] Patient20/Visit4 -> AS020_v04  native 448x448x30 @ 0.4018x0.4018x3.0000
+[55/358] Patient20/Visit5 -> AS020_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[56/358] Patient22/Visit1 -> AS022_v01  native 512x512x27 @ 0.3906x0.3906x3.4500
+[57/358] Patient22/Visit2 -> AS022_v02  native 512x512x27 @ 0.3516x0.3516x3.3000
+[58/358] Patient22/Visit3 -> AS022_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[59/358] Patient22/Visit4 -> AS022_v04  native 512x512x27 @ 0.3516x0.3516x3.3000
+[60/358] Patient22/Visit5 -> AS022_v05  native 512x512x24 @ 0.3906x0.3906x3.3000
+[61/358] Patient22/Visit6 -> AS022_v06  native 256x256x27 @ 0.7812x0.7813x3.3000
+[62/358] Patient23/Visit1 -> AS023_v01  native 512x512x27 @ 0.3516x0.3516x3.3000
+[63/358] Patient23/Visit2  SKIP (no axial T2)
+[64/358] Patient23/Visit3 -> AS023_v03  native 512x512x28 @ 0.3516x0.3516x3.3000
+[65/358] Patient27/Visit1 -> AS027_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[66/358] Patient27/Visit2 -> AS027_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[67/358] Patient27/Visit3  SKIP (no axial T2)
+[68/358] Patient27/Visit4 -> AS027_v04  native 512x512x27 @ 0.3906x0.3906x3.3000
+[69/358] Patient27/Visit5 -> AS027_v05  native 512x512x27 @ 0.3906x0.3906x3.3000
+[70/358] Patient27/Visit6 -> AS027_v06  native 512x512x27 @ 0.3906x0.3906x3.3000
+[71/358] Patient30/Visit1 -> AS030_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[72/358] Patient30/Visit2 -> AS030_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[73/358] Patient32/Visit1 -> AS032_v01  native 512x512x25 @ 0.3516x0.3516x3.3000
+[74/358] Patient32/Visit2  SKIP (no axial T2)
+[75/358] Patient32/Visit3  SKIP (no axial T2)
+[76/358] Patient32/Visit4 -> AS032_v04  native 512x512x28 @ 0.3906x0.3906x3.3000
+[77/358] Patient32/Visit5 -> AS032_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[78/358] Patient33/Visit1 -> AS033_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[79/358] Patient33/Visit2  SKIP (no axial T2)
+[80/358] Patient33/Visit3 -> AS033_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[81/358] Patient33/Visit4  SKIP (no axial T2)
+[82/358] Patient35/Visit1 -> AS035_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[83/358] Patient35/Visit2 -> AS035_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[84/358] Patient35/Visit3 -> AS035_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[85/358] Patient35/Visit4 -> AS035_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[86/358] Patient35/Visit5 -> AS035_v05  native 512x512x25 @ 0.3516x0.3516x3.3000
+[87/358] Patient35/Visit6 -> AS035_v06  native 512x512x23 @ 0.4102x0.4102x3.3000
+[88/358] Patient35/Visit7  SKIP (no axial T2)
+[89/358] Patient36/Visit1 -> AS036_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[90/358] Patient36/Visit2 -> AS036_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[91/358] Patient36/Visit3 -> AS036_v03  native 512x512x25 @ 0.3516x0.3516x3.3000
+[92/358] Patient36/Visit4 -> AS036_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[93/358] Patient36/Visit5  SKIP (no axial T2)
+[94/358] Patient36/Visit6  SKIP (no axial T2)
+[95/358] Patient36/Visit7  SKIP (no axial T2)
+[96/358] Patient38/Visit1 -> AS038_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[97/358] Patient38/Visit2 -> AS038_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[98/358] Patient38/Visit3 -> AS038_v03  native 512x512x27 @ 0.3906x0.3906x3.3000
+[99/358] Patient38/Visit4 -> AS038_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[100/358] Patient38/Visit5 -> AS038_v05  native 512x512x23 @ 0.3516x0.3516x3.3000
+[101/358] Patient38/Visit6 -> AS038_v06  native 512x512x25 @ 0.3516x0.3516x3.3000
+[102/358] Patient38/Visit7 -> AS038_v07  native 512x512x23 @ 0.3516x0.3516x3.3000
+[103/358] Patient38/Visit8  SKIP (no axial T2)
+[104/358] Patient38/Visit9 -> AS038_v09  native 512x512x23 @ 0.3516x0.3516x3.3000
+[105/358] Patient40/Visit1 -> AS040_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[106/358] Patient40/Visit2 -> AS040_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[107/358] Patient40/Visit3 -> AS040_v03  native 512x512x25 @ 0.3516x0.3516x3.3000
+[108/358] Patient40/Visit4 -> AS040_v04  native 256x256x27 @ 0.7813x0.7812x3.3000
+[109/358] Patient40/Visit5  SKIP (no axial T2)
+[110/358] Patient41/Visit1 -> AS041_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[111/358] Patient41/Visit2 -> AS041_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[112/358] Patient41/Visit3  SKIP (no axial T2)
+[113/358] Patient41/Visit4 -> AS041_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[114/358] Patient41/Visit5 -> AS041_v05  native 256x256x23 @ 0.7812x0.7812x3.3000
+[115/358] Patient41/Visit6  SKIP (no axial T2)
+[116/358] Patient42/Visit1 -> AS042_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[117/358] Patient42/Visit2 -> AS042_v02  native 512x512x24 @ 0.3809x0.3809x3.3000
+[118/358] Patient42/Visit3 -> AS042_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[119/358] Patient42/Visit4 -> AS042_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[120/358] Patient42/Visit5 -> AS042_v05  native 256x256x27 @ 0.7812x0.7813x3.3000
+[121/358] Patient42/Visit6 -> AS042_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[122/358] Patient43/Visit1 -> AS043_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[123/358] Patient43/Visit2 -> AS043_v02  native 320x320x25 @ 0.6250x0.6250x3.6000
+[124/358] Patient43/Visit3 -> AS043_v03  native 320x320x25 @ 0.6250x0.6250x3.6000
+[125/358] Patient43/Visit4 -> AS043_v04  native 320x320x25 @ 0.6250x0.6250x3.6000
+[126/358] Patient43/Visit5  SKIP (no axial T2)
+[127/358] Patient43/Visit6 -> AS043_v06  native 512x512x23 @ 0.3516x0.3516x3.3000
+[128/358] Patient43/Visit7 -> AS043_v07  native 512x512x23 @ 0.3516x0.3516x3.3000
+[129/358] Patient43/Visit8 -> AS043_v08  native 512x512x23 @ 0.3516x0.3516x3.3000
+[130/358] Patient43/Visit9 -> AS043_v09  native 512x512x23 @ 0.3906x0.3906x3.3000
+[131/358] Patient43/Visit10  SKIP (no axial T2)
+[132/358] Patient44/Visit1 -> AS044_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[133/358] Patient44/Visit2 -> AS044_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[134/358] Patient44/Visit3 -> AS044_v03  native 512x512x23 @ 0.3906x0.3906x3.3000
+[135/358] Patient44/Visit4 -> AS044_v04  native 512x512x27 @ 0.3906x0.3906x3.3000
+[136/358] Patient50/Visit1 -> AS050_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[137/358] Patient50/Visit2 -> AS050_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[138/358] Patient50/Visit3 -> AS050_v03  native 512x512x24 @ 0.3516x0.3516x3.3000
+[139/358] Patient50/Visit4 -> AS050_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[140/358] Patient50/Visit5 -> AS050_v05  native 256x256x23 @ 0.7813x0.7812x3.3000
+[141/358] Patient51/Visit1 -> AS051_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[142/358] Patient51/Visit2 -> AS051_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[143/358] Patient51/Visit3 -> AS051_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[144/358] Patient51/Visit4 -> AS051_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[145/358] Patient51/Visit5 -> AS051_v05  native 512x512x23 @ 0.3516x0.3516x3.3000
+[146/358] Patient53/Visit1 -> AS053_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[147/358] Patient53/Visit2 -> AS053_v02  native 512x512x30 @ 0.3516x0.3516x3.3000
+[148/358] Patient53/Visit3 -> AS053_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[149/358] Patient53/Visit4  SKIP (no axial T2)
+[150/358] Patient53/Visit5 -> AS053_v05  native 256x256x26 @ 0.7813x0.7813x3.5200
+[151/358] Patient55/Visit1 -> AS055_v01  native 512x512x25 @ 0.3516x0.3516x3.3000
+[152/358] Patient55/Visit2 -> AS055_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[153/358] Patient55/Visit3 -> AS055_v03  native 512x512x28 @ 0.3516x0.3516x3.3000
+[154/358] Patient56/Visit1 -> AS056_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[155/358] Patient56/Visit2 -> AS056_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[156/358] Patient56/Visit3  SKIP (no axial T2)
+[157/358] Patient56/Visit4 -> AS056_v04  native 512x512x33 @ 0.3516x0.3516x3.3000
+[158/358] Patient56/Visit5 -> AS056_v05  native 512x512x25 @ 0.3516x0.3516x3.3000
+[159/358] Patient57/Visit1 -> AS057_v01  native 256x256x23 @ 0.7031x0.7031x3.3000
+[160/358] Patient57/Visit2 -> AS057_v02  native 768x768x29 @ 0.2865x0.2865x5.5000
+[161/358] Patient57/Visit3 -> AS057_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[162/358] Patient57/Visit4 -> AS057_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[163/358] Patient57/Visit5  SKIP (no axial T2)
+[164/358] Patient59/Visit1 -> AS059_v01  native 512x512x25 @ 0.3906x0.3906x3.3000
+[165/358] Patient59/Visit2 -> AS059_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[166/358] Patient59/Visit3 -> AS059_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[167/358] Patient59/Visit4 -> AS059_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[168/358] Patient59/Visit5  SKIP (no axial T2)
+[169/358] Patient59/Visit6 -> AS059_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[170/358] Patient60/Visit1 -> AS060_v01  native 256x256x23 @ 0.7031x0.7031x3.3000
+[171/358] Patient60/Visit2 -> AS060_v02  native 512x512x28 @ 0.3516x0.3516x3.3000
+[172/358] Patient60/Visit3 -> AS060_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[173/358] Patient60/Visit4 -> AS060_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[174/358] Patient60/Visit5 -> AS060_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[175/358] Patient62/Visit1 -> AS062_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[176/358] Patient62/Visit2  SKIP (no axial T2)
+[177/358] Patient62/Visit3  SKIP (no axial T2)
+[178/358] Patient62/Visit4 -> AS062_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[179/358] Patient62/Visit5 -> AS062_v05  native 512x512x25 @ 0.3906x0.3906x3.3000
+[180/358] Patient62/Visit6 -> AS062_v06  native 256x256x26 @ 0.7813x0.7812x3.3000
+[181/358] Patient62/Visit7 -> AS062_v07  native 512x512x27 @ 0.3906x0.3906x3.3000
+[182/358] Patient63/Visit1 -> AS063_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[183/358] Patient63/Visit2 -> AS063_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[184/358] Patient67/Visit1 -> AS067_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[185/358] Patient67/Visit2 -> AS067_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[186/358] Patient67/Visit3 -> AS067_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[187/358] Patient67/Visit4  SKIP (no axial T2)
+[188/358] Patient67/Visit5 -> AS067_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[189/358] Patient67/Visit6 -> AS067_v06  native 512x512x25 @ 0.3906x0.3906x3.3000
+[190/358] Patient67/Visit7 -> AS067_v07  native 512x512x27 @ 0.3906x0.3906x3.3000
+[191/358] Patient68/Visit1 -> AS068_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[192/358] Patient68/Visit2 -> AS068_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[193/358] Patient68/Visit3 -> AS068_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[194/358] Patient68/Visit4 -> AS068_v04  native 256x256x23 @ 0.7813x0.7812x3.3000
+[195/358] Patient68/Visit5 -> AS068_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[196/358] Patient68/Visit6 -> AS068_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[197/358] Patient69/Visit1 -> AS069_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[198/358] Patient69/Visit2  SKIP (no axial T2)
+[199/358] Patient69/Visit3  SKIP (no axial T2)
+[200/358] Patient69/Visit4 -> AS069_v04  native 512x512x26 @ 0.3516x0.3516x3.3000
+[201/358] Patient70/Visit1 -> AS070_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[202/358] Patient70/Visit2 -> AS070_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[203/358] Patient70/Visit3 -> AS070_v03  native 512x512x25 @ 0.3906x0.3906x3.3000
+[204/358] Patient70/Visit4 -> AS070_v04  native 512x512x30 @ 0.3906x0.3906x3.3000
+[205/358] Patient70/Visit5 -> AS070_v05  native 512x512x29 @ 0.3906x0.3906x3.3000
+[206/358] Patient71/Visit1 -> AS071_v01  native 512x512x25 @ 0.3516x0.3516x3.3000
+[207/358] Patient71/Visit2 -> AS071_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[208/358] Patient72/Visit1 -> AS072_v01  native 512x512x27 @ 0.3906x0.3906x3.3000
+[209/358] Patient72/Visit2 -> AS072_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[210/358] Patient73/Visit1 -> AS073_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[211/358] Patient73/Visit2 -> AS073_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[212/358] Patient75/Visit1 -> AS075_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[213/358] Patient75/Visit2 -> AS075_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[214/358] Patient76/Visit1 -> AS076_v01  native 512x512x28 @ 0.3906x0.3906x3.3000
+[215/358] Patient76/Visit2 -> AS076_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[216/358] Patient76/Visit3  SKIP (no axial T2)
+[217/358] Patient76/Visit4 -> AS076_v04  native 512x512x30 @ 0.3516x0.3516x3.3000
+[218/358] Patient76/Visit5 -> AS076_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[219/358] Patient78/Visit1 -> AS078_v01  native 256x256x23 @ 0.7031x0.7031x3.3000
+[220/358] Patient78/Visit2 -> AS078_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[221/358] Patient78/Visit3 -> AS078_v03  native 512x512x25 @ 0.3516x0.3516x3.3000
+[222/358] Patient78/Visit4  SKIP (no axial T2)
+[223/358] Patient79/Visit1 -> AS079_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[224/358] Patient79/Visit2 -> AS079_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[225/358] Patient79/Visit3  SKIP (no axial T2)
+[226/358] Patient79/Visit4 -> AS079_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[227/358] Patient79/Visit5 -> AS079_v05  native 512x512x25 @ 0.3516x0.3516x3.3000
+[228/358] Patient79/Visit6 -> AS079_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[229/358] Patient79/Visit7 -> AS079_v07  native 256x256x23 @ 0.7813x0.7812x3.3000
+[230/358] Patient79/Visit8 -> AS079_v08  native 512x512x23 @ 0.3906x0.3906x3.3000
+[231/358] Patient79/Visit9 -> AS079_v09  native 512x512x25 @ 0.3906x0.3906x3.3000
+[232/358] Patient80/Visit1 -> AS080_v01  native 512x512x28 @ 0.3906x0.3906x3.3000
+[233/358] Patient80/Visit2 -> AS080_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[234/358] Patient80/Visit3  SKIP (no axial T2)
+[235/358] Patient81/Visit1 -> AS081_v01  native 512x512x28 @ 0.3906x0.3906x3.3000
+[236/358] Patient81/Visit2 -> AS081_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[237/358] Patient81/Visit3  SKIP (no axial T2)
+[238/358] Patient81/Visit4 -> AS081_v04  native 512x512x30 @ 0.3516x0.3516x3.3000
+[239/358] Patient81/Visit5 -> AS081_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[240/358] Patient82/Visit1 -> AS082_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[241/358] Patient82/Visit2  SKIP (no axial T2)
+[242/358] Patient82/Visit3 -> AS082_v03  native 512x512x25 @ 0.3516x0.3516x3.3000
+[243/358] Patient82/Visit4 -> AS082_v04  native 256x256x23 @ 0.7031x0.7031x3.3000
+[244/358] Patient82/Visit5 -> AS082_v05  native 256x256x24 @ 0.7813x0.7812x3.3000
+[245/358] Patient82/Visit6 -> AS082_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[246/358] Patient83/Visit1 -> AS083_v01  native 320x320x25 @ 0.6250x0.6250x3.6000
+[247/358] Patient83/Visit2 -> AS083_v02  native 320x320x25 @ 0.6250x0.6250x3.6000
+[248/358] Patient83/Visit3 -> AS083_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[249/358] Patient83/Visit4 -> AS083_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[250/358] Patient83/Visit5 -> AS083_v05  native 256x256x25 @ 0.7812x0.7812x3.3000
+[251/358] Patient83/Visit6 -> AS083_v06  native 512x512x25 @ 0.3906x0.3906x3.3000
+[252/358] Patient83/Visit7 -> AS083_v07  native 512x512x23 @ 0.3906x0.3906x3.3000
+[253/358] Patient86/Visit1 -> AS086_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[254/358] Patient86/Visit2 -> AS086_v02  native 512x512x26 @ 0.3516x0.3516x3.3000
+[255/358] Patient88/Visit1 -> AS088_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[256/358] Patient88/Visit2  SKIP (no axial T2)
+[257/358] Patient88/Visit3 -> AS088_v03  native 512x512x30 @ 0.3516x0.3516x3.3000
+[258/358] Patient88/Visit4 -> AS088_v04  native 256x256x25 @ 0.7813x0.7813x3.3000
+[259/358] Patient99/Visit1 -> AS099_v01  native 240x320x30 @ 0.6250x0.6250x3.9000
+[260/358] Patient99/Visit2 -> AS099_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[261/358] Patient101/Visit1 -> AS101_v01  native 256x256x23 @ 0.7813x0.7812x3.3000
+[262/358] Patient101/Visit2 -> AS101_v02  native 256x256x23 @ 0.7812x0.7813x3.3000
+[263/358] Patient101/Visit3 -> AS101_v03  native 512x512x23 @ 0.3906x0.3906x3.3000
+[264/358] Patient102/Visit1 -> AS102_v01  native 512x512x27 @ 0.3516x0.3516x3.3000
+[265/358] Patient102/Visit2 -> AS102_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[266/358] Patient102/Visit3 -> AS102_v03  native 256x256x25 @ 0.7813x0.7812x3.3000
+[267/358] Patient102/Visit4 -> AS102_v04  native 512x512x27 @ 0.3906x0.3906x3.3000
+[268/358] Patient104/Visit1 -> AS104_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[269/358] Patient104/Visit2 -> AS104_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[270/358] Patient104/Visit3 -> AS104_v03  native 512x512x23 @ 0.3906x0.3906x3.3000
+[271/358] Patient105/Visit1 -> AS105_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[272/358] Patient105/Visit2 -> AS105_v02  native 256x256x23 @ 0.7812x0.7812x3.3000
+[273/358] Patient105/Visit3 -> AS105_v03  native 512x512x23 @ 0.3906x0.3906x3.3000
+[274/358] Patient108/Visit1 -> AS108_v01  native 512x512x30 @ 0.3906x0.3906x3.3000
+[275/358] Patient108/Visit2 -> AS108_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[276/358] Patient108/Visit3 -> AS108_v03  native 512x512x29 @ 0.4102x0.4102x3.3000
+[277/358] Patient109/Visit1 -> AS109_v01  native 512x512x29 @ 0.3516x0.3516x3.0000
+[278/358] Patient109/Visit2 -> AS109_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[279/358] Patient109/Visit3 -> AS109_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[280/358] Patient109/Visit4 -> AS109_v04  native 512x512x27 @ 0.3906x0.3906x3.3000
+[281/358] Patient109/Visit5 -> AS109_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[282/358] Patient109/Visit6 -> AS109_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[283/358] Patient110/Visit1 -> AS110_v01  native 512x512x30 @ 0.3906x0.3906x3.3000
+[284/358] Patient110/Visit2 -> AS110_v02  native 512x512x26 @ 0.3906x0.3906x3.3000
+[285/358] Patient111/Visit1 -> AS111_v01  native 512x512x25 @ 0.3906x0.3906x3.3000
+[286/358] Patient111/Visit2 -> AS111_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[287/358] Patient111/Visit3 -> AS111_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[288/358] Patient111/Visit4 -> AS111_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[289/358] Patient111/Visit5  SKIP (no axial T2)
+[290/358] Patient111/Visit6 -> AS111_v06  native 512x512x25 @ 0.3516x0.3516x3.3000
+[291/358] Patient111/Visit7 -> AS111_v07  native 512x512x27 @ 0.3516x0.3516x3.3000
+[292/358] Patient111/Visit8 -> AS111_v08  native 256x256x26 @ 0.7813x0.7812x3.3000
+[293/358] Patient111/Visit9  SKIP (no axial T2)
+[294/358] Patient111/Visit10 -> AS111_v10  native 512x512x27 @ 0.3906x0.3906x3.3000
+[295/358] Patient112/Visit1 -> AS112_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[296/358] Patient112/Visit2 -> AS112_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[297/358] Patient112/Visit3 -> AS112_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[298/358] Patient112/Visit4  SKIP (no axial T2)
+[299/358] Patient112/Visit5 -> AS112_v05  native 512x512x23 @ 0.3516x0.3516x3.3000
+[300/358] Patient113/Visit1 -> AS113_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[301/358] Patient113/Visit2 -> AS113_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[302/358] Patient113/Visit3 -> AS113_v03  native 512x512x26 @ 0.3516x0.3516x3.3000
+[303/358] Patient114/Visit1 -> AS114_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[304/358] Patient114/Visit2 -> AS114_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[305/358] Patient114/Visit3 -> AS114_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[306/358] Patient114/Visit4 -> AS114_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[307/358] Patient114/Visit5 -> AS114_v05  native 512x512x25 @ 0.3516x0.3516x3.3000
+[308/358] Patient114/Visit6 -> AS114_v06  native 512x512x23 @ 0.3516x0.3516x3.3000
+[309/358] Patient114/Visit7 -> AS114_v07  native 512x512x25 @ 0.3516x0.3516x3.3000
+[310/358] Patient114/Visit8 -> AS114_v08  native 512x512x25 @ 0.3516x0.3516x3.3000
+[311/358] Patient114/Visit9  SKIP (no axial T2)
+[312/358] Patient114/Visit10 -> AS114_v10  native 256x256x25 @ 0.7813x0.7812x3.3000
+[313/358] Patient114/Visit11 -> AS114_v11  native 512x512x30 @ 0.3906x0.3906x3.3000
+[314/358] Patient115/Visit1 -> AS115_v01  native 512x512x30 @ 0.3906x0.3906x3.3000
+[315/358] Patient115/Visit2 -> AS115_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[316/358] Patient116/Visit1 -> AS116_v01  native 512x512x28 @ 0.3516x0.3516x3.3000
+[317/358] Patient116/Visit2 -> AS116_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[318/358] Patient116/Visit3  SKIP (no axial T2)
+[319/358] Patient116/Visit4 -> AS116_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[320/358] Patient116/Visit5 -> AS116_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[321/358] Patient117/Visit1 -> AS117_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[322/358] Patient117/Visit2 -> AS117_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[323/358] Patient117/Visit3  SKIP (no axial T2)
+[324/358] Patient117/Visit4  SKIP (no axial T2)
+[325/358] Patient117/Visit5 -> AS117_v05  native 512x512x27 @ 0.3906x0.3906x3.3000
+[326/358] Patient118/Visit1 -> AS118_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[327/358] Patient118/Visit2 -> AS118_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[328/358] Patient118/Visit3 -> AS118_v03  native 512x512x23 @ 0.3906x0.3906x3.3000
+[329/358] Patient122/Visit1 -> AS122_v01  native 512x512x27 @ 0.3906x0.3906x3.3000
+[330/358] Patient122/Visit2 -> AS122_v02  native 512x512x29 @ 0.3516x0.3516x3.3000
+[331/358] Patient122/Visit3 -> AS122_v03  native 512x512x25 @ 0.3516x0.3516x3.3000
+[332/358] Patient122/Visit4 -> AS122_v04  native 512x512x31 @ 0.3516x0.3516x3.3000
+[333/358] Patient122/Visit5 -> AS122_v05  native 256x256x23 @ 0.8594x0.8594x3.3000
+[334/358] Patient124/Visit1 -> AS124_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[335/358] Patient124/Visit2 -> AS124_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[336/358] Patient124/Visit3 -> AS124_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[337/358] Patient125/Visit1 -> AS125_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[338/358] Patient125/Visit2 -> AS125_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[339/358] Patient125/Visit3 -> AS125_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[340/358] Patient125/Visit4 -> AS125_v04  native 512x512x23 @ 0.3906x0.3906x3.3000
+[341/358] Patient126/Visit1 -> AS126_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[342/358] Patient126/Visit2 -> AS126_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[343/358] Patient126/Visit3 -> AS126_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[344/358] Patient126/Visit4 -> AS126_v04  native 256x256x26 @ 0.7031x0.7031x3.3000
+[345/358] Patient126/Visit5 -> AS126_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[346/358] Patient126/Visit6  SKIP (no axial T2)
+[347/358] Patient127/Visit1 -> AS127_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[348/358] Patient127/Visit2 -> AS127_v02  native 512x512x25 @ 0.4102x0.4102x3.3000
+[349/358] Patient127/Visit3 -> AS127_v03  native 512x512x24 @ 0.3516x0.3516x3.3000
+[350/358] Patient127/Visit4 -> AS127_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[351/358] Patient127/Visit5 -> AS127_v05  native 512x512x27 @ 0.3906x0.3906x3.3000
+[352/358] Patient127/Visit6 -> AS127_v06  native 512x512x29 @ 0.3906x0.3906x3.3000
+[353/358] Patient127/Visit7  SKIP (no axial T2)
+[354/358] Patient137/Visit1 -> AS137_v01  native 512x512x32 @ 0.3516x0.3516x3.3000
+[355/358] Patient137/Visit2 -> AS137_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[356/358] Patient137/Visit3 -> AS137_v03  native 256x256x23 @ 0.7813x0.7812x3.3000
+[357/358] Patient138/Visit1 -> AS138_v01  native 320x288x88 @ 0.8125x0.8125x0.8000
+[358/358] Patient138/Visit2 -> AS138_v02  native 320x288x96 @ 0.8125x0.8125x0.8000
+Done. 316 scans from 76 patients written; 42 visits skipped (see skipped.csv).

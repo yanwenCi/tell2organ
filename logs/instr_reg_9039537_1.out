@@ -1,0 +1,2 @@
+=== train runs_reg/instruct_v2/seed1
+[2026-12-02T22:56:41.504] error: *** JOB 9039724 ON nid010290 CANCELLED AT 2026-12-02T22:56:41 DUE to SIGNAL Terminated ***

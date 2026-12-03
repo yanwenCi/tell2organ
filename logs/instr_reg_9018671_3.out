@@ -1,0 +1,108 @@
+=== train runs_reg/instruct_gtcond/seed0
+[train] 472 cases
+[valid] 60 cases
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg_instruct.py:164: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/100 p_parsed=0.00 loss=2.1412 seg=0.5707 sim=-0.0778 bend=0.2994 epe=3.8882 rigid=0.3342 parse=0.6259 n_clauses=2.2161
+epoch 2/100 p_parsed=0.00 loss=1.4553 seg=0.5818 sim=-0.0710 bend=0.0233 epe=3.8188 rigid=0.0105 parse=0.5289 n_clauses=2.2627
+epoch 3/100 p_parsed=0.00 loss=1.3448 seg=0.5764 sim=-0.0744 bend=0.0072 epe=3.9280 rigid=0.0021 parse=0.4406 n_clauses=2.2267
+epoch 4/100 p_parsed=0.00 loss=1.2731 seg=0.5819 sim=-0.0740 bend=0.0042 epe=3.6861 rigid=0.0009 parse=0.3915 n_clauses=2.1737
+epoch 5/100 p_parsed=0.00 loss=1.2173 seg=0.5694 sim=-0.0793 bend=0.0030 epe=3.8106 rigid=0.0007 parse=0.3424 n_clauses=2.0869 | val none: Dice 0.5496 prostate-rigid-RMS 0.011mm prigid: Dice 0.5496 prostate-rigid-RMS 0.011mm | held-out parse exact deform=0.000 prior=0.800 trust=0.000 (best)
+epoch 6/100 p_parsed=0.00 loss=1.1878 seg=0.5770 sim=-0.0791 bend=0.0024 epe=3.7430 rigid=0.0007 parse=0.3125 n_clauses=2.2225
+epoch 7/100 p_parsed=0.00 loss=1.1683 seg=0.5919 sim=-0.0766 bend=0.0021 epe=3.6037 rigid=0.0032 parse=0.2873 n_clauses=2.3411
+epoch 8/100 p_parsed=0.00 loss=1.1365 seg=0.5813 sim=-0.0752 bend=0.0039 epe=3.7393 rigid=0.0021 parse=0.2504 n_clauses=2.2097
+epoch 9/100 p_parsed=0.00 loss=1.1096 seg=0.5797 sim=-0.0750 bend=0.0021 epe=3.7340 rigid=0.0005 parse=0.2288 n_clauses=2.1970
+epoch 10/100 p_parsed=0.00 loss=1.0691 seg=0.5684 sim=-0.0826 bend=0.0019 epe=3.7851 rigid=0.0010 parse=0.2018 n_clauses=2.2521 | val none: Dice 0.5466 prostate-rigid-RMS 0.009mm prigid: Dice 0.5466 prostate-rigid-RMS 0.008mm | held-out parse exact deform=0.000 prior=0.822 trust=0.000
+epoch 11/100 p_parsed=0.00 loss=1.0628 seg=0.5737 sim=-0.0808 bend=0.0024 epe=3.9129 rigid=0.0014 parse=0.1748 n_clauses=2.1822
+epoch 12/100 p_parsed=0.00 loss=1.0376 seg=0.5775 sim=-0.0802 bend=0.0018 epe=3.8550 rigid=0.0009 parse=0.1521 n_clauses=2.2903
+epoch 13/100 p_parsed=0.00 loss=1.0277 seg=0.5745 sim=-0.0799 bend=0.0014 epe=4.0075 rigid=0.0004 parse=0.1306 n_clauses=2.2839
+epoch 14/100 p_parsed=0.00 loss=1.0248 seg=0.5695 sim=-0.0778 bend=0.0010 epe=4.2623 rigid=0.0003 parse=0.1056 n_clauses=2.1441
+epoch 15/100 p_parsed=0.00 loss=0.9913 seg=0.5639 sim=-0.0783 bend=0.0009 epe=4.0919 rigid=0.0091 parse=0.0865 n_clauses=2.1165 | val none: Dice 0.5487 prostate-rigid-RMS 0.004mm prigid: Dice 0.5487 prostate-rigid-RMS 0.004mm | held-out parse exact deform=0.308 prior=0.867 trust=0.014
+epoch 16/100 p_parsed=0.00 loss=0.9682 seg=0.5799 sim=-0.0777 bend=0.0008 epe=3.8978 rigid=0.0001 parse=0.0753 n_clauses=2.1123
+epoch 17/100 p_parsed=0.00 loss=0.9387 seg=0.5740 sim=-0.0843 bend=0.0008 epe=3.8736 rigid=0.0004 parse=0.0604 n_clauses=2.2288
+epoch 18/100 p_parsed=0.00 loss=0.9596 seg=0.5818 sim=-0.0754 bend=0.0006 epe=4.0109 rigid=0.0001 parse=0.0514 n_clauses=2.1610
+epoch 19/100 p_parsed=0.00 loss=0.9343 seg=0.5895 sim=-0.0745 bend=0.0007 epe=3.7371 rigid=0.0001 parse=0.0448 n_clauses=2.0911
+epoch 20/100 p_parsed=0.00 loss=0.9199 seg=0.5785 sim=-0.0783 bend=0.0008 epe=3.8249 rigid=0.0003 parse=0.0361 n_clauses=2.0996 | val none: Dice 0.5461 prostate-rigid-RMS 0.004mm prigid: Dice 0.5461 prostate-rigid-RMS 0.004mm | held-out parse exact deform=0.527 prior=0.822 trust=0.139
+epoch 21/100 p_parsed=0.00 loss=0.9171 seg=0.5767 sim=-0.0755 bend=0.0007 epe=3.8422 rigid=0.0001 parse=0.0309 n_clauses=2.1208
+epoch 22/100 p_parsed=0.00 loss=0.9275 seg=0.5675 sim=-0.0817 bend=0.0007 epe=4.1388 rigid=0.0010 parse=0.0261 n_clauses=2.1271
+epoch 23/100 p_parsed=0.00 loss=0.9186 seg=0.5666 sim=-0.0806 bend=0.0005 epe=4.0768 rigid=0.0002 parse=0.0242 n_clauses=2.2119
+epoch 24/100 p_parsed=0.00 loss=0.8925 seg=0.5878 sim=-0.0800 bend=0.0006 epe=3.4710 rigid=0.0162 parse=0.0208 n_clauses=2.2733
+epoch 25/100 p_parsed=0.00 loss=0.9179 seg=0.5726 sim=-0.0773 bend=0.0006 epe=4.0289 rigid=0.0003 parse=0.0188 n_clauses=2.1525 | val none: Dice 0.5488 prostate-rigid-RMS 0.004mm prigid: Dice 0.5488 prostate-rigid-RMS 0.004mm | held-out parse exact deform=0.607 prior=0.800 trust=0.403
+epoch 26/100 p_parsed=0.00 loss=0.9245 seg=0.5708 sim=-0.0798 bend=0.0010 epe=4.1446 rigid=0.0011 parse=0.0169 n_clauses=2.1695
+epoch 27/100 p_parsed=0.00 loss=0.8936 seg=0.5779 sim=-0.0749 bend=0.0005 epe=3.7479 rigid=0.0002 parse=0.0151 n_clauses=2.2903
+epoch 28/100 p_parsed=0.00 loss=0.8936 seg=0.5772 sim=-0.0782 bend=0.0005 epe=3.7852 rigid=0.0014 parse=0.0141 n_clauses=2.0932
+epoch 29/100 p_parsed=0.00 loss=0.8735 seg=0.5778 sim=-0.0768 bend=0.0005 epe=3.5890 rigid=0.0001 parse=0.0129 n_clauses=2.2267
+epoch 30/100 p_parsed=0.00 loss=0.9090 seg=0.5780 sim=-0.0782 bend=0.0004 epe=3.9420 rigid=0.0001 parse=0.0143 n_clauses=2.2055 | val none: Dice 0.5464 prostate-rigid-RMS 0.003mm prigid: Dice 0.5464 prostate-rigid-RMS 0.003mm | held-out parse exact deform=0.692 prior=0.800 trust=0.486
+epoch 31/100 p_parsed=0.00 loss=0.9032 seg=0.5815 sim=-0.0807 bend=0.0004 epe=3.9024 rigid=0.0007 parse=0.0110 n_clauses=2.1081
+epoch 32/100 p_parsed=0.00 loss=0.8839 seg=0.5800 sim=-0.0761 bend=0.0004 epe=3.6829 rigid=0.0004 parse=0.0109 n_clauses=2.2140
+epoch 33/100 p_parsed=0.00 loss=0.8910 seg=0.5776 sim=-0.0786 bend=0.0004 epe=3.8117 rigid=0.0001 parse=0.0103 n_clauses=2.0530
+epoch 34/100 p_parsed=0.00 loss=0.8923 seg=0.5716 sim=-0.0796 bend=0.0004 epe=3.8967 rigid=0.0002 parse=0.0102 n_clauses=2.2034
+epoch 35/100 p_parsed=0.00 loss=0.8807 seg=0.5855 sim=-0.0825 bend=0.0003 epe=3.6757 rigid=0.0001 parse=0.0098 n_clauses=2.1335 | val none: Dice 0.5475 prostate-rigid-RMS 0.005mm prigid: Dice 0.5476 prostate-rigid-RMS 0.004mm | held-out parse exact deform=0.697 prior=0.822 trust=0.542
+epoch 36/100 p_parsed=0.00 loss=nan seg=0.5822 sim=-0.0770 bend=nan epe=3.7735 rigid=nan parse=0.0099 n_clauses=2.3432
+epoch 37/100 p_parsed=0.00 loss=nan seg=0.5787 sim=-0.0786 bend=nan epe=nan rigid=nan parse=0.0087 n_clauses=2.2309
+epoch 38/100 p_parsed=0.00 loss=nan seg=0.5802 sim=-0.0765 bend=nan epe=3.6983 rigid=nan parse=0.0097 n_clauses=2.0975
+epoch 39/100 p_parsed=0.00 loss=nan seg=0.5814 sim=-0.0825 bend=nan epe=nan rigid=nan parse=0.0084 n_clauses=2.1716
+epoch 40/100 p_parsed=0.00 loss=nan seg=0.5830 sim=-0.0789 bend=nan epe=nan rigid=nan parse=0.0082 n_clauses=2.2203 | val none: Dice 0.5338 prostate-rigid-RMS 0.030mm prigid: Dice 0.5338 prostate-rigid-RMS 0.030mm | held-out parse exact deform=0.741 prior=0.778 trust=0.583
+epoch 41/100 p_parsed=0.00 loss=nan seg=0.5954 sim=-0.0753 bend=nan epe=nan rigid=nan parse=0.0085 n_clauses=2.1186
+epoch 42/100 p_parsed=0.00 loss=nan seg=0.6036 sim=-0.0738 bend=nan epe=nan rigid=nan parse=0.0086 n_clauses=2.2394
+epoch 43/100 p_parsed=0.00 loss=nan seg=0.5856 sim=-0.0790 bend=nan epe=nan rigid=nan parse=0.0084 n_clauses=2.2924
+epoch 44/100 p_parsed=0.00 loss=nan seg=0.5899 sim=-0.0754 bend=nan epe=nan rigid=nan parse=0.0087 n_clauses=2.2754
+epoch 45/100 p_parsed=0.00 loss=nan seg=0.5998 sim=-0.0776 bend=nan epe=nan rigid=nan parse=0.0086 n_clauses=2.3051 | val none: Dice 0.5351 prostate-rigid-RMS 0.030mm prigid: Dice 0.5350 prostate-rigid-RMS 0.030mm | held-out parse exact deform=0.736 prior=0.800 trust=0.583
+epoch 46/100 p_parsed=0.00 loss=nan seg=0.5908 sim=-0.0774 bend=nan epe=nan rigid=nan parse=0.0086 n_clauses=2.1907
+epoch 47/100 p_parsed=0.00 loss=nan seg=0.6049 sim=-0.0768 bend=nan epe=nan rigid=nan parse=0.0086 n_clauses=2.1886
+epoch 48/100 p_parsed=0.00 loss=nan seg=0.6032 sim=-0.0725 bend=nan epe=nan rigid=nan parse=0.0085 n_clauses=2.0572
+epoch 49/100 p_parsed=0.00 loss=nan seg=0.5805 sim=-0.0789 bend=nan epe=nan rigid=nan parse=0.0086 n_clauses=2.1017
+epoch 50/100 p_parsed=0.00 loss=nan seg=0.9493 sim=-0.0097 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1928 | val none: Dice 0.0000 prostate-rigid-RMS nanmm prigid: Dice 0.0000 prostate-rigid-RMS nanmm | held-out parse exact deform=0.000 prior=0.000 trust=0.000
+epoch 51/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2182
+epoch 52/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1674
+epoch 53/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2331
+epoch 54/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2733
+epoch 55/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2415 | val none: Dice 0.0000 prostate-rigid-RMS nanmm prigid: Dice 0.0000 prostate-rigid-RMS nanmm | held-out parse exact deform=0.000 prior=0.000 trust=0.000
+epoch 56/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2775
+epoch 57/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2860
+epoch 58/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1716
+epoch 59/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1716
+epoch 60/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1038 | val none: Dice 0.0000 prostate-rigid-RMS nanmm prigid: Dice 0.0000 prostate-rigid-RMS nanmm | held-out parse exact deform=0.000 prior=0.000 trust=0.000
+epoch 61/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2669
+epoch 62/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1864
+epoch 63/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2182
+epoch 64/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2564
+epoch 65/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1589 | val none: Dice 0.0000 prostate-rigid-RMS nanmm prigid: Dice 0.0000 prostate-rigid-RMS nanmm | held-out parse exact deform=0.000 prior=0.000 trust=0.000
+epoch 66/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.0847
+epoch 67/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2119
+epoch 68/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2860
+epoch 69/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2542
+epoch 70/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1843 | val none: Dice 0.0000 prostate-rigid-RMS nanmm prigid: Dice 0.0000 prostate-rigid-RMS nanmm | held-out parse exact deform=0.000 prior=0.000 trust=0.000
+epoch 71/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1610
+epoch 72/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2627
+epoch 73/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1271
+epoch 74/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1102
+epoch 75/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.3750 | val none: Dice 0.0000 prostate-rigid-RMS nanmm prigid: Dice 0.0000 prostate-rigid-RMS nanmm | held-out parse exact deform=0.000 prior=0.000 trust=0.000
+epoch 76/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2775
+epoch 77/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1165
+epoch 78/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1716
+epoch 79/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1017
+epoch 80/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.0953 | val none: Dice 0.0000 prostate-rigid-RMS nanmm prigid: Dice 0.0000 prostate-rigid-RMS nanmm | held-out parse exact deform=0.000 prior=0.000 trust=0.000
+epoch 81/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1292
+epoch 82/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1038
+epoch 83/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2818
+epoch 84/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1653
+epoch 85/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2669 | val none: Dice 0.0000 prostate-rigid-RMS nanmm prigid: Dice 0.0000 prostate-rigid-RMS nanmm | held-out parse exact deform=0.000 prior=0.000 trust=0.000
+epoch 86/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.3051
+epoch 87/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.0614
+epoch 88/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1504
+epoch 89/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1970
+epoch 90/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.0890 | val none: Dice 0.0000 prostate-rigid-RMS nanmm prigid: Dice 0.0000 prostate-rigid-RMS nanmm | held-out parse exact deform=0.000 prior=0.000 trust=0.000
+epoch 91/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2140
+epoch 92/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.0678
+epoch 93/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.0530
+epoch 94/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1250
+epoch 95/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2267 | val none: Dice 0.0000 prostate-rigid-RMS nanmm prigid: Dice 0.0000 prostate-rigid-RMS nanmm | held-out parse exact deform=0.000 prior=0.000 trust=0.000
+epoch 96/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1462
+epoch 97/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.2076
+epoch 98/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.3242
+epoch 99/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1038
+epoch 100/100 p_parsed=0.00 loss=nan seg=1.0000 sim=-0.0000 bend=nan epe=nan rigid=nan parse=nan n_clauses=2.1758 | val none: Dice 0.0000 prostate-rigid-RMS nanmm prigid: Dice 0.0000 prostate-rigid-RMS nanmm | held-out parse exact deform=0.000 prior=0.000 trust=0.000
+Done. best val Dice (mean over ['none', 'prigid']) = 0.5496

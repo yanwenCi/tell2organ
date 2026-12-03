@@ -1,0 +1,44 @@
+# Data folders
+data/
+dataset/
+datasets/
+data_interpolated/
+data_longitudinal/
+banks/
+
+# PyCharm
+.idea/
+
+
+# Medical image data
+*.nii
+*.nii.gz
+*.nrrd
+*.mha
+*.dcm
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Experiment outputs
+checkpoint/
+outputs/
+
+# OS files
+.DS_Store
+Thumbs.db
+# experiment outputs
+runs/
+runs_reg/
+banks/
+splits/*.json
+toy*/
+longitudinal/

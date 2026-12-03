@@ -1,0 +1,59 @@
+device=cuda
+[train] 472 cases
+[valid] 60 cases
+Loaded 59/63 tensors from runs/mc/seed0/best.pt
+  not loaded (new/shape mismatch): ['model.2.0.conv.bias', 'model.2.0.conv.weight', 'model.2.1.conv.unit0.conv.bias', 'model.2.1.conv.unit0.conv.weight']
+Param groups: loaded=4,804,641 @ 1e-05, new=154,801 @ 0.0001
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_seg.py:183: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/50 loss 1.0059
+epoch 2/50 loss 0.9007
+epoch 3/50 loss 0.8988
+epoch 4/50 loss 0.8974
+epoch 5/50 loss 0.8830 | val Dice 0.1577  (best)
+epoch 6/50 loss 0.8954
+epoch 7/50 loss 0.8971
+epoch 8/50 loss 0.8835
+epoch 9/50 loss 0.8892
+epoch 10/50 loss 0.8970 | val Dice 0.1538
+epoch 11/50 loss 0.8901
+epoch 12/50 loss 0.8946
+epoch 13/50 loss 0.8960
+epoch 14/50 loss 0.8852
+epoch 15/50 loss 0.8939 | val Dice 0.1583  (best)
+epoch 16/50 loss 0.8891
+epoch 17/50 loss 0.9024
+epoch 18/50 loss 0.8925
+epoch 19/50 loss 0.8866
+epoch 20/50 loss 0.8917 | val Dice 0.1615  (best)
+epoch 21/50 loss 0.8887
+epoch 22/50 loss 0.8933
+epoch 23/50 loss 0.8839
+epoch 24/50 loss 0.8908
+epoch 25/50 loss 0.8903 | val Dice 0.1597
+epoch 26/50 loss 0.8797
+epoch 27/50 loss 0.8907
+epoch 28/50 loss 0.8859
+epoch 29/50 loss 0.8892
+epoch 30/50 loss 0.8864 | val Dice 0.1651  (best)
+epoch 31/50 loss 0.9003
+epoch 32/50 loss 0.8857
+epoch 33/50 loss 0.8871
+epoch 34/50 loss 0.8823
+epoch 35/50 loss 0.8795 | val Dice 0.1592
+epoch 36/50 loss 0.8819
+epoch 37/50 loss 0.8817
+epoch 38/50 loss 0.8905
+epoch 39/50 loss 0.8883
+epoch 40/50 loss 0.8855 | val Dice 0.1565
+epoch 41/50 loss 0.8882
+epoch 42/50 loss 0.8808
+epoch 43/50 loss 0.8838
+epoch 44/50 loss 0.8865
+epoch 45/50 loss 0.8839 | val Dice 0.1737  (best)
+epoch 46/50 loss 0.8894
+epoch 47/50 loss 0.8779
+epoch 48/50 loss 0.8901
+epoch 49/50 loss 0.8824
+epoch 50/50 loss 0.8826 | val Dice 0.1699
+Done. best val mean foreground Dice = 0.1737

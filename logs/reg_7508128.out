@@ -1,0 +1,53 @@
+skip runs_reg/text_lam08/seed0 (done)
+=== train runs_reg/text_lam08/seed1
+[train] 472 cases
+[valid] 60 cases
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg.py:102: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/100 loss=0.7736 seg=0.5198 sim=-0.1274 bend=0.1821 epe=1.9909
+epoch 2/100 loss=0.5773 seg=0.4880 sim=-0.1337 bend=0.0159 epe=2.0720
+epoch 3/100 loss=0.5752 seg=0.5015 sim=-0.1321 bend=0.0070 epe=1.9869
+epoch 4/100 loss=0.5673 seg=0.4833 sim=-0.1387 bend=0.0055 epe=2.1718
+epoch 5/100 loss=0.5830 seg=0.5193 sim=-0.1264 bend=0.0058 epe=1.8426 | val Dice(all) 0.6860 (best)
+epoch 6/100 loss=0.5726 seg=0.4979 sim=-0.1332 bend=0.0030 epe=2.0480
+epoch 7/100 loss=0.5731 seg=0.4951 sim=-0.1335 bend=0.0022 epe=2.0931
+epoch 8/100 loss=0.5833 seg=0.5111 sim=-0.1260 bend=0.0015 epe=1.9676
+epoch 9/100 loss=0.5792 seg=0.5064 sim=-0.1319 bend=0.0028 epe=2.0186
+epoch 10/100 loss=0.5840 seg=0.5192 sim=-0.1292 bend=0.0012 epe=1.9288 | val Dice(all) 0.6860
+epoch 11/100 loss=0.5758 seg=0.4997 sim=-0.1344 bend=0.0006 epe=2.0988
+epoch 12/100 loss=0.5584 seg=0.4881 sim=-0.1398 bend=0.0006 epe=2.0948
+epoch 13/100 loss=0.5646 seg=0.5062 sim=-0.1356 bend=0.0005 epe=1.9343
+epoch 14/100 loss=0.5757 seg=0.5078 sim=-0.1352 bend=0.0005 epe=2.0268
+epoch 15/100 loss=0.5630 seg=0.4977 sim=-0.1402 bend=0.0005 epe=2.0506 | val Dice(all) 0.6860
+epoch 16/100 loss=0.5589 seg=0.4976 sim=-0.1410 bend=0.0005 epe=2.0182
+epoch 17/100 loss=0.5808 seg=0.5178 sim=-0.1346 bend=0.0025 epe=1.9513
+epoch 18/100 loss=0.5306 seg=0.4845 sim=-0.1526 bend=0.0026 epe=1.9608
+epoch 19/100 loss=0.4996 seg=0.4545 sim=-0.1626 bend=0.0027 epe=2.0494
+epoch 20/100 loss=0.5153 seg=0.4709 sim=-0.1605 bend=0.0033 epe=2.0170 | val Dice(all) 0.7349 (best)
+epoch 21/100 loss=0.4993 seg=0.4627 sim=-0.1645 bend=0.0036 epe=1.9735
+epoch 22/100 loss=0.5059 seg=0.4673 sim=-0.1685 bend=0.0042 epe=2.0289
+epoch 23/100 loss=0.4933 seg=0.4495 sim=-0.1719 bend=0.0045 epe=2.1126
+epoch 24/100 loss=0.4967 seg=0.4654 sim=-0.1707 bend=0.0048 epe=1.9726
+epoch 25/100 loss=0.4892 seg=0.4506 sim=-0.1714 bend=0.0052 epe=2.0482 | val Dice(all) 0.7517 (best)
+epoch 26/100 loss=0.4758 seg=0.4462 sim=-0.1788 bend=0.0058 epe=2.0261
+epoch 27/100 loss=0.4635 seg=0.4396 sim=-0.1887 bend=0.0064 epe=2.0624
+epoch 28/100 loss=0.4719 seg=0.4531 sim=-0.1793 bend=0.0068 epe=1.9136
+epoch 29/100 loss=0.4645 seg=0.4517 sim=-0.1822 bend=0.0079 epe=1.8716
+epoch 30/100 loss=0.4679 seg=0.4436 sim=-0.1854 bend=0.0090 epe=2.0063 | val Dice(all) 0.7641 (best)
+epoch 31/100 loss=0.4405 seg=0.4253 sim=-0.1919 bend=0.0093 epe=1.9788
+epoch 32/100 loss=0.4335 seg=0.4254 sim=-0.1971 bend=0.0097 epe=1.9547
+epoch 33/100 loss=0.4316 seg=0.4324 sim=-0.1956 bend=0.0103 epe=1.8451
+epoch 34/100 loss=0.4307 seg=0.4365 sim=-0.1963 bend=0.0105 epe=1.7996
+epoch 35/100 loss=0.4237 seg=0.4336 sim=-0.1992 bend=0.0102 epe=1.7912 | val Dice(all) 0.7946 (best)
+epoch 36/100 loss=0.4080 seg=0.4065 sim=-0.2102 bend=0.0109 epe=2.0074
+epoch 37/100 loss=0.4095 seg=0.4221 sim=-0.2042 bend=0.0109 epe=1.8069
+epoch 38/100 loss=0.4171 seg=0.4211 sim=-0.2013 bend=0.0113 epe=1.8603
+epoch 39/100 loss=0.4055 seg=0.4190 sim=-0.1988 bend=0.0117 epe=1.7365
+epoch 40/100 loss=0.4019 seg=0.4174 sim=-0.2072 bend=0.0116 epe=1.8015 | val Dice(all) 0.7982 (best)
+epoch 41/100 loss=0.3931 seg=0.4013 sim=-0.2124 bend=0.0120 epe=1.9219
+epoch 42/100 loss=0.3764 seg=0.3860 sim=-0.2210 bend=0.0122 epe=1.9928
+epoch 43/100 loss=0.3807 seg=0.4003 sim=-0.2115 bend=0.0132 epe=1.7872
+epoch 44/100 loss=0.3756 seg=0.3925 sim=-0.2200 bend=0.0126 epe=1.9052
+[2026-10-17T22:05:15.311] error: *** JOB 7508128 ON nid011176 CANCELLED AT 2026-10-17T22:05:15 DUE to SIGNAL Terminated ***

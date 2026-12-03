@@ -1,0 +1,108 @@
+=== train runs_reg/stiff/seed1
+[train] 472 cases
+[valid] 60 cases
+/projects/u6aah/wen/conda/envs/diffusion/lib/python3.11/site-packages/monai/networks/blocks/warp.py:92: UserWarning: monai.networks.blocks.Warp: Using PyTorch native grid_sample.
+  warnings.warn("monai.networks.blocks.Warp: Using PyTorch native grid_sample.")
+/lus/lfs1aip2/projects/u6aah/wen/pelvic-prompt-seg-v2/scripts/train_reg_stiff.py:125: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp and device.type == "cuda")
+epoch 1/100 loss=1.0631 seg=0.5899 sim=-0.0904 bend=0.1828 epe=3.8091 rigid=0.0000 rig_rms_mm=0.4926 | rho_scale=0.00
+epoch 2/100 loss=0.8809 seg=0.5638 sim=-0.0933 bend=0.0125 epe=3.9793 rigid=0.0000 rig_rms_mm=0.1235 | rho_scale=0.00
+epoch 3/100 loss=0.8654 seg=0.5747 sim=-0.0937 bend=0.0060 epe=3.7837 rigid=0.0000 rig_rms_mm=0.0724 | rho_scale=0.00
+epoch 4/100 loss=0.8902 seg=0.5626 sim=-0.0962 bend=0.0055 epe=4.1837 rigid=0.0000 rig_rms_mm=0.0608 | rho_scale=0.00
+epoch 5/100 loss=0.8495 seg=0.5895 sim=-0.0921 bend=0.0048 epe=3.4732 rigid=0.0000 rig_rms_mm=0.0504 | val free: Dice 0.5496 prostate-rigid-RMS 0.018mm prigid: Dice 0.5496 prostate-rigid-RMS 0.017mm | rho_scale=0.00
+epoch 6/100 loss=0.8766 seg=0.5743 sim=-0.0933 bend=0.0031 epe=3.9250 rigid=0.0000 rig_rms_mm=0.0425 | rho_scale=0.00
+epoch 7/100 loss=0.8789 seg=0.5725 sim=-0.0954 bend=0.0025 epe=3.9929 rigid=0.0000 rig_rms_mm=0.0337 | rho_scale=0.00
+epoch 8/100 loss=0.8698 seg=0.5850 sim=-0.0907 bend=0.0019 epe=3.7352 rigid=0.0000 rig_rms_mm=0.0280 | rho_scale=0.00
+epoch 9/100 loss=0.8724 seg=0.5814 sim=-0.0940 bend=0.0011 epe=3.8395 rigid=0.0000 rig_rms_mm=0.0242 | rho_scale=0.00
+epoch 10/100 loss=0.8652 seg=0.5852 sim=-0.0915 bend=0.0011 epe=3.7044 rigid=0.0000 rig_rms_mm=0.0217 | val free: Dice 0.5496 prostate-rigid-RMS 0.012mm prigid: Dice 0.5496 prostate-rigid-RMS 0.011mm | rho_scale=0.00
+epoch 11/100 loss=0.8840 seg=0.5753 sim=-0.0955 bend=0.0015 epe=4.0154 rigid=0.0013 rig_rms_mm=0.0211 | rho_scale=0.05
+epoch 12/100 loss=0.8702 seg=0.5666 sim=-0.0984 bend=0.0009 epe=4.0022 rigid=0.0010 rig_rms_mm=0.0139 | rho_scale=0.10
+epoch 13/100 loss=0.8536 seg=0.5789 sim=-0.0971 bend=0.0005 epe=3.7113 rigid=0.0002 rig_rms_mm=0.0076 | rho_scale=0.15
+epoch 14/100 loss=0.8731 seg=0.5791 sim=-0.0954 bend=0.0004 epe=3.8615 rigid=0.0028 rig_rms_mm=0.0069 | rho_scale=0.20
+epoch 15/100 loss=0.8621 seg=0.5708 sim=-0.0995 bend=0.0004 epe=3.8842 rigid=0.0019 rig_rms_mm=0.0071 | val free: Dice 0.5496 prostate-rigid-RMS 0.004mm prigid: Dice 0.5496 prostate-rigid-RMS 0.003mm | rho_scale=0.25
+epoch 16/100 loss=0.8564 seg=0.5709 sim=-0.1017 bend=0.0016 epe=3.7903 rigid=0.0066 rig_rms_mm=0.0148 | rho_scale=0.30
+epoch 17/100 loss=0.8737 seg=0.5970 sim=-0.0929 bend=0.0007 epe=3.6637 rigid=0.0025 rig_rms_mm=0.0061 | rho_scale=0.35 skipped 1 non-finite steps
+epoch 18/100 loss=0.8437 seg=0.5755 sim=-0.0968 bend=0.0004 epe=3.6437 rigid=0.0002 rig_rms_mm=0.0041 | rho_scale=0.40 skipped 2 non-finite steps
+epoch 19/100 loss=0.8621 seg=0.5665 sim=-0.0995 bend=0.0004 epe=3.9448 rigid=0.0002 rig_rms_mm=0.0039 | rho_scale=0.45 skipped 3 non-finite steps
+epoch 20/100 loss=0.8594 seg=0.5772 sim=-0.0977 bend=0.0005 epe=3.7917 rigid=0.0003 rig_rms_mm=0.0045 | val free: Dice 0.5503 prostate-rigid-RMS 0.002mm prigid: Dice 0.5503 prostate-rigid-RMS 0.002mm | rho_scale=0.50 skipped 7 non-finite steps
+epoch 21/100 loss=0.8604 seg=0.5787 sim=-0.0967 bend=0.0005 epe=3.7744 rigid=0.0005 rig_rms_mm=0.0053 | rho_scale=0.55 skipped 5 non-finite steps
+epoch 22/100 loss=0.8732 seg=0.5778 sim=-0.0964 bend=0.0003 epe=3.9135 rigid=0.0001 rig_rms_mm=0.0031 | rho_scale=0.60 skipped 9 non-finite steps
+epoch 23/100 loss=0.8793 seg=0.5764 sim=-0.0979 bend=0.0004 epe=3.9927 rigid=0.0012 rig_rms_mm=0.0033 | rho_scale=0.65 skipped 16 non-finite steps
+epoch 24/100 loss=0.8645 seg=0.5844 sim=-0.0976 bend=0.0004 epe=3.7715 rigid=0.0001 rig_rms_mm=0.0029 | rho_scale=0.70 skipped 11 non-finite steps
+epoch 25/100 loss=0.8678 seg=0.5695 sim=-0.0969 bend=0.0003 epe=3.8975 rigid=0.0051 rig_rms_mm=0.0036 | val free: Dice 0.5503 prostate-rigid-RMS 0.002mm prigid: Dice 0.5503 prostate-rigid-RMS 0.002mm | rho_scale=0.75 skipped 54 non-finite steps
+epoch 26/100 loss=0.8720 seg=0.5769 sim=-0.0960 bend=0.0003 epe=3.9054 rigid=0.0001 rig_rms_mm=0.0028 | rho_scale=0.80 skipped 96 non-finite steps
+epoch 27/100 loss=0.8695 seg=0.5852 sim=-0.0961 bend=0.0005 epe=3.7960 rigid=0.0003 rig_rms_mm=0.0042 | rho_scale=0.85 skipped 229 non-finite steps
+epoch 28/100 loss=0.8891 seg=0.5982 sim=-0.0901 bend=0.0011 epe=3.7935 rigid=0.0005 rig_rms_mm=0.0156 | rho_scale=0.90 skipped 364 non-finite steps
+epoch 29/100 loss=0.8435 seg=0.5796 sim=-0.0997 bend=0.0012 epe=3.6239 rigid=0.0001 rig_rms_mm=0.0193 | rho_scale=0.95 skipped 367 non-finite steps
+epoch 30/100 loss=0.9058 seg=0.5880 sim=-0.0943 bend=0.0011 epe=4.1084 rigid=0.0001 rig_rms_mm=0.0212 | val free: Dice 0.5516 prostate-rigid-RMS 0.010mm prigid: Dice 0.5516 prostate-rigid-RMS 0.010mm (best) | rho_scale=1.00 skipped 393 non-finite steps
+epoch 31/100 loss=0.9187 seg=0.5735 sim=-0.0885 bend=0.0010 epe=4.3259 rigid=0.0001 rig_rms_mm=0.0227 | rho_scale=1.00 skipped 428 non-finite steps
+epoch 32/100 loss=0.8743 seg=0.5824 sim=-0.0853 bend=0.0010 epe=3.7623 rigid=0.0000 rig_rms_mm=0.0226 | rho_scale=1.00 skipped 444 non-finite steps
+epoch 33/100 loss=0.9381 seg=0.5546 sim=-0.1032 bend=0.0010 epe=4.8568 rigid=0.0000 rig_rms_mm=0.0142 | rho_scale=1.00 skipped 446 non-finite steps
+epoch 34/100 loss=0.9182 seg=0.5889 sim=-0.0941 bend=0.0009 epe=4.2246 rigid=0.0000 rig_rms_mm=0.0243 | rho_scale=1.00 skipped 446 non-finite steps
+epoch 35/100 loss=0.9288 seg=0.5644 sim=-0.0918 bend=0.0010 epe=4.5521 rigid=0.0000 rig_rms_mm=0.0338 | val free: Dice 0.5518 prostate-rigid-RMS 0.012mm prigid: Dice 0.5518 prostate-rigid-RMS 0.012mm (best) | rho_scale=1.00 skipped 443 non-finite steps
+epoch 36/100 loss=1.0035 seg=0.5386 sim=-0.1098 bend=0.0012 epe=5.7359 rigid=0.0000 rig_rms_mm=0.0336 | rho_scale=1.00 skipped 424 non-finite steps
+epoch 37/100 loss=0.8794 seg=0.6135 sim=-0.0921 bend=0.0011 epe=3.5685 rigid=0.0001 rig_rms_mm=0.0263 | rho_scale=1.00 skipped 421 non-finite steps
+epoch 38/100 loss=0.9161 seg=0.5813 sim=-0.0911 bend=0.0010 epe=4.2484 rigid=0.0000 rig_rms_mm=0.0332 | rho_scale=1.00 skipped 440 non-finite steps
+epoch 39/100 loss=0.9326 seg=0.6218 sim=-0.0801 bend=0.0010 epe=3.8983 rigid=0.0000 rig_rms_mm=0.0464 | rho_scale=1.00 skipped 445 non-finite steps
+epoch 40/100 loss=0.9334 seg=0.5822 sim=-0.0890 bend=0.0009 epe=4.3929 rigid=0.0000 rig_rms_mm=0.0464 | val free: Dice 0.5519 prostate-rigid-RMS 0.009mm prigid: Dice 0.5519 prostate-rigid-RMS 0.009mm (best) | rho_scale=1.00 skipped 446 non-finite steps
+epoch 41/100 loss=1.0500 seg=0.5296 sim=-0.0924 bend=0.0010 epe=6.1190 rigid=0.0000 rig_rms_mm=0.0253 | rho_scale=1.00 skipped 448 non-finite steps
+epoch 42/100 loss=1.1937 seg=0.4982 sim=-0.0985 bend=0.0010 epe=7.9301 rigid=0.0000 rig_rms_mm=0.0411 | rho_scale=1.00 skipped 461 non-finite steps
+epoch 43/100 loss=0.9473 seg=0.6039 sim=-0.0741 bend=0.0009 epe=4.1656 rigid=0.0000 rig_rms_mm=0.0198 | rho_scale=1.00 skipped 461 non-finite steps
+epoch 44/100 loss=0.9600 seg=0.5106 sim=-0.0981 bend=0.0010 epe=5.4644 rigid=0.0000 rig_rms_mm=0.0350 | rho_scale=1.00 skipped 461 non-finite steps
+epoch 45/100 loss=0.8631 seg=0.5162 sim=-0.1000 bend=0.0010 epe=4.4591 rigid=0.0000 rig_rms_mm=0.0577 | val free: Dice 0.5524 prostate-rigid-RMS 0.010mm prigid: Dice 0.5524 prostate-rigid-RMS 0.010mm (best) | rho_scale=1.00 skipped 458 non-finite steps
+epoch 46/100 loss=1.0818 seg=0.4893 sim=-0.1024 bend=0.0011 epe=6.9386 rigid=0.0000 rig_rms_mm=0.0439 | rho_scale=1.00 skipped 460 non-finite steps
+epoch 47/100 loss=0.9867 seg=0.5755 sim=-0.0765 bend=0.0011 epe=4.8666 rigid=0.0000 rig_rms_mm=0.0354 | rho_scale=1.00 skipped 462 non-finite steps
+epoch 48/100 loss=1.0382 seg=0.4783 sim=-0.0829 bend=0.0012 epe=6.4154 rigid=0.0000 rig_rms_mm=0.0594 | rho_scale=1.00 skipped 458 non-finite steps
+epoch 49/100 loss=0.9445 seg=0.4980 sim=-0.0804 bend=0.0012 epe=5.2566 rigid=0.0000 rig_rms_mm=0.0564 | rho_scale=1.00 skipped 463 non-finite steps
+epoch 50/100 loss=0.9731 seg=0.6431 sim=-0.0796 bend=0.0011 epe=4.0845 rigid=0.0000 rig_rms_mm=0.0249 | val free: Dice 0.5528 prostate-rigid-RMS 0.010mm prigid: Dice 0.5528 prostate-rigid-RMS 0.010mm (best) | rho_scale=1.00 skipped 461 non-finite steps
+epoch 51/100 loss=1.0915 seg=0.5026 sim=-0.0814 bend=0.0012 epe=6.6910 rigid=0.0000 rig_rms_mm=0.0642 | rho_scale=1.00 skipped 465 non-finite steps
+epoch 52/100 loss=0.9899 seg=0.5418 sim=-0.1049 bend=0.0018 epe=5.5116 rigid=0.0000 rig_rms_mm=0.0640 | rho_scale=1.00 skipped 453 non-finite steps
+epoch 53/100 loss=0.9729 seg=0.6294 sim=-0.0951 bend=0.0015 epe=4.3715 rigid=0.0000 rig_rms_mm=0.0911 | rho_scale=1.00 skipped 449 non-finite steps
+epoch 54/100 loss=0.9742 seg=0.5344 sim=-0.0905 bend=0.0013 epe=5.2892 rigid=0.0000 rig_rms_mm=0.0535 | rho_scale=1.00 skipped 450 non-finite steps
+epoch 55/100 loss=0.9743 seg=0.5809 sim=-0.0918 bend=0.0012 epe=4.8402 rigid=0.0000 rig_rms_mm=0.0703 | val free: Dice 0.5534 prostate-rigid-RMS 0.009mm prigid: Dice 0.5534 prostate-rigid-RMS 0.009mm (best) | rho_scale=1.00 skipped 455 non-finite steps
+epoch 56/100 loss=0.9841 seg=0.5042 sim=-0.1066 bend=0.0013 epe=5.8523 rigid=0.0000 rig_rms_mm=0.0278 | rho_scale=1.00 skipped 459 non-finite steps
+epoch 57/100 loss=0.9222 seg=0.5455 sim=-0.1021 bend=0.0013 epe=4.7743 rigid=0.0000 rig_rms_mm=0.0408 | rho_scale=1.00 skipped 441 non-finite steps
+epoch 58/100 loss=0.9960 seg=0.5242 sim=-0.0978 bend=0.0014 epe=5.6819 rigid=0.0000 rig_rms_mm=0.0530 | rho_scale=1.00 skipped 454 non-finite steps
+epoch 59/100 loss=0.8993 seg=0.5643 sim=-0.1021 bend=0.0022 epe=4.3463 rigid=0.0003 rig_rms_mm=0.0455 | rho_scale=1.00 skipped 437 non-finite steps
+epoch 60/100 loss=0.8156 seg=0.5555 sim=-0.1003 bend=0.0019 epe=3.5844 rigid=0.0000 rig_rms_mm=0.0725 | val free: Dice 0.5531 prostate-rigid-RMS 0.019mm prigid: Dice 0.5531 prostate-rigid-RMS 0.019mm | rho_scale=1.00 skipped 458 non-finite steps
+epoch 61/100 loss=0.9386 seg=0.5523 sim=-0.1052 bend=0.0017 epe=4.8981 rigid=0.0000 rig_rms_mm=0.0602 | rho_scale=1.00 skipped 464 non-finite steps
+epoch 62/100 loss=0.9525 seg=0.5514 sim=-0.0880 bend=0.0015 epe=4.8762 rigid=0.0000 rig_rms_mm=0.0637 | rho_scale=1.00 skipped 466 non-finite steps
+epoch 63/100 loss=0.7458 seg=0.4721 sim=-0.1579 bend=0.0014 epe=4.3016 rigid=0.0000 rig_rms_mm=0.0347 | rho_scale=1.00 skipped 468 non-finite steps
+epoch 64/100 loss=0.7415 seg=0.5254 sim=-0.0916 bend=0.0013 epe=3.0623 rigid=0.0000 rig_rms_mm=0.0396 | rho_scale=1.00 skipped 468 non-finite steps
+epoch 65/100 loss=0.8278 seg=0.5019 sim=-0.1134 bend=0.0013 epe=4.3802 rigid=0.0000 rig_rms_mm=0.0354 | val free: Dice 0.5532 prostate-rigid-RMS 0.017mm prigid: Dice 0.5532 prostate-rigid-RMS 0.017mm | rho_scale=1.00 skipped 467 non-finite steps
+epoch 66/100 loss=0.8357 seg=0.5899 sim=-0.0886 bend=0.0013 epe=3.3304 rigid=0.0000 rig_rms_mm=0.0259 | rho_scale=1.00 skipped 467 non-finite steps
+epoch 67/100 loss=1.1589 seg=0.4235 sim=-0.1259 bend=0.0013 epe=8.5996 rigid=0.0000 rig_rms_mm=0.0267 | rho_scale=1.00 skipped 468 non-finite steps
+epoch 68/100 loss=1.0217 seg=0.5789 sim=-0.0817 bend=0.0013 epe=5.2318 rigid=0.0000 rig_rms_mm=0.0329 | rho_scale=1.00 skipped 470 non-finite steps
+epoch 69/100 loss=1.1550 seg=0.4333 sim=-0.1182 bend=0.0013 epe=8.3859 rigid=0.0000 rig_rms_mm=0.0373 | rho_scale=1.00 skipped 468 non-finite steps
+epoch 70/100 loss=1.1044 seg=0.5053 sim=-0.1080 bend=0.0013 epe=7.0578 rigid=0.0000 rig_rms_mm=0.0355 | val free: Dice 0.5530 prostate-rigid-RMS 0.012mm prigid: Dice 0.5530 prostate-rigid-RMS 0.012mm | rho_scale=1.00 skipped 464 non-finite steps
+epoch 71/100 loss=0.5558 seg=0.5201 sim=-0.1421 bend=0.0013 epe=1.7642 rigid=0.0000 rig_rms_mm=0.0303 | rho_scale=1.00 skipped 470 non-finite steps
+epoch 72/100 loss=0.8392 seg=0.3249 sim=-0.1570 bend=0.0012 epe=6.7000 rigid=0.0000 rig_rms_mm=0.0313 | rho_scale=1.00 skipped 470 non-finite steps
+epoch 73/100 loss=0.8235 seg=0.4292 sim=-0.0847 bend=0.0013 epe=4.7771 rigid=0.0000 rig_rms_mm=0.0253 | rho_scale=1.00 skipped 469 non-finite steps
+epoch 74/100 loss=0.8434 seg=0.5588 sim=-0.0982 bend=0.0013 epe=3.8159 rigid=0.0000 rig_rms_mm=0.0276 | rho_scale=1.00 skipped 470 non-finite steps
+epoch 75/100 loss=1.2020 seg=0.4466 sim=-0.1242 bend=0.0013 epe=8.7829 rigid=0.0000 rig_rms_mm=0.0284 | val free: Dice 0.5531 prostate-rigid-RMS 0.015mm prigid: Dice 0.5531 prostate-rigid-RMS 0.015mm | rho_scale=1.00 skipped 467 non-finite steps
+epoch 76/100 loss=1.1379 seg=0.7003 sim=-0.0845 bend=0.0012 epe=5.2081 rigid=0.0000 rig_rms_mm=0.0282 | rho_scale=1.00 skipped 470 non-finite steps
+epoch 77/100 loss=1.2029 seg=0.4398 sim=-0.1414 bend=0.0012 epe=9.0341 rigid=0.0000 rig_rms_mm=0.0284 | rho_scale=1.00 skipped 469 non-finite steps
+epoch 78/100 loss=nan seg=nan sim=nan bend=nan epe=nan rigid=nan rig_rms_mm=nan | rho_scale=1.00 skipped 472 non-finite steps
+epoch 79/100 loss=nan seg=nan sim=nan bend=nan epe=nan rigid=nan rig_rms_mm=nan | rho_scale=1.00 skipped 472 non-finite steps
+epoch 80/100 loss=1.1713 seg=0.4702 sim=-0.0963 bend=0.0013 epe=7.9622 rigid=0.0000 rig_rms_mm=0.0319 | val free: Dice 0.5530 prostate-rigid-RMS 0.016mm prigid: Dice 0.5530 prostate-rigid-RMS 0.017mm | rho_scale=1.00 skipped 471 non-finite steps
+epoch 81/100 loss=0.6665 seg=0.7790 sim=-0.1137 bend=0.0012 epe=0.0000 rigid=0.0000 rig_rms_mm=0.0335 | rho_scale=1.00 skipped 471 non-finite steps
+epoch 82/100 loss=0.8901 seg=0.6501 sim=-0.0910 bend=0.0012 epe=3.2983 rigid=0.0000 rig_rms_mm=0.0338 | rho_scale=1.00 skipped 467 non-finite steps
+epoch 83/100 loss=1.0444 seg=0.5873 sim=-0.0757 bend=0.0012 epe=5.3157 rigid=0.0000 rig_rms_mm=0.0295 | rho_scale=1.00 skipped 470 non-finite steps
+epoch 84/100 loss=0.7537 seg=0.5997 sim=-0.0908 bend=0.0012 epe=2.4364 rigid=0.0000 rig_rms_mm=0.0336 | rho_scale=1.00 skipped 469 non-finite steps
+epoch 85/100 loss=1.1116 seg=0.5953 sim=-0.1028 bend=0.0011 epe=6.1787 rigid=0.0000 rig_rms_mm=0.0343 | val free: Dice 0.5530 prostate-rigid-RMS 0.016mm prigid: Dice 0.5530 prostate-rigid-RMS 0.016mm | rho_scale=1.00 skipped 469 non-finite steps
+epoch 86/100 loss=0.9327 seg=0.9662 sim=-0.0348 bend=0.0012 epe=0.0000 rigid=0.0000 rig_rms_mm=0.2665 | rho_scale=1.00 skipped 471 non-finite steps
+epoch 87/100 loss=0.8676 seg=0.5241 sim=-0.0985 bend=0.0012 epe=4.4082 rigid=0.0000 rig_rms_mm=0.0395 | rho_scale=1.00 skipped 470 non-finite steps
+epoch 88/100 loss=0.5684 seg=0.6398 sim=-0.0725 bend=0.0011 epe=0.0000 rigid=0.0000 rig_rms_mm=0.0204 | rho_scale=1.00 skipped 471 non-finite steps
+epoch 89/100 loss=0.6942 seg=0.4130 sim=-0.1510 bend=0.0011 epe=4.3105 rigid=0.0000 rig_rms_mm=0.0342 | rho_scale=1.00 skipped 469 non-finite steps
+epoch 90/100 loss=1.0194 seg=0.4531 sim=-0.1379 bend=0.0012 epe=7.0303 rigid=0.0000 rig_rms_mm=0.0329 | val free: Dice 0.5529 prostate-rigid-RMS 0.015mm prigid: Dice 0.5529 prostate-rigid-RMS 0.015mm | rho_scale=1.00 skipped 470 non-finite steps
+epoch 91/100 loss=1.0868 seg=0.5546 sim=-0.0876 bend=0.0012 epe=6.1862 rigid=0.0000 rig_rms_mm=0.0294 | rho_scale=1.00 skipped 469 non-finite steps
+epoch 92/100 loss=0.7476 seg=0.5579 sim=-0.0862 bend=0.0012 epe=2.7473 rigid=0.0000 rig_rms_mm=0.0884 | rho_scale=1.00 skipped 466 non-finite steps
+epoch 93/100 loss=1.0586 seg=0.4737 sim=-0.1191 bend=0.0012 epe=7.0281 rigid=0.0000 rig_rms_mm=0.0522 | rho_scale=1.00 skipped 466 non-finite steps
+epoch 94/100 loss=1.1348 seg=0.4798 sim=-0.1184 bend=0.0012 epe=7.7214 rigid=0.0001 rig_rms_mm=0.0382 | rho_scale=1.00 skipped 466 non-finite steps
+epoch 95/100 loss=nan seg=nan sim=nan bend=nan epe=nan rigid=nan rig_rms_mm=nan | val free: Dice 0.5529 prostate-rigid-RMS 0.018mm prigid: Dice 0.5529 prostate-rigid-RMS 0.018mm | rho_scale=1.00 skipped 472 non-finite steps
+epoch 96/100 loss=nan seg=nan sim=nan bend=nan epe=nan rigid=nan rig_rms_mm=nan | rho_scale=1.00 skipped 472 non-finite steps
+epoch 97/100 loss=0.6137 seg=0.5579 sim=-0.1346 bend=0.0012 epe=1.8921 rigid=0.0000 rig_rms_mm=0.0276 | rho_scale=1.00 skipped 469 non-finite steps
+epoch 98/100 loss=0.9398 seg=0.4066 sim=-0.1537 bend=0.0012 epe=6.8566 rigid=0.0000 rig_rms_mm=0.0312 | rho_scale=1.00 skipped 470 non-finite steps
+epoch 99/100 loss=0.8807 seg=0.6262 sim=-0.1152 bend=0.0015 epe=3.6826 rigid=0.0000 rig_rms_mm=0.0629 | rho_scale=1.00 skipped 466 non-finite steps
+epoch 100/100 loss=0.5175 seg=0.5966 sim=-0.0802 bend=0.0011 epe=0.0000 rigid=0.0000 rig_rms_mm=0.0266 | val free: Dice 0.5529 prostate-rigid-RMS 0.016mm prigid: Dice 0.5529 prostate-rigid-RMS 0.016mm | rho_scale=1.00 skipped 470 non-finite steps
+Done. best val Dice (mean over ['free', 'prigid']) = 0.5534

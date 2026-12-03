@@ -1,0 +1,681 @@
+Target spacing [1.0365 1.0365 2.4167] mm, shape [192, 192, 48] (from ./data_preprocessed/preprocess_meta.json)
+Found 358 visits in /lus/lfs1aip2/projects/u6aah/wen/ProstateDatasets/AS-Data
+[1/358] Patient2/Visit1 -> AS002_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[2/358] Patient2/Visit2 -> AS002_v02  native 384x384x28 @ 0.4687x0.4688x3.3300
+[3/358] Patient2/Visit3 -> AS002_v03  native 512x512x26 @ 0.3516x0.3516x3.3000
+[4/358] Patient2/Visit4 -> AS002_v04  native 512x512x25 @ 0.3906x0.3906x3.3000
+[5/358] Patient2/Visit5 -> AS002_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[6/358] Patient2/Visit6 -> AS002_v06  native 512x512x27 @ 0.3906x0.3906x3.3000
+[7/358] Patient3/Visit1 -> AS003_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[8/358] Patient3/Visit2 -> AS003_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[9/358] Patient4/Visit1 -> AS004_v01  native 256x256x26 @ 0.7812x0.7812x3.3000
+[10/358] Patient4/Visit2 -> AS004_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[11/358] Patient4/Visit3 -> AS004_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[12/358] Patient7/Visit1 -> AS007_v01  native 512x512x24 @ 0.3516x0.3516x3.3000
+[13/358] Patient7/Visit2 -> AS007_v02  native 512x512x26 @ 0.3516x0.3516x3.3000
+[14/358] Patient7/Visit3 -> AS007_v03  native 256x256x26 @ 0.7813x0.7812x3.3000
+[15/358] Patient7/Visit4 -> AS007_v04  native 512x512x25 @ 0.3906x0.3906x3.3000
+[16/358] Patient7/Visit5 -> AS007_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[17/358] Patient8/Visit1 -> AS008_v01  native 256x256x23 @ 0.7813x0.7812x3.3000
+[18/358] Patient8/Visit2 -> AS008_v02  native 256x256x24 @ 0.7812x0.7813x3.3000
+[19/358] Patient8/Visit3 -> AS008_v03  native 512x512x23 @ 0.3906x0.3906x3.3000
+[20/358] Patient11/Visit1 -> AS011_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[21/358] Patient11/Visit2 -> AS011_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[22/358] Patient11/Visit3 -> AS011_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[23/358] Patient11/Visit4 -> AS011_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[24/358] Patient11/Visit5 -> AS011_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[25/358] Patient11/Visit6 -> AS011_v06  native 512x512x28 @ 0.3906x0.3906x3.3000
+[26/358] Patient12/Visit1 -> AS012_v01  native 512x512x32 @ 0.3906x0.3906x3.3000
+[27/358] Patient12/Visit2 -> AS012_v02  native 512x512x27 @ 0.3516x0.3516x3.3000
+[28/358] Patient12/Visit3 -> AS012_v03  native 512x512x31 @ 0.3516x0.3516x3.3000
+[29/358] Patient12/Visit4 -> AS012_v04  native 256x256x29 @ 0.7813x0.7812x3.3000
+[30/358] Patient13/Visit1 -> AS013_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[31/358] Patient13/Visit2 -> AS013_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[32/358] Patient13/Visit3 -> AS013_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[33/358] Patient13/Visit4 -> AS013_v04  native 256x256x23 @ 0.7813x0.7812x3.3000
+[34/358] Patient13/Visit5 -> AS013_v05  native 256x256x23 @ 0.7813x0.7812x3.3000
+[35/358] Patient13/Visit6 -> AS013_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[36/358] Patient16/Visit1 -> AS016_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[37/358] Patient16/Visit2 -> AS016_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[38/358] Patient16/Visit3 -> AS016_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[39/358] Patient16/Visit4 -> AS016_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[40/358] Patient16/Visit5 -> AS016_v05  native 512x512x28 @ 0.3516x0.3516x3.3000
+[41/358] Patient17/Visit1 -> AS017_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[42/358] Patient17/Visit2 -> AS017_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[43/358] Patient17/Visit3  SKIP (no axial T2)
+[44/358] Patient17/Visit4 -> AS017_v04  native 512x512x26 @ 0.3516x0.3516x3.3000
+[45/358] Patient17/Visit5 -> AS017_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[46/358] Patient18/Visit1 -> AS018_v01  native 256x256x26 @ 0.7812x0.7812x3.3000
+[47/358] Patient18/Visit2 -> AS018_v02  native 512x512x26 @ 0.3516x0.3516x3.3000
+[48/358] Patient18/Visit3 -> AS018_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[49/358] Patient18/Visit4 -> AS018_v04  native 448x448x30 @ 0.4018x0.4018x3.0000
+[50/358] Patient18/Visit5 -> AS018_v05  native 448x448x30 @ 0.4018x0.4018x3.0000
+[51/358] Patient20/Visit1 -> AS020_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[52/358] Patient20/Visit2 -> AS020_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[53/358] Patient20/Visit3 -> AS020_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[54/358] Patient20/Visit4 -> AS020_v04  native 448x448x30 @ 0.4018x0.4018x3.0000
+[55/358] Patient20/Visit5 -> AS020_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[56/358] Patient22/Visit1 -> AS022_v01  native 512x512x27 @ 0.3906x0.3906x3.4500
+[57/358] Patient22/Visit2 -> AS022_v02  native 512x512x27 @ 0.3516x0.3516x3.3000
+[58/358] Patient22/Visit3 -> AS022_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[59/358] Patient22/Visit4 -> AS022_v04  native 512x512x27 @ 0.3516x0.3516x3.3000
+[60/358] Patient22/Visit5 -> AS022_v05  native 512x512x24 @ 0.3906x0.3906x3.3000
+[61/358] Patient22/Visit6 -> AS022_v06  native 256x256x27 @ 0.7812x0.7813x3.3000
+[62/358] Patient23/Visit1 -> AS023_v01  native 512x512x27 @ 0.3516x0.3516x3.3000
+[63/358] Patient23/Visit2  SKIP (no axial T2)
+[64/358] Patient23/Visit3 -> AS023_v03  native 512x512x28 @ 0.3516x0.3516x3.3000
+[65/358] Patient27/Visit1 -> AS027_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[66/358] Patient27/Visit2 -> AS027_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[67/358] Patient27/Visit3  SKIP (no axial T2)
+[68/358] Patient27/Visit4 -> AS027_v04  native 512x512x27 @ 0.3906x0.3906x3.3000
+[69/358] Patient27/Visit5 -> AS027_v05  native 512x512x27 @ 0.3906x0.3906x3.3000
+[70/358] Patient27/Visit6 -> AS027_v06  native 512x512x27 @ 0.3906x0.3906x3.3000
+[71/358] Patient30/Visit1 -> AS030_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[72/358] Patient30/Visit2 -> AS030_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[73/358] Patient32/Visit1 -> AS032_v01  native 512x512x25 @ 0.3516x0.3516x3.3000
+[74/358] Patient32/Visit2  SKIP (no axial T2)
+[75/358] Patient32/Visit3  SKIP (no axial T2)
+[76/358] Patient32/Visit4 -> AS032_v04  native 512x512x28 @ 0.3906x0.3906x3.3000
+[77/358] Patient32/Visit5 -> AS032_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[78/358] Patient33/Visit1 -> AS033_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[79/358] Patient33/Visit2  SKIP (no axial T2)
+[80/358] Patient33/Visit3 -> AS033_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[81/358] Patient33/Visit4  SKIP (no axial T2)
+[82/358] Patient35/Visit1 -> AS035_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[83/358] Patient35/Visit2 -> AS035_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[84/358] Patient35/Visit3 -> AS035_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[85/358] Patient35/Visit4 -> AS035_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[86/358] Patient35/Visit5 -> AS035_v05  native 512x512x25 @ 0.3516x0.3516x3.3000
+[87/358] Patient35/Visit6 -> AS035_v06  native 512x512x23 @ 0.4102x0.4102x3.3000
+[88/358] Patient35/Visit7  SKIP (no axial T2)
+[89/358] Patient36/Visit1 -> AS036_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[90/358] Patient36/Visit2 -> AS036_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[91/358] Patient36/Visit3 -> AS036_v03  native 512x512x25 @ 0.3516x0.3516x3.3000
+[92/358] Patient36/Visit4 -> AS036_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[93/358] Patient36/Visit5  SKIP (no axial T2)
+[94/358] Patient36/Visit6  SKIP (no axial T2)
+[95/358] Patient36/Visit7  SKIP (no axial T2)
+[96/358] Patient38/Visit1 -> AS038_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[97/358] Patient38/Visit2 -> AS038_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[98/358] Patient38/Visit3 -> AS038_v03  native 512x512x27 @ 0.3906x0.3906x3.3000
+[99/358] Patient38/Visit4 -> AS038_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[100/358] Patient38/Visit5 -> AS038_v05  native 512x512x23 @ 0.3516x0.3516x3.3000
+[101/358] Patient38/Visit6 -> AS038_v06  native 512x512x25 @ 0.3516x0.3516x3.3000
+[102/358] Patient38/Visit7 -> AS038_v07  native 512x512x23 @ 0.3516x0.3516x3.3000
+[103/358] Patient38/Visit8  SKIP (no axial T2)
+[104/358] Patient38/Visit9 -> AS038_v09  native 512x512x23 @ 0.3516x0.3516x3.3000
+[105/358] Patient40/Visit1 -> AS040_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[106/358] Patient40/Visit2 -> AS040_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[107/358] Patient40/Visit3 -> AS040_v03  native 512x512x25 @ 0.3516x0.3516x3.3000
+[108/358] Patient40/Visit4 -> AS040_v04  native 256x256x27 @ 0.7813x0.7812x3.3000
+[109/358] Patient40/Visit5  SKIP (no axial T2)
+[110/358] Patient41/Visit1 -> AS041_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[111/358] Patient41/Visit2 -> AS041_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[112/358] Patient41/Visit3  SKIP (no axial T2)
+[113/358] Patient41/Visit4 -> AS041_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[114/358] Patient41/Visit5 -> AS041_v05  native 256x256x23 @ 0.7812x0.7812x3.3000
+[115/358] Patient41/Visit6  SKIP (no axial T2)
+[116/358] Patient42/Visit1 -> AS042_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[117/358] Patient42/Visit2 -> AS042_v02  native 512x512x24 @ 0.3809x0.3809x3.3000
+[118/358] Patient42/Visit3 -> AS042_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[119/358] Patient42/Visit4 -> AS042_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[120/358] Patient42/Visit5 -> AS042_v05  native 256x256x27 @ 0.7812x0.7813x3.3000
+[121/358] Patient42/Visit6 -> AS042_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[122/358] Patient43/Visit1 -> AS043_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[123/358] Patient43/Visit2 -> AS043_v02  native 320x320x25 @ 0.6250x0.6250x3.6000
+[124/358] Patient43/Visit3 -> AS043_v03  native 320x320x25 @ 0.6250x0.6250x3.6000
+[125/358] Patient43/Visit4 -> AS043_v04  native 320x320x25 @ 0.6250x0.6250x3.6000
+[126/358] Patient43/Visit5  SKIP (no axial T2)
+[127/358] Patient43/Visit6 -> AS043_v06  native 512x512x23 @ 0.3516x0.3516x3.3000
+[128/358] Patient43/Visit7 -> AS043_v07  native 512x512x23 @ 0.3516x0.3516x3.3000
+[129/358] Patient43/Visit8 -> AS043_v08  native 512x512x23 @ 0.3516x0.3516x3.3000
+[130/358] Patient43/Visit9 -> AS043_v09  native 512x512x23 @ 0.3906x0.3906x3.3000
+[131/358] Patient43/Visit10  SKIP (no axial T2)
+[132/358] Patient44/Visit1 -> AS044_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[133/358] Patient44/Visit2 -> AS044_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[134/358] Patient44/Visit3 -> AS044_v03  native 512x512x23 @ 0.3906x0.3906x3.3000
+[135/358] Patient44/Visit4 -> AS044_v04  native 512x512x27 @ 0.3906x0.3906x3.3000
+[136/358] Patient50/Visit1 -> AS050_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[137/358] Patient50/Visit2 -> AS050_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[138/358] Patient50/Visit3 -> AS050_v03  native 512x512x24 @ 0.3516x0.3516x3.3000
+[139/358] Patient50/Visit4 -> AS050_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[140/358] Patient50/Visit5 -> AS050_v05  native 256x256x23 @ 0.7813x0.7812x3.3000
+[141/358] Patient51/Visit1 -> AS051_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[142/358] Patient51/Visit2 -> AS051_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[143/358] Patient51/Visit3 -> AS051_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[144/358] Patient51/Visit4 -> AS051_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[145/358] Patient51/Visit5 -> AS051_v05  native 512x512x23 @ 0.3516x0.3516x3.3000
+[146/358] Patient53/Visit1 -> AS053_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[147/358] Patient53/Visit2 -> AS053_v02  native 512x512x30 @ 0.3516x0.3516x3.3000
+[148/358] Patient53/Visit3 -> AS053_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[149/358] Patient53/Visit4  SKIP (no axial T2)
+[150/358] Patient53/Visit5 -> AS053_v05  native 256x256x26 @ 0.7813x0.7813x3.5200
+[151/358] Patient55/Visit1 -> AS055_v01  native 512x512x25 @ 0.3516x0.3516x3.3000
+[152/358] Patient55/Visit2 -> AS055_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[153/358] Patient55/Visit3 -> AS055_v03  native 512x512x28 @ 0.3516x0.3516x3.3000
+[154/358] Patient56/Visit1 -> AS056_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[155/358] Patient56/Visit2 -> AS056_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[156/358] Patient56/Visit3  SKIP (no axial T2)
+[157/358] Patient56/Visit4 -> AS056_v04  native 512x512x33 @ 0.3516x0.3516x3.3000
+[158/358] Patient56/Visit5 -> AS056_v05  native 512x512x25 @ 0.3516x0.3516x3.3000
+[159/358] Patient57/Visit1 -> AS057_v01  native 256x256x23 @ 0.7031x0.7031x3.3000
+[160/358] Patient57/Visit2 -> AS057_v02  native 768x768x29 @ 0.2865x0.2865x5.5000
+[161/358] Patient57/Visit3 -> AS057_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[162/358] Patient57/Visit4 -> AS057_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[163/358] Patient57/Visit5  SKIP (no axial T2)
+[164/358] Patient59/Visit1 -> AS059_v01  native 512x512x25 @ 0.3906x0.3906x3.3000
+[165/358] Patient59/Visit2 -> AS059_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[166/358] Patient59/Visit3 -> AS059_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[167/358] Patient59/Visit4 -> AS059_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[168/358] Patient59/Visit5  SKIP (no axial T2)
+[169/358] Patient59/Visit6 -> AS059_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[170/358] Patient60/Visit1 -> AS060_v01  native 256x256x23 @ 0.7031x0.7031x3.3000
+[171/358] Patient60/Visit2 -> AS060_v02  native 512x512x28 @ 0.3516x0.3516x3.3000
+[172/358] Patient60/Visit3 -> AS060_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[173/358] Patient60/Visit4 -> AS060_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[174/358] Patient60/Visit5 -> AS060_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[175/358] Patient62/Visit1 -> AS062_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[176/358] Patient62/Visit2  SKIP (no axial T2)
+[177/358] Patient62/Visit3  SKIP (no axial T2)
+[178/358] Patient62/Visit4 -> AS062_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[179/358] Patient62/Visit5 -> AS062_v05  native 512x512x25 @ 0.3906x0.3906x3.3000
+[180/358] Patient62/Visit6 -> AS062_v06  native 256x256x26 @ 0.7813x0.7812x3.3000
+[181/358] Patient62/Visit7 -> AS062_v07  native 512x512x27 @ 0.3906x0.3906x3.3000
+[182/358] Patient63/Visit1 -> AS063_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[183/358] Patient63/Visit2 -> AS063_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[184/358] Patient67/Visit1 -> AS067_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[185/358] Patient67/Visit2 -> AS067_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[186/358] Patient67/Visit3 -> AS067_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[187/358] Patient67/Visit4  SKIP (no axial T2)
+[188/358] Patient67/Visit5 -> AS067_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[189/358] Patient67/Visit6 -> AS067_v06  native 512x512x25 @ 0.3906x0.3906x3.3000
+[190/358] Patient67/Visit7 -> AS067_v07  native 512x512x27 @ 0.3906x0.3906x3.3000
+[191/358] Patient68/Visit1 -> AS068_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[192/358] Patient68/Visit2 -> AS068_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[193/358] Patient68/Visit3 -> AS068_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[194/358] Patient68/Visit4 -> AS068_v04  native 256x256x23 @ 0.7813x0.7812x3.3000
+[195/358] Patient68/Visit5 -> AS068_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[196/358] Patient68/Visit6 -> AS068_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[197/358] Patient69/Visit1 -> AS069_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[198/358] Patient69/Visit2  SKIP (no axial T2)
+[199/358] Patient69/Visit3  SKIP (no axial T2)
+[200/358] Patient69/Visit4 -> AS069_v04  native 512x512x26 @ 0.3516x0.3516x3.3000
+[201/358] Patient70/Visit1 -> AS070_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[202/358] Patient70/Visit2 -> AS070_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[203/358] Patient70/Visit3 -> AS070_v03  native 512x512x25 @ 0.3906x0.3906x3.3000
+[204/358] Patient70/Visit4 -> AS070_v04  native 512x512x30 @ 0.3906x0.3906x3.3000
+[205/358] Patient70/Visit5 -> AS070_v05  native 512x512x29 @ 0.3906x0.3906x3.3000
+[206/358] Patient71/Visit1 -> AS071_v01  native 512x512x25 @ 0.3516x0.3516x3.3000
+[207/358] Patient71/Visit2 -> AS071_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[208/358] Patient72/Visit1 -> AS072_v01  native 512x512x27 @ 0.3906x0.3906x3.3000
+[209/358] Patient72/Visit2 -> AS072_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[210/358] Patient73/Visit1 -> AS073_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[211/358] Patient73/Visit2 -> AS073_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[212/358] Patient75/Visit1 -> AS075_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[213/358] Patient75/Visit2 -> AS075_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[214/358] Patient76/Visit1 -> AS076_v01  native 512x512x28 @ 0.3906x0.3906x3.3000
+[215/358] Patient76/Visit2 -> AS076_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[216/358] Patient76/Visit3  SKIP (no axial T2)
+[217/358] Patient76/Visit4 -> AS076_v04  native 512x512x30 @ 0.3516x0.3516x3.3000
+[218/358] Patient76/Visit5 -> AS076_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[219/358] Patient78/Visit1 -> AS078_v01  native 256x256x23 @ 0.7031x0.7031x3.3000
+[220/358] Patient78/Visit2 -> AS078_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[221/358] Patient78/Visit3 -> AS078_v03  native 512x512x25 @ 0.3516x0.3516x3.3000
+[222/358] Patient78/Visit4  SKIP (no axial T2)
+[223/358] Patient79/Visit1 -> AS079_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[224/358] Patient79/Visit2 -> AS079_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[225/358] Patient79/Visit3  SKIP (no axial T2)
+[226/358] Patient79/Visit4 -> AS079_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[227/358] Patient79/Visit5 -> AS079_v05  native 512x512x25 @ 0.3516x0.3516x3.3000
+[228/358] Patient79/Visit6 -> AS079_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[229/358] Patient79/Visit7 -> AS079_v07  native 256x256x23 @ 0.7813x0.7812x3.3000
+[230/358] Patient79/Visit8 -> AS079_v08  native 512x512x23 @ 0.3906x0.3906x3.3000
+[231/358] Patient79/Visit9 -> AS079_v09  native 512x512x25 @ 0.3906x0.3906x3.3000
+[232/358] Patient80/Visit1 -> AS080_v01  native 512x512x28 @ 0.3906x0.3906x3.3000
+[233/358] Patient80/Visit2 -> AS080_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[234/358] Patient80/Visit3  SKIP (no axial T2)
+[235/358] Patient81/Visit1 -> AS081_v01  native 512x512x28 @ 0.3906x0.3906x3.3000
+[236/358] Patient81/Visit2 -> AS081_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[237/358] Patient81/Visit3  SKIP (no axial T2)
+[238/358] Patient81/Visit4 -> AS081_v04  native 512x512x30 @ 0.3516x0.3516x3.3000
+[239/358] Patient81/Visit5 -> AS081_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[240/358] Patient82/Visit1 -> AS082_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[241/358] Patient82/Visit2  SKIP (no axial T2)
+[242/358] Patient82/Visit3 -> AS082_v03  native 512x512x25 @ 0.3516x0.3516x3.3000
+[243/358] Patient82/Visit4 -> AS082_v04  native 256x256x23 @ 0.7031x0.7031x3.3000
+[244/358] Patient82/Visit5 -> AS082_v05  native 256x256x24 @ 0.7813x0.7812x3.3000
+[245/358] Patient82/Visit6 -> AS082_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[246/358] Patient83/Visit1 -> AS083_v01  native 320x320x25 @ 0.6250x0.6250x3.6000
+[247/358] Patient83/Visit2 -> AS083_v02  native 320x320x25 @ 0.6250x0.6250x3.6000
+[248/358] Patient83/Visit3 -> AS083_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[249/358] Patient83/Visit4 -> AS083_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[250/358] Patient83/Visit5 -> AS083_v05  native 256x256x25 @ 0.7812x0.7812x3.3000
+[251/358] Patient83/Visit6 -> AS083_v06  native 512x512x25 @ 0.3906x0.3906x3.3000
+[252/358] Patient83/Visit7 -> AS083_v07  native 512x512x23 @ 0.3906x0.3906x3.3000
+[253/358] Patient86/Visit1 -> AS086_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[254/358] Patient86/Visit2 -> AS086_v02  native 512x512x26 @ 0.3516x0.3516x3.3000
+[255/358] Patient88/Visit1 -> AS088_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[256/358] Patient88/Visit2  SKIP (no axial T2)
+[257/358] Patient88/Visit3 -> AS088_v03  native 512x512x30 @ 0.3516x0.3516x3.3000
+[258/358] Patient88/Visit4 -> AS088_v04  native 256x256x25 @ 0.7813x0.7813x3.3000
+[259/358] Patient99/Visit1 -> AS099_v01  native 240x320x30 @ 0.6250x0.6250x3.9000
+[260/358] Patient99/Visit2 -> AS099_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[261/358] Patient101/Visit1 -> AS101_v01  native 256x256x23 @ 0.7813x0.7812x3.3000
+[262/358] Patient101/Visit2 -> AS101_v02  native 256x256x23 @ 0.7812x0.7813x3.3000
+[263/358] Patient101/Visit3 -> AS101_v03  native 512x512x23 @ 0.3906x0.3906x3.3000
+[264/358] Patient102/Visit1 -> AS102_v01  native 512x512x27 @ 0.3516x0.3516x3.3000
+[265/358] Patient102/Visit2 -> AS102_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[266/358] Patient102/Visit3 -> AS102_v03  native 256x256x25 @ 0.7813x0.7812x3.3000
+[267/358] Patient102/Visit4 -> AS102_v04  native 512x512x27 @ 0.3906x0.3906x3.3000
+[268/358] Patient104/Visit1 -> AS104_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[269/358] Patient104/Visit2 -> AS104_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[270/358] Patient104/Visit3 -> AS104_v03  native 512x512x23 @ 0.3906x0.3906x3.3000
+[271/358] Patient105/Visit1 -> AS105_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[272/358] Patient105/Visit2 -> AS105_v02  native 256x256x23 @ 0.7812x0.7812x3.3000
+[273/358] Patient105/Visit3 -> AS105_v03  native 512x512x23 @ 0.3906x0.3906x3.3000
+[274/358] Patient108/Visit1 -> AS108_v01  native 512x512x30 @ 0.3906x0.3906x3.3000
+[275/358] Patient108/Visit2 -> AS108_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[276/358] Patient108/Visit3 -> AS108_v03  native 512x512x29 @ 0.4102x0.4102x3.3000
+[277/358] Patient109/Visit1 -> AS109_v01  native 512x512x29 @ 0.3516x0.3516x3.0000
+[278/358] Patient109/Visit2 -> AS109_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[279/358] Patient109/Visit3 -> AS109_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[280/358] Patient109/Visit4 -> AS109_v04  native 512x512x27 @ 0.3906x0.3906x3.3000
+[281/358] Patient109/Visit5 -> AS109_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[282/358] Patient109/Visit6 -> AS109_v06  native 512x512x23 @ 0.3906x0.3906x3.3000
+[283/358] Patient110/Visit1 -> AS110_v01  native 512x512x30 @ 0.3906x0.3906x3.3000
+[284/358] Patient110/Visit2 -> AS110_v02  native 512x512x26 @ 0.3906x0.3906x3.3000
+[285/358] Patient111/Visit1 -> AS111_v01  native 512x512x25 @ 0.3906x0.3906x3.3000
+[286/358] Patient111/Visit2 -> AS111_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[287/358] Patient111/Visit3 -> AS111_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[288/358] Patient111/Visit4 -> AS111_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[289/358] Patient111/Visit5  SKIP (no axial T2)
+[290/358] Patient111/Visit6 -> AS111_v06  native 512x512x25 @ 0.3516x0.3516x3.3000
+[291/358] Patient111/Visit7 -> AS111_v07  native 512x512x27 @ 0.3516x0.3516x3.3000
+[292/358] Patient111/Visit8 -> AS111_v08  native 256x256x26 @ 0.7813x0.7812x3.3000
+[293/358] Patient111/Visit9  SKIP (no axial T2)
+[294/358] Patient111/Visit10 -> AS111_v10  native 512x512x27 @ 0.3906x0.3906x3.3000
+[295/358] Patient112/Visit1 -> AS112_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[296/358] Patient112/Visit2 -> AS112_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[297/358] Patient112/Visit3 -> AS112_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[298/358] Patient112/Visit4  SKIP (no axial T2)
+[299/358] Patient112/Visit5 -> AS112_v05  native 512x512x23 @ 0.3516x0.3516x3.3000
+[300/358] Patient113/Visit1 -> AS113_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[301/358] Patient113/Visit2 -> AS113_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[302/358] Patient113/Visit3 -> AS113_v03  native 512x512x26 @ 0.3516x0.3516x3.3000
+[303/358] Patient114/Visit1 -> AS114_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[304/358] Patient114/Visit2 -> AS114_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[305/358] Patient114/Visit3 -> AS114_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[306/358] Patient114/Visit4 -> AS114_v04  native 512x512x23 @ 0.3516x0.3516x3.3000
+[307/358] Patient114/Visit5 -> AS114_v05  native 512x512x25 @ 0.3516x0.3516x3.3000
+[308/358] Patient114/Visit6 -> AS114_v06  native 512x512x23 @ 0.3516x0.3516x3.3000
+[309/358] Patient114/Visit7 -> AS114_v07  native 512x512x25 @ 0.3516x0.3516x3.3000
+[310/358] Patient114/Visit8 -> AS114_v08  native 512x512x25 @ 0.3516x0.3516x3.3000
+[311/358] Patient114/Visit9  SKIP (no axial T2)
+[312/358] Patient114/Visit10 -> AS114_v10  native 256x256x25 @ 0.7813x0.7812x3.3000
+[313/358] Patient114/Visit11 -> AS114_v11  native 512x512x30 @ 0.3906x0.3906x3.3000
+[314/358] Patient115/Visit1 -> AS115_v01  native 512x512x30 @ 0.3906x0.3906x3.3000
+[315/358] Patient115/Visit2 -> AS115_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[316/358] Patient116/Visit1 -> AS116_v01  native 512x512x28 @ 0.3516x0.3516x3.3000
+[317/358] Patient116/Visit2 -> AS116_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[318/358] Patient116/Visit3  SKIP (no axial T2)
+[319/358] Patient116/Visit4 -> AS116_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[320/358] Patient116/Visit5 -> AS116_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[321/358] Patient117/Visit1 -> AS117_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[322/358] Patient117/Visit2 -> AS117_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[323/358] Patient117/Visit3  SKIP (no axial T2)
+[324/358] Patient117/Visit4  SKIP (no axial T2)
+[325/358] Patient117/Visit5 -> AS117_v05  native 512x512x27 @ 0.3906x0.3906x3.3000
+[326/358] Patient118/Visit1 -> AS118_v01  native 512x512x23 @ 0.3906x0.3906x3.3000
+[327/358] Patient118/Visit2 -> AS118_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[328/358] Patient118/Visit3 -> AS118_v03  native 512x512x23 @ 0.3906x0.3906x3.3000
+[329/358] Patient122/Visit1 -> AS122_v01  native 512x512x27 @ 0.3906x0.3906x3.3000
+[330/358] Patient122/Visit2 -> AS122_v02  native 512x512x29 @ 0.3516x0.3516x3.3000
+[331/358] Patient122/Visit3 -> AS122_v03  native 512x512x25 @ 0.3516x0.3516x3.3000
+[332/358] Patient122/Visit4 -> AS122_v04  native 512x512x31 @ 0.3516x0.3516x3.3000
+[333/358] Patient122/Visit5 -> AS122_v05  native 256x256x23 @ 0.8594x0.8594x3.3000
+[334/358] Patient124/Visit1 -> AS124_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[335/358] Patient124/Visit2 -> AS124_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[336/358] Patient124/Visit3 -> AS124_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[337/358] Patient125/Visit1 -> AS125_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[338/358] Patient125/Visit2 -> AS125_v02  native 512x512x25 @ 0.3516x0.3516x3.3000
+[339/358] Patient125/Visit3 -> AS125_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[340/358] Patient125/Visit4 -> AS125_v04  native 512x512x23 @ 0.3906x0.3906x3.3000
+[341/358] Patient126/Visit1 -> AS126_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[342/358] Patient126/Visit2 -> AS126_v02  native 512x512x23 @ 0.3516x0.3516x3.3000
+[343/358] Patient126/Visit3 -> AS126_v03  native 512x512x23 @ 0.3516x0.3516x3.3000
+[344/358] Patient126/Visit4 -> AS126_v04  native 256x256x26 @ 0.7031x0.7031x3.3000
+[345/358] Patient126/Visit5 -> AS126_v05  native 512x512x23 @ 0.3906x0.3906x3.3000
+[346/358] Patient126/Visit6  SKIP (no axial T2)
+[347/358] Patient127/Visit1 -> AS127_v01  native 512x512x23 @ 0.3516x0.3516x3.3000
+[348/358] Patient127/Visit2 -> AS127_v02  native 512x512x25 @ 0.4102x0.4102x3.3000
+[349/358] Patient127/Visit3 -> AS127_v03  native 512x512x24 @ 0.3516x0.3516x3.3000
+[350/358] Patient127/Visit4 -> AS127_v04  native 512x512x25 @ 0.3516x0.3516x3.3000
+[351/358] Patient127/Visit5 -> AS127_v05  native 512x512x27 @ 0.3906x0.3906x3.3000
+[352/358] Patient127/Visit6 -> AS127_v06  native 512x512x29 @ 0.3906x0.3906x3.3000
+[353/358] Patient127/Visit7  SKIP (no axial T2)
+[354/358] Patient137/Visit1 -> AS137_v01  native 512x512x32 @ 0.3516x0.3516x3.3000
+[355/358] Patient137/Visit2 -> AS137_v02  native 512x512x23 @ 0.3906x0.3906x3.3000
+[356/358] Patient137/Visit3 -> AS137_v03  native 256x256x23 @ 0.7813x0.7812x3.3000
+[357/358] Patient138/Visit1 -> AS138_v01  native 320x288x88 @ 0.8125x0.8125x0.8000
+[358/358] Patient138/Visit2 -> AS138_v02  native 320x288x96 @ 0.8125x0.8125x0.8000
+Done. 316 scans from 76 patients written; 42 visits skipped (see skipped.csv).
+3 MC model(s) on cuda
+[1/316] AS002_v01  Blad=65.2  Bone=68.4  Obtu=70.3  Peri=23.2  Tran=20.5  Rect=51.5  Semi=21.2  Neur=7.3
+[2/316] AS002_v02  Blad=128.6  Bone=73.5  Obtu=66.4  Peri=24.1  Tran=21.8  Rect=45.4  Semi=28.8  Neur=7.4
+[3/316] AS002_v03  Blad=117.0  Bone=70.0  Obtu=72.5  Peri=23.7  Tran=24.2  Rect=36.7  Semi=21.9  Neur=7.7
+[4/316] AS002_v04  Blad=69.6  Bone=98.8  Obtu=73.6  Peri=19.6  Tran=20.4  Rect=41.0  Semi=14.8  Neur=5.7
+[5/316] AS002_v05  Blad=33.7  Bone=100.2  Obtu=67.8  Peri=15.7  Tran=24.1  Rect=32.9  Semi=16.2  Neur=6.6
+[6/316] AS002_v06  Blad=90.9  Bone=98.4  Obtu=70.4  Peri=16.5  Tran=22.1  Rect=30.2  Semi=11.1  Neur=5.9
+[7/316] AS003_v01  Blad=152.6  Bone=74.6  Obtu=77.8  Peri=20.8  Tran=22.9  Rect=57.9  Semi=9.9  Neur=4.1
+[8/316] AS003_v02  Blad=92.3  Bone=74.0  Obtu=70.6  Peri=24.0  Tran=24.1  Rect=58.0  Semi=9.9  Neur=4.3
+[9/316] AS004_v01  Blad=17.2  Bone=100.1  Obtu=73.1  Peri=25.6  Tran=23.1  Rect=51.4  Semi=10.1  Neur=4.8
+[10/316] AS004_v02  Blad=75.3  Bone=79.8  Obtu=68.0  Peri=28.7  Tran=32.6  Rect=41.1  Semi=8.6  Neur=4.4
+[11/316] AS004_v03  Blad=35.2  Bone=81.8  Obtu=67.3  Peri=30.4  Tran=34.8  Rect=41.9  Semi=8.6  Neur=4.2
+[12/316] AS007_v01  Blad=66.0  Bone=70.9  Obtu=74.8  Peri=21.3  Tran=15.7  Rect=45.1  Semi=18.7  Neur=4.3
+[13/316] AS007_v02  Blad=142.6  Bone=71.7  Obtu=76.4  Peri=22.0  Tran=15.3  Rect=51.8  Semi=19.4  Neur=4.4
+[14/316] AS007_v03  Blad=84.3  Bone=98.6  Obtu=71.0  Peri=15.3  Tran=10.3  Rect=97.4  Semi=16.3  Neur=4.9
+[15/316] AS007_v04  Blad=64.9  Bone=99.8  Obtu=74.0  Peri=15.7  Tran=9.7  Rect=93.6  Semi=17.4  Neur=5.2
+[16/316] AS007_v05  Blad=57.0  Bone=98.7  Obtu=70.7  Peri=17.2  Tran=9.7  Rect=43.7  Semi=14.8  Neur=4.2
+[17/316] AS008_v01  Blad=146.7  Bone=94.4  Obtu=73.2  Peri=19.6  Tran=21.2  Rect=76.5  Semi=18.2  Neur=4.4
+[18/316] AS008_v02  Blad=125.9  Bone=91.6  Obtu=65.0  Peri=22.7  Tran=20.1  Rect=60.1  Semi=15.7  Neur=4.3
+[19/316] AS008_v03  Blad=120.4  Bone=95.4  Obtu=69.6  Peri=16.5  Tran=18.1  Rect=78.4  Semi=15.1  Neur=5.3
+[20/316] AS011_v01  Blad=94.0  Bone=97.4  Obtu=69.4  Peri=28.1  Tran=19.5  Rect=65.6  Semi=17.8  Neur=5.7
+[21/316] AS011_v02  Blad=163.9  Bone=72.2  Obtu=73.1  Peri=31.3  Tran=22.0  Rect=60.1  Semi=16.1  Neur=5.5
+[22/316] AS011_v03  Blad=105.7  Bone=72.2  Obtu=74.5  Peri=29.3  Tran=20.1  Rect=58.2  Semi=11.4  Neur=4.8
+[23/316] AS011_v04  Blad=51.2  Bone=74.5  Obtu=81.7  Peri=34.8  Tran=22.4  Rect=82.4  Semi=19.5  Neur=5.5
+[24/316] AS011_v05  Blad=137.8  Bone=98.1  Obtu=76.8  Peri=32.6  Tran=25.8  Rect=68.5  Semi=14.3  Neur=4.5
+[25/316] AS011_v06  Blad=160.2  Bone=97.8  Obtu=73.9  Peri=36.3  Tran=31.5  Rect=96.8  Semi=18.1  Neur=5.6
+[26/316] AS012_v01  Blad=48.5  Bone=85.8  Obtu=94.9  Peri=19.1  Tran=141.3  Rect=58.8  Semi=5.7  Neur=2.0
+[27/316] AS012_v02  Blad=58.0  Bone=54.3  Obtu=95.7  Peri=19.6  Tran=134.1  Rect=37.6  Semi=7.8  Neur=5.7
+[28/316] AS012_v03  Blad=65.5  Bone=54.1  Obtu=94.7  Peri=19.4  Tran=148.8  Rect=37.8  Semi=7.7  Neur=4.2
+[29/316] AS012_v04  Blad=73.3  Bone=85.5  Obtu=84.7  Peri=22.2  Tran=150.1  Rect=108.5  Semi=6.1  Neur=4.2
+[30/316] AS013_v01  Blad=160.0  Bone=77.8  Obtu=77.8  Peri=19.5  Tran=26.5  Rect=51.0  Semi=13.0  Neur=3.9
+[31/316] AS013_v02  Blad=101.6  Bone=75.0  Obtu=82.2  Peri=25.6  Tran=33.5  Rect=72.7  Semi=11.6  Neur=5.2
+[32/316] AS013_v03  Blad=135.0  Bone=77.6  Obtu=80.6  Peri=25.2  Tran=36.7  Rect=44.7  Semi=13.3  Neur=3.6
+[33/316] AS013_v04  Blad=143.1  Bone=105.8  Obtu=74.1  Peri=22.0  Tran=54.1  Rect=98.8  Semi=14.9  Neur=6.9
+[34/316] AS013_v05  Blad=101.2  Bone=104.4  Obtu=72.8  Peri=26.0  Tran=61.7  Rect=72.3  Semi=11.6  Neur=6.2
+[35/316] AS013_v06  Blad=133.1  Bone=104.5  Obtu=76.0  Peri=23.6  Tran=54.5  Rect=73.3  Semi=13.2  Neur=5.0
+[36/316] AS016_v01  Blad=85.3  Bone=98.8  Obtu=81.8  Peri=20.8  Tran=19.0  Rect=156.7  Semi=13.6  Neur=4.9
+[37/316] AS016_v02  Blad=90.1  Bone=62.4  Obtu=72.7  Peri=27.5  Tran=17.2  Rect=83.3  Semi=14.9  Neur=4.7
+[38/316] AS016_v03  Blad=77.8  Bone=69.0  Obtu=72.9  Peri=26.4  Tran=21.0  Rect=78.4  Semi=14.6  Neur=5.3
+[39/316] AS016_v04  Blad=65.3  Bone=54.0  Obtu=64.7  Peri=26.8  Tran=19.5  Rect=50.4  Semi=15.5  Neur=4.3
+[40/316] AS016_v05  Blad=64.8  Bone=71.0  Obtu=82.0  Peri=31.4  Tran=46.2  Rect=74.5  Semi=21.7  Neur=7.3
+[41/316] AS017_v01  Blad=51.8  Bone=58.5  Obtu=68.7  Peri=19.0  Tran=14.8  Rect=79.5  Semi=4.9  Neur=5.2
+[42/316] AS017_v02  Blad=62.1  Bone=59.4  Obtu=73.9  Peri=21.5  Tran=14.0  Rect=46.6  Semi=8.7  Neur=4.6
+[43/316] AS017_v04  Blad=120.3  Bone=61.1  Obtu=80.5  Peri=20.7  Tran=17.5  Rect=53.4  Semi=10.9  Neur=5.0
+[44/316] AS017_v05  Blad=78.1  Bone=81.1  Obtu=76.9  Peri=22.5  Tran=19.3  Rect=74.5  Semi=7.1  Neur=5.1
+[45/316] AS018_v01  Blad=138.3  Bone=83.6  Obtu=77.6  Peri=21.8  Tran=23.8  Rect=55.6  Semi=14.5  Neur=5.7
+[46/316] AS018_v02  Blad=100.9  Bone=54.3  Obtu=78.0  Peri=26.8  Tran=35.3  Rect=49.1  Semi=12.3  Neur=5.8
+[47/316] AS018_v03  Blad=87.9  Bone=52.9  Obtu=76.8  Peri=20.3  Tran=34.3  Rect=76.2  Semi=13.0  Neur=5.3
+[48/316] AS018_v04  Blad=64.7  Bone=54.1  Obtu=70.1  Peri=21.2  Tran=33.3  Rect=55.7  Semi=19.8  Neur=5.0
+[49/316] AS018_v05  Blad=88.8  Bone=54.0  Obtu=64.7  Peri=19.6  Tran=29.4  Rect=65.7  Semi=14.2  Neur=4.1
+[50/316] AS020_v01  Blad=47.7  Bone=65.3  Obtu=65.8  Peri=31.0  Tran=50.0  Rect=83.0  Semi=24.2  Neur=4.9
+[51/316] AS020_v02  Blad=86.1  Bone=64.2  Obtu=56.3  Peri=31.7  Tran=54.7  Rect=40.3  Semi=28.3  Neur=3.3
+[52/316] AS020_v03  Blad=50.7  Bone=63.8  Obtu=60.9  Peri=35.3  Tran=62.2  Rect=89.7  Semi=32.5  Neur=4.7
+[53/316] AS020_v04  Blad=46.4  Bone=64.0  Obtu=52.8  Peri=26.7  Tran=50.9  Rect=129.9  Semi=33.3  Neur=2.5
+[54/316] AS020_v05  Blad=32.4  Bone=84.4  Obtu=45.3  Peri=25.6  Tran=50.2  Rect=79.8  Semi=30.0  Neur=3.7
+[55/316] AS022_v01  Blad=34.7  Bone=92.8  Obtu=99.2  Peri=26.5  Tran=62.4  Rect=70.2  Semi=19.2  Neur=8.6
+[56/316] AS022_v02  Blad=54.2  Bone=56.7  Obtu=110.1  Peri=30.2  Tran=74.6  Rect=65.9  Semi=14.1  Neur=5.4
+[57/316] AS022_v03  Blad=51.2  Bone=55.6  Obtu=96.5  Peri=26.2  Tran=84.9  Rect=142.1  Semi=16.4  Neur=6.0
+[58/316] AS022_v04  Blad=129.7  Bone=59.1  Obtu=107.7  Peri=26.4  Tran=91.2  Rect=73.5  Semi=18.6  Neur=8.2
+[59/316] AS022_v05  Blad=49.4  Bone=91.5  Obtu=94.5  Peri=19.2  Tran=93.8  Rect=40.6  Semi=13.6  Neur=1.9
+[60/316] AS022_v06  Blad=61.6  Bone=90.6  Obtu=94.5  Peri=30.9  Tran=111.1  Rect=107.0  Semi=21.4  Neur=5.7
+[61/316] AS023_v01  Blad=49.3  Bone=74.5  Obtu=74.1  Peri=17.6  Tran=67.0  Rect=79.9  Semi=10.1  Neur=5.1
+[62/316] AS023_v03  Blad=64.0  Bone=74.3  Obtu=77.0  Peri=19.4  Tran=84.7  Rect=61.8  Semi=9.9  Neur=6.2
+[63/316] AS027_v01  Blad=83.7  Bone=61.9  Obtu=84.9  Peri=29.7  Tran=39.8  Rect=96.6  Semi=19.8  Neur=6.1
+[64/316] AS027_v02  Blad=107.3  Bone=62.6  Obtu=85.0  Peri=30.7  Tran=50.5  Rect=75.1  Semi=21.7  Neur=7.0
+[65/316] AS027_v04  Blad=28.9  Bone=97.9  Obtu=89.4  Peri=28.8  Tran=68.8  Rect=86.0  Semi=18.6  Neur=5.1
+[66/316] AS027_v05  Blad=37.1  Bone=97.4  Obtu=85.4  Peri=28.7  Tran=77.6  Rect=98.9  Semi=18.2  Neur=5.0
+[67/316] AS027_v06  Blad=28.1  Bone=98.7  Obtu=89.2  Peri=29.1  Tran=90.2  Rect=153.7  Semi=17.1  Neur=4.4
+[68/316] AS030_v01  Blad=96.5  Bone=96.8  Obtu=77.0  Peri=26.0  Tran=34.6  Rect=70.8  Semi=17.6  Neur=5.1
+[69/316] AS030_v02  Blad=59.8  Bone=79.5  Obtu=73.9  Peri=24.9  Tran=42.4  Rect=41.7  Semi=18.9  Neur=6.7
+[70/316] AS032_v01  Blad=131.0  Bone=56.4  Obtu=99.9  Peri=26.7  Tran=22.8  Rect=147.7  Semi=8.3  Neur=6.1
+[71/316] AS032_v04  Blad=153.2  Bone=88.8  Obtu=104.2  Peri=28.0  Tran=27.7  Rect=134.9  Semi=12.5  Neur=5.1
+[72/316] AS032_v05  Blad=103.1  Bone=86.0  Obtu=93.1  Peri=29.1  Tran=30.1  Rect=110.6  Semi=10.6  Neur=5.9
+[73/316] AS033_v01  Blad=53.0  Bone=49.0  Obtu=85.0  Peri=28.3  Tran=15.7  Rect=52.9  Semi=12.4  Neur=7.3
+[74/316] AS033_v03  Blad=14.6  Bone=45.2  Obtu=78.5  Peri=29.0  Tran=16.1  Rect=50.1  Semi=8.5  Neur=7.3
+[75/316] AS035_v01  Blad=36.7  Bone=88.2  Obtu=74.7  Peri=16.7  Tran=6.2  Rect=38.3  Semi=9.5  Neur=5.2
+[76/316] AS035_v02  Blad=133.2  Bone=75.2  Obtu=87.0  Peri=12.0  Tran=6.9  Rect=44.1  Semi=11.8  Neur=4.7
+[77/316] AS035_v03  Blad=39.9  Bone=59.2  Obtu=71.8  Peri=15.4  Tran=8.3  Rect=36.9  Semi=8.6  Neur=5.5
+[78/316] AS035_v04  Blad=44.0  Bone=75.4  Obtu=86.8  Peri=14.9  Tran=9.1  Rect=44.7  Semi=15.5  Neur=5.3
+[79/316] AS035_v05  Blad=52.1  Bone=76.0  Obtu=85.1  Peri=13.0  Tran=7.9  Rect=40.5  Semi=13.3  Neur=5.0
+[80/316] AS035_v06  Blad=46.4  Bone=104.7  Obtu=86.7  Peri=13.4  Tran=5.0  Rect=64.0  Semi=16.1  Neur=5.5
+[81/316] AS036_v01  Blad=47.7  Bone=62.2  Obtu=86.0  Peri=21.9  Tran=18.4  Rect=116.1  Semi=8.8  Neur=4.4
+[82/316] AS036_v02  Blad=90.4  Bone=64.2  Obtu=87.1  Peri=21.7  Tran=18.3  Rect=59.4  Semi=14.2  Neur=5.0
+[83/316] AS036_v03  Blad=62.0  Bone=63.1  Obtu=87.9  Peri=22.7  Tran=20.8  Rect=90.8  Semi=12.7  Neur=5.5
+[84/316] AS036_v04  Blad=82.2  Bone=65.7  Obtu=83.7  Peri=24.3  Tran=23.6  Rect=103.4  Semi=13.1  Neur=5.1
+[85/316] AS038_v01  Blad=25.6  Bone=94.1  Obtu=52.5  Peri=24.0  Tran=25.6  Rect=34.2  Semi=8.9  Neur=5.4
+[86/316] AS038_v02  Blad=68.9  Bone=95.3  Obtu=55.1  Peri=23.4  Tran=27.2  Rect=47.2  Semi=11.5  Neur=5.5
+[87/316] AS038_v03  Blad=24.3  Bone=96.0  Obtu=55.1  Peri=21.9  Tran=19.9  Rect=39.0  Semi=8.1  Neur=5.6
+[88/316] AS038_v04  Blad=42.7  Bone=79.8  Obtu=54.8  Peri=17.5  Tran=16.9  Rect=31.0  Semi=9.5  Neur=5.7
+[89/316] AS038_v05  Blad=44.0  Bone=78.5  Obtu=57.0  Peri=16.3  Tran=17.1  Rect=36.6  Semi=10.4  Neur=6.2
+[90/316] AS038_v06  Blad=36.1  Bone=80.5  Obtu=58.8  Peri=17.3  Tran=16.7  Rect=62.9  Semi=11.2  Neur=5.8
+[91/316] AS038_v07  Blad=25.7  Bone=75.4  Obtu=52.4  Peri=15.8  Tran=17.7  Rect=54.4  Semi=8.7  Neur=5.7
+[92/316] AS038_v09  Blad=26.8  Bone=77.8  Obtu=53.5  Peri=12.5  Tran=19.1  Rect=52.3  Semi=10.6  Neur=4.6
+[93/316] AS040_v01  Blad=53.8  Bone=89.6  Obtu=78.1  Peri=20.4  Tran=15.5  Rect=48.0  Semi=3.7  Neur=5.1
+[94/316] AS040_v02  Blad=51.6  Bone=63.6  Obtu=81.4  Peri=27.3  Tran=18.0  Rect=58.8  Semi=8.1  Neur=4.9
+[95/316] AS040_v03  Blad=148.4  Bone=63.8  Obtu=94.3  Peri=26.9  Tran=18.6  Rect=76.3  Semi=15.8  Neur=5.1
+[96/316] AS040_v04  Blad=57.4  Bone=96.2  Obtu=84.2  Peri=28.5  Tran=25.9  Rect=51.2  Semi=11.3  Neur=4.5
+[97/316] AS041_v01  Blad=73.4  Bone=55.2  Obtu=70.2  Peri=13.7  Tran=9.6  Rect=72.5  Semi=13.6  Neur=6.1
+[98/316] AS041_v02  Blad=63.3  Bone=49.6  Obtu=64.5  Peri=17.4  Tran=11.3  Rect=50.2  Semi=13.8  Neur=6.6
+[99/316] AS041_v04  Blad=100.5  Bone=54.1  Obtu=65.0  Peri=12.2  Tran=10.0  Rect=55.9  Semi=13.7  Neur=5.5
+[100/316] AS041_v05  Blad=42.5  Bone=81.7  Obtu=56.0  Peri=15.6  Tran=12.1  Rect=34.0  Semi=12.3  Neur=5.8
+[101/316] AS042_v01  Blad=100.5  Bone=82.1  Obtu=63.8  Peri=20.5  Tran=25.3  Rect=28.1  Semi=11.8  Neur=5.2
+[102/316] AS042_v02  Blad=65.6  Bone=96.2  Obtu=71.1  Peri=21.1  Tran=29.1  Rect=32.3  Semi=11.2  Neur=5.4
+[103/316] AS042_v03  Blad=94.1  Bone=81.5  Obtu=65.0  Peri=20.8  Tran=33.1  Rect=29.2  Semi=10.9  Neur=5.6
+[104/316] AS042_v04  Blad=37.9  Bone=80.7  Obtu=68.8  Peri=21.3  Tran=38.8  Rect=60.1  Semi=11.0  Neur=4.8
+[105/316] AS042_v05  Blad=14.8  Bone=101.2  Obtu=62.0  Peri=21.2  Tran=51.4  Rect=36.3  Semi=9.3  Neur=4.7
+[106/316] AS042_v06  Blad=81.0  Bone=101.4  Obtu=60.4  Peri=21.6  Tran=56.4  Rect=29.5  Semi=12.1  Neur=5.2
+[107/316] AS043_v01  Blad=71.1  Bone=54.2  Obtu=106.6  Peri=20.4  Tran=12.0  Rect=119.6  Semi=4.0  Neur=1.4
+[108/316] AS043_v02  Blad=60.9  Bone=91.3  Obtu=111.7  Peri=19.6  Tran=16.0  Rect=53.9  Semi=12.8  Neur=4.9
+[109/316] AS043_v03  Blad=66.4  Bone=90.9  Obtu=106.8  Peri=20.8  Tran=17.5  Rect=50.6  Semi=14.1  Neur=5.5
+[110/316] AS043_v04  Blad=116.9  Bone=91.3  Obtu=101.1  Peri=21.1  Tran=19.2  Rect=84.4  Semi=16.2  Neur=5.2
+[111/316] AS043_v06  Blad=80.6  Bone=51.2  Obtu=101.6  Peri=19.7  Tran=15.5  Rect=87.3  Semi=10.6  Neur=2.2
+[112/316] AS043_v07  Blad=20.1  Bone=57.7  Obtu=110.1  Peri=20.2  Tran=24.8  Rect=43.7  Semi=18.4  Neur=2.2
+[113/316] AS043_v08  Blad=42.6  Bone=56.4  Obtu=106.2  Peri=15.4  Tran=12.9  Rect=87.4  Semi=16.6  Neur=2.3
+[114/316] AS043_v09  Blad=38.9  Bone=88.9  Obtu=111.4  Peri=13.9  Tran=13.5  Rect=63.7  Semi=21.0  Neur=3.1
+[115/316] AS044_v01  Blad=69.5  Bone=61.3  Obtu=89.5  Peri=19.0  Tran=10.8  Rect=59.7  Semi=11.5  Neur=5.8
+[116/316] AS044_v02  Blad=53.7  Bone=63.3  Obtu=89.5  Peri=19.8  Tran=12.1  Rect=49.1  Semi=14.7  Neur=5.2
+[117/316] AS044_v03  Blad=46.2  Bone=94.9  Obtu=94.9  Peri=18.8  Tran=10.9  Rect=46.4  Semi=12.8  Neur=3.8
+[118/316] AS044_v04  Blad=72.8  Bone=99.3  Obtu=92.6  Peri=20.0  Tran=11.8  Rect=120.0  Semi=12.1  Neur=5.1
+[119/316] AS050_v01  Blad=188.7  Bone=80.3  Obtu=79.2  Peri=21.1  Tran=35.5  Rect=77.0  Semi=11.9  Neur=3.4
+[120/316] AS050_v02  Blad=111.3  Bone=52.7  Obtu=88.5  Peri=19.6  Tran=21.8  Rect=67.4  Semi=9.9  Neur=6.3
+[121/316] AS050_v03  Blad=151.2  Bone=52.5  Obtu=87.9  Peri=18.2  Tran=23.1  Rect=135.2  Semi=12.8  Neur=7.3
+[122/316] AS050_v04  Blad=170.9  Bone=51.9  Obtu=91.2  Peri=19.8  Tran=26.8  Rect=103.3  Semi=12.9  Neur=7.3
+[123/316] AS050_v05  Blad=141.4  Bone=81.0  Obtu=85.1  Peri=19.9  Tran=29.2  Rect=106.8  Semi=13.8  Neur=6.3
+[124/316] AS051_v01  Blad=66.7  Bone=98.9  Obtu=85.1  Peri=25.7  Tran=21.5  Rect=54.8  Semi=13.3  Neur=4.4
+[125/316] AS051_v02  Blad=53.7  Bone=96.5  Obtu=82.6  Peri=23.4  Tran=22.3  Rect=87.7  Semi=13.6  Neur=5.7
+[126/316] AS051_v03  Blad=55.2  Bone=67.3  Obtu=82.6  Peri=22.8  Tran=25.2  Rect=79.8  Semi=14.6  Neur=5.4
+[127/316] AS051_v04  Blad=33.5  Bone=67.0  Obtu=78.6  Peri=24.4  Tran=26.6  Rect=93.1  Semi=14.8  Neur=5.8
+[128/316] AS051_v05  Blad=27.7  Bone=69.2  Obtu=75.4  Peri=20.4  Tran=27.7  Rect=168.7  Semi=14.9  Neur=6.3
+[129/316] AS053_v01  Blad=51.3  Bone=90.9  Obtu=73.2  Peri=24.8  Tran=33.1  Rect=54.7  Semi=12.2  Neur=6.7
+[130/316] AS053_v02  Blad=61.2  Bone=92.4  Obtu=77.8  Peri=21.7  Tran=41.4  Rect=113.6  Semi=13.1  Neur=6.0
+[131/316] AS053_v03  Blad=42.7  Bone=91.7  Obtu=75.1  Peri=23.9  Tran=44.8  Rect=95.2  Semi=10.2  Neur=6.2
+[132/316] AS053_v05  Blad=80.8  Bone=115.5  Obtu=72.2  Peri=26.2  Tran=67.4  Rect=48.4  Semi=14.4  Neur=7.6
+[133/316] AS055_v01  Blad=40.2  Bone=58.6  Obtu=94.2  Peri=20.4  Tran=13.5  Rect=40.8  Semi=15.0  Neur=5.4
+[134/316] AS055_v02  Blad=88.7  Bone=60.0  Obtu=97.2  Peri=19.2  Tran=14.0  Rect=80.0  Semi=18.1  Neur=5.8
+[135/316] AS055_v03  Blad=88.1  Bone=59.3  Obtu=95.9  Peri=21.7  Tran=15.5  Rect=37.0  Semi=19.8  Neur=6.0
+[136/316] AS056_v01  Blad=37.4  Bone=42.1  Obtu=92.4  Peri=26.2  Tran=17.1  Rect=52.1  Semi=10.6  Neur=5.5
+[137/316] AS056_v02  Blad=50.8  Bone=46.7  Obtu=99.0  Peri=24.0  Tran=17.8  Rect=65.6  Semi=14.2  Neur=7.0
+[138/316] AS056_v04  Blad=78.9  Bone=49.0  Obtu=107.9  Peri=26.9  Tran=17.3  Rect=63.8  Semi=16.3  Neur=6.2
+[139/316] AS056_v05  Blad=90.4  Bone=50.4  Obtu=101.1  Peri=25.3  Tran=19.4  Rect=55.1  Semi=18.4  Neur=6.8
+[140/316] AS057_v01  Blad=47.1  Bone=55.9  Obtu=76.2  Peri=17.4  Tran=16.1  Rect=84.4  Semi=13.4  Neur=6.3
+[141/316] AS057_v02  Blad=42.5  Bone=94.4  Obtu=80.3  Peri=18.5  Tran=10.1  Rect=113.2  Semi=6.9  Neur=3.5
+[142/316] AS057_v03  Blad=66.4  Bone=46.2  Obtu=73.8  Peri=21.1  Tran=14.6  Rect=77.9  Semi=10.1  Neur=5.2
+[143/316] AS057_v04  Blad=174.9  Bone=64.0  Obtu=93.7  Peri=15.1  Tran=13.7  Rect=110.8  Semi=24.7  Neur=5.9
+[144/316] AS059_v01  Blad=77.0  Bone=101.2  Obtu=83.9  Peri=30.7  Tran=35.7  Rect=42.3  Semi=11.6  Neur=2.4
+[145/316] AS059_v02  Blad=19.0  Bone=74.7  Obtu=76.0  Peri=26.2  Tran=32.6  Rect=81.6  Semi=10.3  Neur=4.1
+[146/316] AS059_v03  Blad=17.1  Bone=74.6  Obtu=66.2  Peri=23.3  Tran=34.4  Rect=47.7  Semi=10.3  Neur=3.5
+[147/316] AS059_v04  Blad=31.5  Bone=74.4  Obtu=73.5  Peri=27.6  Tran=36.9  Rect=51.4  Semi=10.2  Neur=4.0
+[148/316] AS059_v06  Blad=32.4  Bone=100.2  Obtu=71.2  Peri=26.3  Tran=40.1  Rect=72.0  Semi=9.2  Neur=4.1
+[149/316] AS060_v01  Blad=40.6  Bone=60.5  Obtu=50.8  Peri=19.0  Tran=45.4  Rect=39.7  Semi=6.5  Neur=4.8
+[150/316] AS060_v02  Blad=31.6  Bone=78.1  Obtu=65.6  Peri=22.5  Tran=45.0  Rect=88.3  Semi=3.9  Neur=5.2
+[151/316] AS060_v03  Blad=42.7  Bone=76.5  Obtu=53.4  Peri=21.6  Tran=44.9  Rect=42.9  Semi=7.2  Neur=4.7
+[152/316] AS060_v04  Blad=45.6  Bone=75.2  Obtu=51.5  Peri=22.0  Tran=59.0  Rect=81.2  Semi=4.7  Neur=4.5
+[153/316] AS060_v05  Blad=15.4  Bone=88.4  Obtu=57.5  Peri=23.6  Tran=66.3  Rect=37.1  Semi=2.3  Neur=3.6
+[154/316] AS062_v01  Blad=52.3  Bone=50.9  Obtu=76.3  Peri=25.8  Tran=20.9  Rect=80.8  Semi=15.4  Neur=6.8
+[155/316] AS062_v04  Blad=35.0  Bone=54.3  Obtu=79.2  Peri=25.7  Tran=24.5  Rect=84.6  Semi=14.2  Neur=7.0
+[156/316] AS062_v05  Blad=103.2  Bone=96.1  Obtu=89.3  Peri=24.6  Tran=25.8  Rect=40.7  Semi=24.3  Neur=5.6
+[157/316] AS062_v06  Blad=130.1  Bone=96.0  Obtu=84.1  Peri=27.1  Tran=30.6  Rect=91.6  Semi=22.1  Neur=6.4
+[158/316] AS062_v07  Blad=117.3  Bone=95.4  Obtu=86.4  Peri=28.2  Tran=29.3  Rect=76.0  Semi=15.6  Neur=6.0
+[159/316] AS063_v01  Blad=37.1  Bone=60.2  Obtu=67.6  Peri=21.3  Tran=49.2  Rect=67.6  Semi=15.3  Neur=5.5
+[160/316] AS063_v02  Blad=68.1  Bone=59.4  Obtu=72.8  Peri=22.4  Tran=54.9  Rect=100.2  Semi=10.0  Neur=6.6
+[161/316] AS067_v01  Blad=83.2  Bone=72.2  Obtu=74.4  Peri=25.8  Tran=35.0  Rect=55.7  Semi=10.9  Neur=5.3
+[162/316] AS067_v02  Blad=86.2  Bone=76.1  Obtu=78.7  Peri=28.2  Tran=35.3  Rect=63.0  Semi=14.7  Neur=5.9
+[163/316] AS067_v03  Blad=80.4  Bone=74.4  Obtu=80.5  Peri=27.7  Tran=40.0  Rect=57.9  Semi=15.3  Neur=5.4
+[164/316] AS067_v05  Blad=75.1  Bone=97.7  Obtu=75.1  Peri=22.8  Tran=39.0  Rect=38.4  Semi=10.0  Neur=4.8
+[165/316] AS067_v06  Blad=88.5  Bone=97.6  Obtu=80.0  Peri=25.1  Tran=34.2  Rect=46.6  Semi=12.9  Neur=5.8
+[166/316] AS067_v07  Blad=119.0  Bone=99.0  Obtu=72.3  Peri=24.8  Tran=56.9  Rect=42.9  Semi=14.9  Neur=6.1
+[167/316] AS068_v01  Blad=56.4  Bone=64.5  Obtu=65.0  Peri=21.5  Tran=12.0  Rect=39.6  Semi=17.5  Neur=6.5
+[168/316] AS068_v02  Blad=39.7  Bone=63.4  Obtu=67.7  Peri=19.0  Tran=13.5  Rect=131.4  Semi=8.6  Neur=4.7
+[169/316] AS068_v03  Blad=27.8  Bone=67.0  Obtu=68.7  Peri=20.4  Tran=11.0  Rect=35.7  Semi=15.2  Neur=3.5
+[170/316] AS068_v04  Blad=23.0  Bone=91.6  Obtu=62.7  Peri=19.8  Tran=13.9  Rect=48.2  Semi=12.1  Neur=5.2
+[171/316] AS068_v05  Blad=62.3  Bone=93.2  Obtu=64.1  Peri=16.9  Tran=12.5  Rect=34.7  Semi=14.6  Neur=4.2
+[172/316] AS068_v06  Blad=74.3  Bone=96.8  Obtu=66.0  Peri=15.4  Tran=9.9  Rect=84.4  Semi=11.8  Neur=3.3
+[173/316] AS069_v01  Blad=60.9  Bone=69.5  Obtu=70.6  Peri=28.0  Tran=48.7  Rect=29.5  Semi=11.5  Neur=4.4
+[174/316] AS069_v04  Blad=34.0  Bone=70.1  Obtu=70.7  Peri=29.1  Tran=70.1  Rect=24.6  Semi=10.4  Neur=4.6
+[175/316] AS070_v01  Blad=32.2  Bone=70.5  Obtu=72.1  Peri=26.1  Tran=20.0  Rect=34.7  Semi=9.8  Neur=3.9
+[176/316] AS070_v02  Blad=43.1  Bone=71.2  Obtu=72.2  Peri=25.8  Tran=23.0  Rect=50.4  Semi=9.5  Neur=3.8
+[177/316] AS070_v03  Blad=79.9  Bone=92.3  Obtu=70.9  Peri=28.0  Tran=30.1  Rect=47.6  Semi=11.2  Neur=3.2
+[178/316] AS070_v04  Blad=43.6  Bone=93.7  Obtu=72.3  Peri=25.0  Tran=34.7  Rect=55.1  Semi=8.4  Neur=3.7
+[179/316] AS070_v05  Blad=45.1  Bone=93.0  Obtu=69.5  Peri=24.9  Tran=40.5  Rect=72.3  Semi=10.3  Neur=3.6
+[180/316] AS071_v01  Blad=34.3  Bone=44.0  Obtu=100.9  Peri=17.4  Tran=11.5  Rect=122.6  Semi=10.5  Neur=3.3
+[181/316] AS071_v02  Blad=114.9  Bone=42.1  Obtu=87.7  Peri=18.2  Tran=7.9  Rect=65.1  Semi=15.3  Neur=3.2
+[182/316] AS072_v01  Blad=60.8  Bone=97.7  Obtu=68.4  Peri=23.4  Tran=127.0  Rect=30.4  Semi=11.0  Neur=3.0
+[183/316] AS072_v02  Blad=45.2  Bone=70.1  Obtu=69.2  Peri=22.6  Tran=108.7  Rect=43.3  Semi=9.4  Neur=4.6
+[184/316] AS073_v01  Blad=18.0  Bone=55.1  Obtu=77.0  Peri=26.2  Tran=34.4  Rect=57.4  Semi=9.4  Neur=5.7
+[185/316] AS073_v02  Blad=10.7  Bone=55.6  Obtu=80.3  Peri=26.0  Tran=36.4  Rect=71.3  Semi=12.3  Neur=6.3
+[186/316] AS075_v01  Blad=151.3  Bone=65.1  Obtu=55.6  Peri=15.0  Tran=55.1  Rect=115.9  Semi=4.9  Neur=4.0
+[187/316] AS075_v02  Blad=271.9  Bone=64.8  Obtu=49.7  Peri=10.7  Tran=44.4  Rect=130.0  Semi=10.1  Neur=3.4
+[188/316] AS076_v01  Blad=56.0  Bone=97.4  Obtu=92.4  Peri=28.9  Tran=26.1  Rect=75.5  Semi=15.7  Neur=5.7
+[189/316] AS076_v02  Blad=67.9  Bone=63.3  Obtu=87.9  Peri=26.9  Tran=30.7  Rect=54.3  Semi=17.1  Neur=5.0
+[190/316] AS076_v04  Blad=66.7  Bone=61.5  Obtu=92.7  Peri=26.0  Tran=33.9  Rect=85.3  Semi=19.0  Neur=7.6
+[191/316] AS076_v05  Blad=45.7  Bone=73.1  Obtu=81.7  Peri=23.5  Tran=34.6  Rect=51.1  Semi=12.5  Neur=6.6
+[192/316] AS078_v01  Blad=82.0  Bone=65.3  Obtu=56.7  Peri=26.1  Tran=34.4  Rect=54.7  Semi=12.6  Neur=7.8
+[193/316] AS078_v02  Blad=110.5  Bone=64.8  Obtu=63.8  Peri=24.0  Tran=34.3  Rect=68.5  Semi=11.1  Neur=5.8
+[194/316] AS078_v03  Blad=90.1  Bone=66.1  Obtu=61.3  Peri=25.4  Tran=35.8  Rect=52.8  Semi=10.9  Neur=6.0
+[195/316] AS079_v01  Blad=66.0  Bone=79.6  Obtu=62.9  Peri=15.1  Tran=9.2  Rect=57.7  Semi=10.1  Neur=5.5
+[196/316] AS079_v02  Blad=39.7  Bone=79.3  Obtu=59.2  Peri=15.7  Tran=9.6  Rect=40.7  Semi=10.6  Neur=5.9
+[197/316] AS079_v04  Blad=95.6  Bone=82.0  Obtu=64.5  Peri=14.3  Tran=9.1  Rect=55.8  Semi=12.1  Neur=5.0
+[198/316] AS079_v05  Blad=19.8  Bone=80.4  Obtu=61.7  Peri=14.5  Tran=11.8  Rect=44.7  Semi=10.6  Neur=5.3
+[199/316] AS079_v06  Blad=31.5  Bone=100.6  Obtu=65.5  Peri=10.3  Tran=8.7  Rect=39.1  Semi=11.7  Neur=6.0
+[200/316] AS079_v07  Blad=43.2  Bone=94.2  Obtu=59.0  Peri=9.4  Tran=8.8  Rect=44.5  Semi=11.9  Neur=7.1
+[201/316] AS079_v08  Blad=52.0  Bone=102.0  Obtu=66.4  Peri=7.4  Tran=9.0  Rect=43.2  Semi=12.7  Neur=7.0
+[202/316] AS079_v09  Blad=21.3  Bone=101.6  Obtu=65.0  Peri=9.7  Tran=5.2  Rect=39.6  Semi=7.1  Neur=5.0
+[203/316] AS080_v01  Blad=56.8  Bone=95.6  Obtu=105.1  Peri=22.0  Tran=19.0  Rect=90.6  Semi=9.1  Neur=6.4
+[204/316] AS080_v02  Blad=60.9  Bone=47.9  Obtu=87.9  Peri=18.5  Tran=20.7  Rect=44.5  Semi=8.6  Neur=6.7
+[205/316] AS081_v01  Blad=56.0  Bone=97.4  Obtu=92.4  Peri=28.9  Tran=26.1  Rect=75.5  Semi=15.7  Neur=5.7
+[206/316] AS081_v02  Blad=67.9  Bone=63.3  Obtu=87.9  Peri=26.9  Tran=30.7  Rect=54.3  Semi=17.1  Neur=5.0
+[207/316] AS081_v04  Blad=66.7  Bone=61.5  Obtu=92.7  Peri=26.0  Tran=33.9  Rect=85.3  Semi=19.0  Neur=7.6
+[208/316] AS081_v05  Blad=45.7  Bone=73.1  Obtu=81.7  Peri=23.5  Tran=34.6  Rect=51.1  Semi=12.5  Neur=6.6
+[209/316] AS082_v01  Blad=102.5  Bone=83.0  Obtu=58.3  Peri=20.1  Tran=15.7  Rect=40.4  Semi=10.6  Neur=4.7
+[210/316] AS082_v03  Blad=80.4  Bone=82.7  Obtu=59.3  Peri=18.4  Tran=16.8  Rect=56.3  Semi=12.0  Neur=4.4
+[211/316] AS082_v04  Blad=121.7  Bone=83.7  Obtu=52.0  Peri=17.5  Tran=18.9  Rect=50.0  Semi=10.9  Neur=6.3
+[212/316] AS082_v05  Blad=80.5  Bone=106.9  Obtu=51.8  Peri=16.8  Tran=17.5  Rect=43.0  Semi=13.1  Neur=5.7
+[213/316] AS082_v06  Blad=53.9  Bone=105.9  Obtu=54.7  Peri=15.1  Tran=14.4  Rect=65.8  Semi=12.3  Neur=3.9
+[214/316] AS083_v01  Blad=34.5  Bone=75.0  Obtu=75.8  Peri=21.1  Tran=18.0  Rect=34.7  Semi=12.9  Neur=6.4
+[215/316] AS083_v02  Blad=57.2  Bone=96.7  Obtu=92.7  Peri=25.8  Tran=33.1  Rect=62.9  Semi=16.0  Neur=5.3
+[216/316] AS083_v03  Blad=28.4  Bone=62.2  Obtu=99.2  Peri=30.8  Tran=36.7  Rect=44.4  Semi=12.0  Neur=5.6
+[217/316] AS083_v04  Blad=58.0  Bone=62.4  Obtu=95.4  Peri=29.2  Tran=38.2  Rect=51.8  Semi=15.4  Neur=5.9
+[218/316] AS083_v05  Blad=38.9  Bone=93.3  Obtu=95.9  Peri=30.6  Tran=43.7  Rect=53.9  Semi=14.9  Neur=6.2
+[219/316] AS083_v06  Blad=24.8  Bone=93.0  Obtu=100.0  Peri=31.6  Tran=39.9  Rect=140.0  Semi=12.1  Neur=5.1
+[220/316] AS083_v07  Blad=63.9  Bone=93.3  Obtu=95.6  Peri=25.6  Tran=44.2  Rect=53.8  Semi=14.8  Neur=6.0
+[221/316] AS086_v01  Blad=94.8  Bone=58.7  Obtu=95.6  Peri=27.5  Tran=23.4  Rect=44.9  Semi=13.4  Neur=5.7
+[222/316] AS086_v02  Blad=52.0  Bone=61.5  Obtu=96.9  Peri=28.1  Tran=26.1  Rect=58.4  Semi=16.7  Neur=6.3
+[223/316] AS088_v01  Blad=45.1  Bone=57.5  Obtu=73.6  Peri=23.1  Tran=22.2  Rect=30.1  Semi=15.6  Neur=7.1
+[224/316] AS088_v03  Blad=105.6  Bone=59.4  Obtu=81.0  Peri=26.6  Tran=29.5  Rect=43.0  Semi=21.1  Neur=6.6
+[225/316] AS088_v04  Blad=77.1  Bone=86.8  Obtu=68.9  Peri=25.8  Tran=31.9  Rect=28.6  Semi=17.4  Neur=6.4
+[226/316] AS099_v01  Blad=120.2  Bone=24.9  Obtu=71.7  Peri=26.9  Tran=46.9  Rect=88.2  Semi=16.6  Neur=7.2
+[227/316] AS099_v02  Blad=94.7  Bone=99.1  Obtu=77.2  Peri=26.4  Tran=47.0  Rect=76.2  Semi=12.2  Neur=5.4
+[228/316] AS101_v01  Blad=109.3  Bone=104.3  Obtu=78.8  Peri=17.9  Tran=8.9  Rect=42.1  Semi=11.6  Neur=4.8
+[229/316] AS101_v02  Blad=128.9  Bone=104.2  Obtu=77.8  Peri=15.8  Tran=7.8  Rect=53.1  Semi=9.4  Neur=5.9
+[230/316] AS101_v03  Blad=184.3  Bone=107.2  Obtu=81.4  Peri=13.5  Tran=6.8  Rect=56.8  Semi=11.6  Neur=5.5
+[231/316] AS102_v01  Blad=90.9  Bone=72.0  Obtu=82.8  Peri=15.5  Tran=10.0  Rect=56.8  Semi=12.5  Neur=5.8
+[232/316] AS102_v02  Blad=18.7  Bone=95.8  Obtu=86.3  Peri=16.9  Tran=10.4  Rect=42.2  Semi=13.2  Neur=4.6
+[233/316] AS102_v03  Blad=89.7  Bone=93.2  Obtu=76.1  Peri=16.8  Tran=12.9  Rect=45.8  Semi=13.7  Neur=6.5
+[234/316] AS102_v04  Blad=40.7  Bone=99.1  Obtu=82.7  Peri=16.2  Tran=10.8  Rect=102.7  Semi=9.2  Neur=3.7
+[235/316] AS104_v01  Blad=24.5  Bone=75.2  Obtu=81.8  Peri=24.3  Tran=13.9  Rect=87.6  Semi=12.1  Neur=4.6
+[236/316] AS104_v02  Blad=53.8  Bone=97.0  Obtu=73.2  Peri=22.0  Tran=10.9  Rect=70.6  Semi=11.2  Neur=4.8
+[237/316] AS104_v03  Blad=41.3  Bone=105.4  Obtu=81.3  Peri=21.7  Tran=15.1  Rect=40.2  Semi=13.7  Neur=5.6
+[238/316] AS105_v01  Blad=42.3  Bone=51.2  Obtu=78.7  Peri=26.2  Tran=23.0  Rect=40.9  Semi=9.8  Neur=4.5
+[239/316] AS105_v02  Blad=73.6  Bone=93.0  Obtu=87.5  Peri=23.3  Tran=30.7  Rect=82.2  Semi=12.5  Neur=4.7
+[240/316] AS105_v03  Blad=64.2  Bone=91.5  Obtu=81.5  Peri=24.8  Tran=37.0  Rect=49.4  Semi=11.9  Neur=4.9
+[241/316] AS108_v01  Blad=178.0  Bone=104.9  Obtu=91.3  Peri=16.9  Tran=141.4  Rect=37.6  Semi=5.8  Neur=2.8
+[242/316] AS108_v02  Blad=130.8  Bone=68.9  Obtu=64.2  Peri=14.7  Tran=83.1  Rect=42.7  Semi=14.1  Neur=2.0
+[243/316] AS108_v03  Blad=149.1  Bone=98.3  Obtu=80.6  Peri=17.5  Tran=126.5  Rect=43.9  Semi=9.2  Neur=3.1
+[244/316] AS109_v01  Blad=44.7  Bone=67.5  Obtu=53.1  Peri=24.8  Tran=16.9  Rect=45.0  Semi=9.5  Neur=4.9
+[245/316] AS109_v02  Blad=76.8  Bone=92.3  Obtu=63.6  Peri=30.3  Tran=14.7  Rect=60.5  Semi=11.8  Neur=3.0
+[246/316] AS109_v03  Blad=86.9  Bone=68.5  Obtu=59.3  Peri=24.3  Tran=20.0  Rect=57.6  Semi=10.9  Neur=4.1
+[247/316] AS109_v04  Blad=69.6  Bone=91.7  Obtu=60.2  Peri=31.3  Tran=20.9  Rect=68.8  Semi=13.1  Neur=5.1
+[248/316] AS109_v05  Blad=110.0  Bone=91.2  Obtu=62.4  Peri=25.0  Tran=21.8  Rect=68.2  Semi=13.1  Neur=3.4
+[249/316] AS109_v06  Blad=61.6  Bone=92.3  Obtu=60.1  Peri=28.2  Tran=22.3  Rect=85.3  Semi=11.6  Neur=4.0
+[250/316] AS110_v01  Blad=211.6  Bone=85.9  Obtu=74.1  Peri=28.3  Tran=93.9  Rect=152.2  Semi=8.2  Neur=3.3
+[251/316] AS110_v02  Blad=55.9  Bone=86.9  Obtu=72.6  Peri=24.2  Tran=70.5  Rect=108.3  Semi=10.6  Neur=4.2
+[252/316] AS111_v01  Blad=57.2  Bone=103.3  Obtu=71.5  Peri=28.0  Tran=30.0  Rect=54.0  Semi=11.8  Neur=7.1
+[253/316] AS111_v02  Blad=56.3  Bone=106.8  Obtu=73.2  Peri=27.6  Tran=31.8  Rect=38.2  Semi=8.0  Neur=6.5
+[254/316] AS111_v03  Blad=72.6  Bone=72.5  Obtu=68.5  Peri=26.7  Tran=36.9  Rect=36.4  Semi=9.5  Neur=7.3
+[255/316] AS111_v04  Blad=40.6  Bone=75.2  Obtu=70.5  Peri=25.5  Tran=44.1  Rect=39.2  Semi=9.3  Neur=7.5
+[256/316] AS111_v06  Blad=84.1  Bone=76.2  Obtu=68.1  Peri=26.1  Tran=63.7  Rect=42.0  Semi=14.5  Neur=8.0
+[257/316] AS111_v07  Blad=133.9  Bone=77.0  Obtu=70.9  Peri=26.9  Tran=77.2  Rect=75.6  Semi=11.2  Neur=6.1
+[258/316] AS111_v08  Blad=94.6  Bone=108.6  Obtu=64.6  Peri=28.2  Tran=96.2  Rect=50.3  Semi=9.6  Neur=6.0
+[259/316] AS111_v10  Blad=64.1  Bone=108.3  Obtu=70.8  Peri=24.5  Tran=116.8  Rect=43.1  Semi=5.2  Neur=4.8
+[260/316] AS112_v01  Blad=46.0  Bone=67.7  Obtu=72.8  Peri=22.1  Tran=19.2  Rect=121.0  Semi=9.7  Neur=5.0
+[261/316] AS112_v02  Blad=85.3  Bone=38.0  Obtu=80.3  Peri=20.5  Tran=18.7  Rect=82.7  Semi=14.7  Neur=5.3
+[262/316] AS112_v03  Blad=25.6  Bone=37.5  Obtu=78.7  Peri=17.5  Tran=21.2  Rect=41.8  Semi=14.6  Neur=3.1
+[263/316] AS112_v05  Blad=61.0  Bone=35.5  Obtu=71.3  Peri=22.1  Tran=20.8  Rect=73.8  Semi=14.6  Neur=4.3
+[264/316] AS113_v01  Blad=54.1  Bone=76.0  Obtu=85.3  Peri=27.1  Tran=40.2  Rect=48.4  Semi=9.1  Neur=5.1
+[265/316] AS113_v02  Blad=64.5  Bone=47.3  Obtu=83.5  Peri=26.0  Tran=48.9  Rect=38.7  Semi=11.6  Neur=5.9
+[266/316] AS113_v03  Blad=50.3  Bone=48.5  Obtu=87.2  Peri=24.4  Tran=61.6  Rect=42.1  Semi=14.6  Neur=6.4
+[267/316] AS114_v01  Blad=81.8  Bone=78.3  Obtu=84.4  Peri=29.4  Tran=55.9  Rect=66.9  Semi=13.7  Neur=4.1
+[268/316] AS114_v02  Blad=93.0  Bone=78.6  Obtu=79.9  Peri=30.3  Tran=55.3  Rect=67.9  Semi=10.9  Neur=4.3
+[269/316] AS114_v03  Blad=44.4  Bone=78.3  Obtu=83.8  Peri=27.8  Tran=53.8  Rect=59.0  Semi=14.6  Neur=4.4
+[270/316] AS114_v04  Blad=88.1  Bone=79.3  Obtu=85.5  Peri=29.5  Tran=56.8  Rect=69.2  Semi=11.7  Neur=4.4
+[271/316] AS114_v05  Blad=102.0  Bone=82.2  Obtu=87.3  Peri=30.0  Tran=62.6  Rect=54.8  Semi=11.4  Neur=4.2
+[272/316] AS114_v06  Blad=111.5  Bone=80.0  Obtu=88.1  Peri=29.4  Tran=68.7  Rect=72.8  Semi=10.9  Neur=4.1
+[273/316] AS114_v07  Blad=80.0  Bone=82.2  Obtu=93.0  Peri=32.5  Tran=77.8  Rect=89.6  Semi=10.6  Neur=3.7
+[274/316] AS114_v08  Blad=52.4  Bone=82.4  Obtu=80.9  Peri=32.9  Tran=79.3  Rect=74.9  Semi=11.1  Neur=6.0
+[275/316] AS114_v10  Blad=42.0  Bone=111.0  Obtu=78.9  Peri=28.9  Tran=89.3  Rect=95.5  Semi=14.7  Neur=4.7
+[276/316] AS114_v11  Blad=93.8  Bone=113.0  Obtu=90.4  Peri=30.4  Tran=88.4  Rect=103.7  Semi=12.7  Neur=5.1
+[277/316] AS115_v01  Blad=90.9  Bone=104.1  Obtu=109.1  Peri=30.6  Tran=35.3  Rect=109.2  Semi=15.0  Neur=4.6
+[278/316] AS115_v02  Blad=49.5  Bone=67.6  Obtu=100.6  Peri=22.1  Tran=30.3  Rect=51.7  Semi=13.4  Neur=4.2
+[279/316] AS116_v01  Blad=124.9  Bone=67.1  Obtu=71.4  Peri=28.4  Tran=29.6  Rect=45.5  Semi=13.2  Neur=5.9
+[280/316] AS116_v02  Blad=49.6  Bone=65.8  Obtu=72.3  Peri=26.2  Tran=32.6  Rect=32.1  Semi=14.8  Neur=4.5
+[281/316] AS116_v04  Blad=35.9  Bone=63.6  Obtu=73.8  Peri=24.3  Tran=28.2  Rect=54.8  Semi=11.0  Neur=5.7
+[282/316] AS116_v05  Blad=90.3  Bone=90.1  Obtu=70.7  Peri=23.6  Tran=32.1  Rect=27.6  Semi=8.8  Neur=4.8
+[283/316] AS117_v01  Blad=79.6  Bone=79.0  Obtu=101.8  Peri=33.5  Tran=14.8  Rect=63.3  Semi=16.6  Neur=4.7
+[284/316] AS117_v02  Blad=104.2  Bone=56.7  Obtu=97.7  Peri=34.2  Tran=16.4  Rect=58.0  Semi=17.0  Neur=4.4
+[285/316] AS117_v05  Blad=174.4  Bone=85.4  Obtu=108.5  Peri=33.4  Tran=37.8  Rect=65.2  Semi=23.3  Neur=4.8
+[286/316] AS118_v01  Blad=79.4  Bone=84.4  Obtu=96.4  Peri=31.4  Tran=48.6  Rect=52.9  Semi=15.9  Neur=4.8
+[287/316] AS118_v02  Blad=130.2  Bone=53.0  Obtu=97.6  Peri=28.1  Tran=58.2  Rect=96.2  Semi=19.4  Neur=6.2
+[288/316] AS118_v03  Blad=135.6  Bone=85.1  Obtu=98.3  Peri=22.1  Tran=21.1  Rect=69.6  Semi=18.6  Neur=5.6
+[289/316] AS122_v01  Blad=106.5  Bone=97.2  Obtu=100.5  Peri=40.8  Tran=29.3  Rect=91.0  Semi=10.5  Neur=6.0
+[290/316] AS122_v02  Blad=49.9  Bone=62.9  Obtu=93.9  Peri=41.8  Tran=41.2  Rect=84.6  Semi=13.5  Neur=5.8
+[291/316] AS122_v03  Blad=132.1  Bone=61.8  Obtu=98.9  Peri=44.5  Tran=42.3  Rect=68.9  Semi=16.5  Neur=6.4
+[292/316] AS122_v04  Blad=60.5  Bone=62.9  Obtu=99.0  Peri=47.2  Tran=48.2  Rect=95.7  Semi=19.7  Neur=8.2
+[293/316] AS122_v05  Blad=97.0  Bone=93.5  Obtu=90.2  Peri=37.2  Tran=52.3  Rect=142.2  Semi=16.9  Neur=7.0
+[294/316] AS124_v01  Blad=21.5  Bone=76.4  Obtu=61.9  Peri=25.1  Tran=44.3  Rect=117.8  Semi=11.8  Neur=3.7
+[295/316] AS124_v02  Blad=26.9  Bone=77.4  Obtu=64.3  Peri=25.6  Tran=48.5  Rect=102.7  Semi=11.4  Neur=3.3
+[296/316] AS124_v03  Blad=32.5  Bone=75.6  Obtu=64.6  Peri=25.3  Tran=53.4  Rect=168.3  Semi=12.1  Neur=4.1
+[297/316] AS125_v01  Blad=67.8  Bone=63.3  Obtu=83.6  Peri=27.4  Tran=34.1  Rect=47.8  Semi=15.9  Neur=4.6
+[298/316] AS125_v02  Blad=95.1  Bone=73.4  Obtu=87.9  Peri=26.5  Tran=37.0  Rect=90.7  Semi=15.9  Neur=6.0
+[299/316] AS125_v03  Blad=40.1  Bone=71.4  Obtu=78.7  Peri=24.6  Tran=41.3  Rect=90.5  Semi=12.9  Neur=4.8
+[300/316] AS125_v04  Blad=19.0  Bone=104.9  Obtu=82.8  Peri=25.6  Tran=44.6  Rect=44.2  Semi=12.4  Neur=2.9
+[301/316] AS126_v01  Blad=142.6  Bone=52.8  Obtu=78.7  Peri=22.8  Tran=21.7  Rect=97.1  Semi=16.3  Neur=6.4
+[302/316] AS126_v02  Blad=87.8  Bone=51.4  Obtu=79.1  Peri=24.0  Tran=23.2  Rect=95.9  Semi=10.9  Neur=5.9
+[303/316] AS126_v03  Blad=86.5  Bone=51.7  Obtu=86.9  Peri=22.7  Tran=23.4  Rect=107.7  Semi=12.0  Neur=4.9
+[304/316] AS126_v04  Blad=181.6  Bone=50.3  Obtu=88.0  Peri=23.1  Tran=27.3  Rect=107.3  Semi=13.0  Neur=5.6
+[305/316] AS126_v05  Blad=104.6  Bone=83.2  Obtu=92.6  Peri=25.8  Tran=30.3  Rect=81.2  Semi=13.9  Neur=4.3
+[306/316] AS127_v01  Blad=95.9  Bone=65.3  Obtu=82.5  Peri=27.4  Tran=67.6  Rect=97.4  Semi=12.5  Neur=6.3
+[307/316] AS127_v02  Blad=97.2  Bone=92.8  Obtu=87.3  Peri=19.6  Tran=57.7  Rect=73.7  Semi=11.4  Neur=7.0
+[308/316] AS127_v03  Blad=42.8  Bone=64.1  Obtu=82.2  Peri=19.2  Tran=56.6  Rect=40.1  Semi=10.6  Neur=8.1
+[309/316] AS127_v04  Blad=109.8  Bone=64.6  Obtu=81.6  Peri=16.5  Tran=56.8  Rect=41.1  Semi=11.4  Neur=7.2
+[310/316] AS127_v05  Blad=112.5  Bone=93.8  Obtu=84.5  Peri=12.7  Tran=58.9  Rect=44.3  Semi=7.9  Neur=7.7
+[311/316] AS127_v06  Blad=54.8  Bone=94.0  Obtu=82.0  Peri=17.2  Tran=65.1  Rect=52.2  Semi=11.5  Neur=5.7
+[312/316] AS137_v01  Blad=60.9  Bone=55.0  Obtu=111.9  Peri=26.7  Tran=22.7  Rect=87.0  Semi=16.0  Neur=5.8
+[313/316] AS137_v02  Blad=84.4  Bone=85.9  Obtu=102.5  Peri=24.3  Tran=21.1  Rect=29.8  Semi=15.4  Neur=4.6
+[314/316] AS137_v03  Blad=34.5  Bone=85.9  Obtu=95.7  Peri=22.7  Tran=21.5  Rect=50.5  Semi=15.0  Neur=6.8
+[315/316] AS138_v01  Blad=11.8  Bone=86.5  Obtu=79.0  Peri=23.0  Tran=6.1  Rect=49.0  Semi=10.5  Neur=5.0
+[316/316] AS138_v02  Blad=51.2  Bone=92.7  Obtu=83.0  Peri=20.4  Tran=9.8  Rect=57.9  Semi=12.8  Neur=6.2
+pairs_baseline.csv: 240 pairs
+pairs_consecutive.csv: 240 pairs
+Done. 316 masks in ./data_longitudinal/AS_seg_mc
